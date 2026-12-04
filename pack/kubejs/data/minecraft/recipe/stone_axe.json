@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": {
+      "tag": "minecraft:stone_tool_materials"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "R": {
+      "item": "farmersdelight:rope"
+    }
+  },
+  "pattern": [
+    "XX ",
+    "XSR",
+    " S "
+  ],
+  "result": {
+    "id": "minecraft:stone_axe",
+    "count": 1
+  }
+}

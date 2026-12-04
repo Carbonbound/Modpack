@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "STS",
+    "T T",
+    "STS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "T": {
+      "item": "silkworm:silk_tread"
+    }
+  },
+  "result": {
+    "id": "mariculture:fishing_net",
+    "count": 6
+  }
+}

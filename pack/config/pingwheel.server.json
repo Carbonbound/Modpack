@@ -1,0 +1,6 @@
+{
+  "defaultChannelMode": "TEAM_ONLY",
+  "playerTrackingEnabled": false,
+  "msToRegenerate": 1500,
+  "rateLimit": 3
+}

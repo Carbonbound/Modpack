@@ -1,0 +1,13 @@
+name = "Downhill Rivers"
+filename = "downhillrivers-1.0.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/52d6KT1Q/versions/T1OccrTC/downhillrivers-1.0.0.3.jar"
+hash-format = "sha1"
+hash = "b596c52e8c542c404a7ee73f2b371c8bbabc5c41"
+
+[update]
+[update.modrinth]
+mod-id = "52d6KT1Q"
+version = "T1OccrTC"

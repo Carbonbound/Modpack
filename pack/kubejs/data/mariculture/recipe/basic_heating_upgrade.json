@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "HB"
+  ],
+  "key": {
+    "H": {
+      "item": "mariculture:heating_component"
+    },
+    "B": {
+      "item": "minecraft:brick"
+    }
+  },
+  "result": {
+    "id": "mariculture:basic_heating_upgrade",
+    "count": 1
+  }
+}

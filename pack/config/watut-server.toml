@@ -1,0 +1,5 @@
+[general]
+dynamicGuiUseOldSimpleGUIVisual = true
+dynamicGuiDontSendConstantGUIUpdates = true
+dynamicGuiShowClientsEntireScreen = false
+showItemsBeingTransferredBetweenPlayerAndContainer = false

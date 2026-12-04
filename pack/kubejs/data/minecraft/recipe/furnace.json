@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:bricks"
+    },
+    "C": {
+      "tag": "minecraft:stone_crafting_materials"
+    }
+  },
+  "pattern": [
+    "BCB",
+    "C C",
+    "BCB"
+  ],
+  "result": {
+    "id": "minecraft:furnace",
+    "count": 1
+  }
+}

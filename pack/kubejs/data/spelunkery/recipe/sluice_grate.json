@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WWW",
+    "RNR"
+  ],
+  "key": {
+    "W": {
+      "tag": "minecraft:wooden_slabs"
+    },
+    "R": {
+      "item": "farmersdelight:rope"
+    },
+    "N": {
+      "item": "mariculture:fishing_net"
+    }
+  },
+  "result": {
+    "id": "spelunkery:sluice_grate",
+    "count": 1
+  }
+}

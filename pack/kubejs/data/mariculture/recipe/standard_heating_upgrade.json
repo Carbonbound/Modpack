@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "C C",
+    " H ",
+    " U "
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "H": {
+      "item": "mariculture:heating_component"
+    },
+    "U": {
+      "item": "mariculture:basic_heating_upgrade"
+    }
+  },
+  "result": {
+    "id": "mariculture:standard_heating_upgrade",
+    "count": 1
+  }
+}

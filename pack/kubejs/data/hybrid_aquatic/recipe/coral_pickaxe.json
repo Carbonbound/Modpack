@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    " I ",
+    " S "
+  ],
+  "key": {
+    "M": {
+      "item": "hybrid_aquatic:coral_chunk"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "hybrid_aquatic:coral_pickaxe",
+    "count": 1
+  }
+}

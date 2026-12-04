@@ -1,0 +1,18 @@
+{
+  "pack": {
+    "pack_format": 34,
+    "supported_formats": [
+      34,
+      48
+    ],
+    "description": "Conservatory: FTB entity icon settings migration"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "ftblibrary",
+        "path": "textures/faces/(environmental/koi|upgrade_aquatic/(lionfish|perch|pike))\\.invisible"
+      }
+    ]
+  }
+}

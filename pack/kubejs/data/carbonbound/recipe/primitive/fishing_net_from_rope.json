@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SRS",
+    "R R",
+    "SRS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "R": {
+      "item": "farmersdelight:rope"
+    }
+  },
+  "result": {
+    "id": "mariculture:fishing_net",
+    "count": 2
+  }
+}

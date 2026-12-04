@@ -1,0 +1,5 @@
+[General]
+blockOnlyNaturalSpawns = true
+megaTorchRadius = 24
+dreadLampRadius = 16
+feralFlareLanternLightCountHardcap = 0

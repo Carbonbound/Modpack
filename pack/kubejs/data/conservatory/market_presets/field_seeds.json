@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "payment": {
+    "ingredient": {
+      "item": "farmingforblockheads:red_fertilizer"
+    },
+    "count": 2
+  }
+}

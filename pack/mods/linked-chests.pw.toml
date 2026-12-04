@@ -1,0 +1,13 @@
+name = "Linked Chests"
+filename = "LinkedChests-v21.1.0-1.21.1-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d8a13abff1a61c1ca9b4756066d147fcf64e68f9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6494114
+project-id = 1258307

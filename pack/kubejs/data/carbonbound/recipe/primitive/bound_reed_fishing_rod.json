@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  C",
+    " SR",
+    "S R"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:sugar_cane"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "R": {
+      "item": "farmersdelight:rope"
+    }
+  },
+  "result": {
+    "id": "mariculture:reed_fishing_rod",
+    "count": 1
+  }
+}

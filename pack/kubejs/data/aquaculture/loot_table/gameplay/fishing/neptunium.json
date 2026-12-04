@@ -1,0 +1,62 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "function": "minecraft:set_contents",
+              "component": "minecraft:container",
+              "entries": [
+                {
+                  "type": "minecraft:loot_table",
+                  "value": "aquaculture:box/neptunes_bounty"
+                }
+              ]
+            }
+          ],
+          "name": "aquaculture:neptunes_bounty",
+          "conditions": [
+            {
+              "condition": "minecraft:match_tool",
+              "predicate": {
+                "items": [
+                  "aquaculture:iron_fishing_rod",
+                  "aquaculture:gold_fishing_rod",
+                  "aquaculture:diamond_fishing_rod",
+                  "aquaculture:neptunium_fishing_rod"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "minecraft:gameplay/fishing/treasure"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aquaculture:neptunium_nugget",
+          "conditions": [
+            {
+              "condition": "minecraft:match_tool",
+              "predicate": {
+                "items": [
+                  "aquaculture:iron_fishing_rod",
+                  "aquaculture:gold_fishing_rod",
+                  "aquaculture:diamond_fishing_rod",
+                  "aquaculture:neptunium_fishing_rod"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "aquaculture:gameplay/fishing/neptunium"
+}

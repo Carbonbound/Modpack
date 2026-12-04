@@ -1,0 +1,14 @@
+{
+  "type": "farmingforblockheads:market",
+  "category": "farmingforblockheads:seeds",
+  "icon": {
+    "id": "productivefarming:yellow_dent_corn",
+    "count": 1
+  },
+  "preset": "conservatory:field_seeds",
+  "result": {
+    "item": "productivefarming:yellow_dent_corn",
+    "count": 2
+  },
+  "sortIndex": 0
+}

@@ -1,0 +1,13 @@
+name = "CleanCut"
+filename = "cleancut-neoforge-1.21.1-8.2.0-1.21.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "f9f31f51a82d80ead540d30e0cc5cb4efcd9d468"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9658412
+project-id = 392805

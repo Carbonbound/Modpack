@@ -1,0 +1,307 @@
+{
+ id: "43424E4400000004"
+ title: "Mechanical Industry"
+ icon: "modularrouters:modular_router"
+ order_index: 1
+ default_hide_dependency_lines: false
+ quests: [
+ {
+  id: "43494E4400010010"
+  title: "Give the Field a Controller"
+  x: -2.2
+  y: 2.2
+  description: ["Build a 7 × 5 stone brick ring, controller facing out. Fill the interior with farmland and put water in the centre.", "Right-click the controller with an empty hand."]
+  tasks: [{ id: "43494E4403010010", type: "item", item: { id: "productivefarming:farm_controller", count: 1 }, count: 1, consume_items: false }, { id: "4B2703000000010B", type: "checkmark", title: "My controller harvested crops from its enclosed plot" }]
+  dependencies: ["4342526100000014"]
+  icon: "productivefarming:farm_controller"
+  shape: "circle"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000210", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 12 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "43494E4400010012"
+  title: "Modular Router"
+  x: 4.4
+  y: 0.0
+  description: ["Put the Puller before the Sender. Modules run left to right."]
+  tasks: [{ id: "43494E4403010012", type: "item", item: { id: "modularrouters:modular_router", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342526100000017"]
+  icon: "modularrouters:modular_router"
+  shape: "circle"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000207", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 2 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "43494E4400010013"
+  title: "Activator Module"
+  x: 4.4
+  y: -2.2
+  description: ["Set Right-click Entity and aim at a cow. Pull empty buckets in and send milk buckets out. Filter each module."]
+  tasks: [{ id: "43494E4403010013", type: "item", item: { id: "modularrouters:activator_module", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["43494E4400010012"]
+  icon: "modularrouters:activator_module"
+  shape: "circle"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000214", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 2 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "43494E4400010014"
+  title: "Hopper Transfer"
+  x: 0.0
+  y: 2.2
+  description: ["Point a hopper into the receiving chest."]
+  tasks: [{ id: "43494E4403010014", type: "item", item: { id: "minecraft:hopper", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342526100000014"]
+  icon: "minecraft:hopper"
+  shape: "circle"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000202", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 2 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "43494E4400010015"
+  title: "Redstone Control"
+  x: 0.0
+  y: 4.4
+  description: ["Power a hopper with a lever to stop it."]
+  tasks: [{ id: "43494E4403010015", type: "item", item: { id: "minecraft:hopper", count: 1 }, count: 1, consume_items: false }, { id: "4B27030000000101", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 1, consume_items: false }, { id: "4B27030000000102", type: "checkmark", title: "Stop a hopper with redstone" }]
+  dependencies: ["43494E4400010014"]
+  icon: "minecraft:hopper"
+  shape: "circle"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000203", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 6 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "43494E4400010016"
+  title: "Router Speed Upgrade"
+  x: 2.2
+  y: 4.4
+  description: []
+  tasks: [{ id: "43494E4403010016", type: "item", item: { id: "modularrouters:speed_upgrade", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["43494E4400010015", "4342543100010018"]
+  icon: "modularrouters:speed_upgrade"
+  shape: "circle"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000204", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 2 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "43494E4400010017"
+  title: "Router Filter"
+  x: 4.4
+  y: 4.4
+  description: ["Whitelist items in a Sender module."]
+  tasks: [{ id: "43494E4403010017", type: "item", item: { id: "modularrouters:sender_module_1", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["43494E4400010016"]
+  icon: "modularrouters:sender_module_1"
+  shape: "circle"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000205", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 8 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "43494E4400010018"
+  title: "Computer"
+  x: 0.0
+  y: -2.2
+  description: ["Put a lamp on the right. Enter lua, then redstone.setOutput(\"right\", true). Use false to switch it off."]
+  tasks: [{ id: "43494E4403010018", type: "item", item: { id: "computercraft:computer_normal", count: 1 }, count: 1, consume_items: false }, { id: "4B2703000000010E", type: "checkmark", title: "I switched a redstone output from the computer" }]
+  dependencies: ["4342526100000014"]
+  icon: "computercraft:computer_normal"
+  shape: "circle"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000213", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 8 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342526100000014"
+  title: "Redstone"
+  x: 0.0
+  y: 0.0
+  description: ["Grind rough cinnabar for redstone dust."]
+  tasks: [{ id: "4342526100010012", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 16, consume_items: false }]
+  dependencies: ["4342543100010010"]
+  icon: "minecraft:redstone"
+  shape: "hexagon"
+  size: 1.2
+  rewards: [{ id: "4B27030000000201", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342526100000017"
+  title: "Blank Modules"
+  x: 2.2
+  y: 0.0
+  tasks: [{ id: "4342526100010015", type: "item", item: { id: "modularrouters:blank_module", count: 1 }, count: 6, consume_items: false }]
+  dependencies: ["4342543100010018", "4342526100000014"]
+  icon: "modularrouters:blank_module"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000206", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "434252610000001C"
+  title: "Puller and Sender Modules"
+  x: 6.6
+  y: 0.0
+  description: ["Pull from an adjacent inventory. The Sender reaches eight blocks in a straight, clear line."]
+  tasks: [{ id: "4342526100010019", type: "item", item: { id: "modularrouters:puller_module_1", count: 1 }, count: 1, consume_items: false }, { id: "434252610001001A", type: "item", item: { id: "modularrouters:sender_module_1", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["43494E4400010012", "4B27030000000001"]
+  icon: "modularrouters:puller_module_1"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000209", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342526100000021"
+  title: "Move Water"
+  x: 2.2
+  y: -4.4
+  description: ["Use a bucket to move water between tanks."]
+  tasks: [{ id: "434252610001001F", type: "item", item: { id: "minecraft:bucket", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342526100000014"]
+  icon: "minecraft:bucket"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B2703000000020C", type: "item", item: { id: "minecraft:sand", count: 1 }, count: 16 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342526100000025"
+  title: "Move the First Stack"
+  x: 8.8
+  y: 2.2
+  description: ["Move a stack between chests with a hopper or Modular Router."]
+  tasks: [{ id: "4B27030000000108", type: "checkmark", title: "I watched a stack move from source to destination" }]
+  dependencies: ["43494E4400010014", "434252610000001C"]
+  min_required_dependencies: 1
+  icon: "modularrouters:modular_router"
+  shape: "hexagon"
+  size: 1.2
+  rewards: [{ id: "4B27040000000021", type: "choice", table_data: { loot_size: 1, rewards: [{ id: "4B27040000000022", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 16 }, { id: "4B27040000000023", type: "item", item: { id: "minecraft:lapis_lazuli", count: 1 }, count: 8 }, { id: "4B27040000000024", type: "item", item: { id: "minecraft:sugar_cane", count: 1 }, count: 24 }] } }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4B27030000000001"
+  title: "Sticky Pistons"
+  x: 4.4
+  y: -4.4
+  description: ["Cut an Aquaculture jellyfish with a knife on the Farmer's Delight Cutting Board for slime."]
+  tasks: [{ id: "4B27030000000103", type: "item", item: { id: "minecraft:sticky_piston", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342526100000014"]
+  icon: "minecraft:sticky_piston"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000208", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 8 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4B27030000000002"
+  title: "Stack Upgrades"
+  x: 8.8
+  y: 0.0
+  description: ["One upgrade moves 2 items, three move 8, six move 64 per operation."]
+  tasks: [{ id: "4B27030000000104", type: "item", item: { id: "modularrouters:stack_upgrade", count: 1 }, count: 3, consume_items: false }]
+  dependencies: ["434252610000001C"]
+  icon: "modularrouters:stack_upgrade"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B2703000000020A", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4B27030000000003"
+  title: "Sorting with Modules"
+  x: 8.8
+  y: -2.2
+  description: ["Give each Sender a different destination and whitelist. Put the Puller first."]
+  tasks: [{ id: "4B27030000000105", type: "item", item: { id: "modularrouters:sender_module_1", count: 1 }, count: 2, consume_items: false }, { id: "4B27030000000106", type: "checkmark", title: "My two senders deliver different materials to the correct chests" }]
+  dependencies: ["434252610000001C"]
+  icon: "modularrouters:sender_module_1"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B2703000000020B", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 2 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4B27030000000004"
+  title: "Silo Loading and Collection"
+  x: 11.0
+  y: 2.2
+  description: ["Feed the silo from the side. Extract dried output from the bottom."]
+  tasks: [{ id: "4B27030000000109", type: "item", item: { id: "farm_and_charm:fertilizer", count: 1 }, count: 8, consume_items: false }, { id: "4B2703000000010A", type: "checkmark", title: "My silo receives ingredients and collects fertilizer automatically" }]
+  dependencies: ["4342526100000025", "4342526200000005"]
+  icon: "farm_and_charm:silo_wood"
+  shape: "hexagon"
+  size: 1.2
+  optional: true
+  rewards: [{ id: "4B2703000000020F", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 16 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4B27030000000005"
+  title: "Fish Farm"
+  x: -4.4
+  y: 2.2
+  description: ["Build a 7 × 5 pond, four blocks high. Put the controller in the top edge facing out. Form it with an empty hand.", "Add four cod or four salmon."]
+  tasks: [{ id: "4B2703000000010C", type: "checkmark", title: "I formed the fish farm, stocked four matching fish and saw nutrient water" }]
+  dependencies: ["43494E4400010010"]
+  icon: "minecraft:cod_bucket"
+  shape: "hexagon"
+  size: 1.2
+  optional: true
+  rewards: [{ id: "4B27030000000211", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 12 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4B27030000000006"
+  title: "Aquaponics"
+  x: -6.6
+  y: 2.2
+  description: ["Replace the top water layer with farmland. Leave water in the centre above the fish."]
+  tasks: [{ id: "4B2703000000010D", type: "checkmark", title: "My fish farm supplies nutrient water that the crop controller uses" }]
+  dependencies: ["4B27030000000005"]
+  icon: "productivefarming:farm_controller"
+  shape: "hexagon"
+  size: 1.2
+  optional: true
+  rewards: [{ id: "4B27030000000212", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 4 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4B27030000000007"
+  title: "Two Batches on Their Own"
+  x: 8.8
+  y: 4.4
+  description: ["Run two batches with automatic input and output, then tick the task."]
+  tasks: [{ id: "4B2703000000010F", type: "checkmark", title: "My workshop processed two batches with automatic input and output handling" }]
+  dependencies: ["4342526100000025"]
+  icon: "minecraft:chest"
+  shape: "hexagon"
+  size: 1.2
+  optional: false
+  rewards: [{ id: "4B27030000000215", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 4 }, { id: "4B27030000000216", type: "item", item: { id: "minecraft:oak_log", count: 1 }, count: 24 }]
+  dep_control_pts: {  }
+ }
+ ]
+}

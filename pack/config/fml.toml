@@ -1,0 +1,2 @@
+# Run the river compatibility pass after the installed fish mods register their habitats.
+dependencyOverrides.downhillrivers = ["+aquaculture", "+crittersandcompanions", "+environmental", "+fishofthieves", "+naturalist", "+upgrade_aquatic"]

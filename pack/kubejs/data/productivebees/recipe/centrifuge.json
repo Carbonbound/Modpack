@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IGI",
+    "ITI",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "G": {
+      "item": "minecraft:grindstone"
+    },
+    "T": {
+      "item": "mariculture:copper_tank"
+    }
+  },
+  "result": {
+    "id": "productivebees:centrifuge",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+postCraftingEvent = false
+largeWorkstationTemperatureEnabled = true
+largeWorkstationIgnoreUpgradeCards = false
+craftingPatternBusPages = 1
+
+[structure]
+craftingSystemMaxLength = 9
+computationSystemMaxLength = 9
+storageSystemMaxLength = 9
+
+[storage]
+outputTransferIntervalTicks = 5
+smartCoolingRefillThresholdPercent = 75
+
+[fastPath]
+ecoCpuPushTickLimit = 32
+ecoPlanningMaxMillis = 10000
+ecoPlanningMaxWork = 5000000
+ecoPlanningMaxMemoryMiB = 32

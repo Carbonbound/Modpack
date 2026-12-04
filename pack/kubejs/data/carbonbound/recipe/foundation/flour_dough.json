@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "farm_and_charm:flour"
+    },
+    {
+      "item": "farm_and_charm:flour"
+    },
+    {
+      "item": "farm_and_charm:flour"
+    },
+    {
+      "item": "farm_and_charm:flour"
+    },
+    {
+      "tag": "c:eggs"
+    }
+  ],
+  "result": {
+    "id": "farmersdelight:wheat_dough",
+    "count": 3
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "#fishofthieves:thieves_fish",
+    "hybrid_aquatic:carp",
+    "hybrid_aquatic:trout",
+    "hybrid_aquatic:mackerel",
+    "hybrid_aquatic:herring",
+    "hybrid_aquatic:sea_bass",
+    "hybrid_aquatic:tuna",
+    "hybrid_aquatic:mahi",
+    "hybrid_aquatic:trevally",
+    "hybrid_aquatic:john_dory",
+    "environmental:koi",
+    "naturalist:bass",
+    "naturalist:catfish"
+  ]
+}

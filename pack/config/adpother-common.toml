@@ -1,0 +1,31 @@
+# Carbonbound: pollution is a consequence of industrial production.
+globalEmissionRate = 1.0
+environmentDegradationRate = 0.05
+waterPollution = true
+hostileMobImpacts = true
+
+[GasExplosions]
+# A blocked first exhaust should not silently delete a refractory multiblock.
+# Concentration, exposure and environmental damage still require ventilation.
+enclosedEmitters = false
+ignitionSources = true
+
+[EmissionSources]
+Breakables = 0.0
+Entities = 0.0
+WallTorches = 0.0
+DroppedTorches = 0.0
+Campfires = 0.0
+BurntItems = 0.0
+Furnaces = true
+BurntBlocks = false
+LavaTouchingWater = false
+AnimalBurning = false
+AnimalDying = false
+AnimalFeeding = false
+HostileMobBurning = false
+HostileMobDying = false
+PlayerBurning = false
+PlayerDying = false
+PlayerEating = false
+Explosion = false

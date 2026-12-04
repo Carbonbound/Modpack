@@ -1,0 +1,35 @@
+{
+  "minor_version": 1,
+  "general": {
+    "mod_enabled": true,
+    "snow_start_offset": 128
+  },
+  "global_terrain": {
+    "vertical_scale": 1.35,
+    "elevation_boost": 0.15,
+    "min_y": -64,
+    "max_y": 320,
+    "lava_tunnels": true,
+    "ultrasmooth": false
+  },
+  "continents": {
+    "ocean_offset": -0.7,
+    "continents_scale": 0.1,
+    "erosion_scale": 0.2,
+    "ridge_scale": 0.18,
+    "underground_rivers": true,
+    "river_lanterns": false,
+    "river_ice": false,
+    "flat_terrain_skew": 0.2,
+    "rolling_hills": true,
+    "jungle_pillars": false
+  },
+  "biomes": {
+    "temperature_scale": 0.06,
+    "temperature_multiplier": 1,
+    "temperature_offset": 0,
+    "vegetation_scale": 0.075,
+    "vegetation_multiplier": 1,
+    "vegetation_offset": 0
+  }
+}

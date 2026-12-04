@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WFW",
+    "TCT",
+    "WXW"
+  ],
+  "key": {
+    "W": {
+      "item": "mariculture:wicker"
+    },
+    "F": {
+      "tag": "minecraft:fishes"
+    },
+    "T": {
+      "tag": "carbonbound:technical_textiles"
+    },
+    "C": {
+      "item": "minecraft:chest"
+    },
+    "X": {
+      "item": "mariculture:copper_tank"
+    }
+  },
+  "result": {
+    "id": "mariculture:fish_feeder",
+    "count": 1
+  }
+}

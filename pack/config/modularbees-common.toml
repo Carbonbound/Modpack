@@ -1,0 +1,7 @@
+[hive]
+auto_output_interval = 20
+auto_input_interval = 20
+
+[ae2]
+me_output_interval = 20
+me_input_interval = 10

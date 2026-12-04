@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "misc",
+  "ingredient": {
+    "item": "mariculture:ancient_sand"
+  },
+  "result": {
+    "id": "mariculture:heat_glass"
+  },
+  "experience": 0.025,
+  "cookingtime": 600
+}

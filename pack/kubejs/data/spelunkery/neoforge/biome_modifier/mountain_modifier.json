@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#spelunkery:has_salt_noise",
+  "features": [
+    "spelunkery:noise_salt",
+    "spelunkery:rock_salt",
+    "spelunkery:large_emerald_vein",
+    "spelunkery:spring_water_spring"
+  ],
+  "step": "raw_generation"
+}

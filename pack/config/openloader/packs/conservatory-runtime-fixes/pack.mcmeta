@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Conservatory: remove Blueprint example dimension data map"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "blueprint",
+        "path": "data_maps/dimension/modded_biome_slice_sizes\\.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Pollen Sieve Upgrade",
+  "icon": "productivelib:upgrade_pollen_sieve",
+  "category": "productivetrees:stuff",
+  "flag": "mod:productivebees",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivelib:upgrade_pollen_sieve",
+      "text": "Install a Pollen Sieve Upgrade in an Advanced Beehive to collect pollen from nearby trees. Range upgrades extend the collection area. Extra sieve upgrades do not increase the yield. Use the pollen on compatible leaves to work toward a chosen cross; JEI lists the parent trees."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "productivetrees:pollen_sieve"
+    }
+  ]
+}

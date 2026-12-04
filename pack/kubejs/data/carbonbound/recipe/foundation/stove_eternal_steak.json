@@ -1,0 +1,14 @@
+{
+  "type": "farm_and_charm:stove",
+  "ingredients": [
+    {
+      "item": "artifacts:everlasting_beef"
+    }
+  ],
+  "result": {
+    "id": "artifacts:eternal_steak",
+    "count": 1
+  },
+  "experience": 0.35,
+  "requiresLearning": false
+}

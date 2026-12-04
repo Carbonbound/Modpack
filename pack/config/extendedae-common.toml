@@ -1,0 +1,5 @@
+[device]
+extended_io_bus_multiplier = 4
+wireless_connector_max_range = 128.0
+oversize_interface_multiplier = 8
+assembler_matrix_max_size = 4

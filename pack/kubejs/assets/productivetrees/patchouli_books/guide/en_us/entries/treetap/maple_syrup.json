@@ -1,0 +1,23 @@
+{
+  "name": "Maple Syrup",
+  "icon": "productivetrees:maple_sap_bucket",
+  "category": "productivetrees:treetap",
+  "flag": "mod:treetap",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivetrees:maple_sap_bucket",
+      "text": "Attach a Tree Tap and an iron bucket to a Sugar Maple trunk. Keep at least five connected logs for the tap. When the collector fills, take the bucket of Maple Sap."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivetrees:maple_syrup",
+      "text": "Heat a Maple Sap Bucket in a Farmer's Delight Cooking Pot and supply a Glass Bottle in its serving slot. The pot returns the empty bucket beside it. Syrup can be eaten or crafted into three Sugar; its bottle is reusable."
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:polyphase",
+      "text": "The Ceramic Foundry can also concentrate 1,000 mB of Maple Sap into one bottle of syrup at 373 K. Supply an empty Glass Bottle and transfer the sap through the foundry's fluid interface. An LV Dryer halves the processing time and accepts automated fluid supply."
+    }
+  ]
+}

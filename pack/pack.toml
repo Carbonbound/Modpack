@@ -1,0 +1,13 @@
+name = "Carbonbound"
+author = "Carbonbound"
+version = "0.1.0-nursery"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "2e367b7a2db89d0398f2198de5c01b0af6d52042011a1536e78628e747abb8c0"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.265"
