@@ -9,5 +9,4 @@ Carbonbound is a biological-industrial expert modpack for Minecraft 1.21.1, NeoF
 - `pack/mods/`: existing Packwiz mod release metadata.
 - `curseforge-expansion.json`: additional pinned CurseForge releases used by the complete edition.
 - `polyphase.json`: required Polyphase version and artifact checksum.
-- `scripts/`: export and index validation tools.
 
