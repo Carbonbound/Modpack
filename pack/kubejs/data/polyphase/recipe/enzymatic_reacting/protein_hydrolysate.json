@@ -1,0 +1,31 @@
+{
+  "type": "polyphase:enzymatic_reacting",
+  "item_inputs": [
+    {
+      "item": "polyphase:protein_residue",
+      "count": 2
+    },
+    {
+      "item": "polyphase:protease_preparation",
+      "count": 1
+    }
+  ],
+  "item_outputs": [],
+  "duration": 200,
+  "energy_per_tick": 384,
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:purified_water",
+      "amount": 500
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:protein_hydrolysate",
+      "amount": 1000
+    }
+  ],
+  "conditions": {
+    "minimum_voltage": 512
+  }
+}

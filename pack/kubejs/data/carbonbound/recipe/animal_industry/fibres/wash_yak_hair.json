@@ -1,0 +1,30 @@
+{
+  "type": "polyphase:washing",
+  "item_inputs": [
+    {
+      "item": "environmental:yak_hair",
+      "count": 3
+    },
+    {
+      "item": "polyphase:soap",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 500
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:clean_fibre",
+      "count": 4
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

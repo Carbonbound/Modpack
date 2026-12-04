@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mariculture:fish_meal"
+    },
+    {
+      "item": "mariculture:fish_meal"
+    },
+    {
+      "item": "farmersdelight:organic_compost"
+    },
+    {
+      "item": "minecraft:wheat_seeds"
+    }
+  ],
+  "result": {
+    "id": "farmingforblockheads:red_fertilizer",
+    "count": 4
+  }
+}

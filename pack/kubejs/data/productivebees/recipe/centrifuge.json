@@ -8,7 +8,7 @@
   ],
   "key": {
     "I": {
-      "tag": "c:ingots/iron"
+      "item": "polyphase:iron_plate"
     },
     "G": {
       "item": "minecraft:grindstone"
@@ -20,5 +20,11 @@
   "result": {
     "id": "productivebees:centrifuge",
     "count": 1
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
 }

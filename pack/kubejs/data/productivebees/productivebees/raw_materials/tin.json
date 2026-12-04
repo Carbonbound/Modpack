@@ -1,0 +1,11 @@
+{
+  "primaryColor": "#9ABDD6",
+  "secondaryColor": "#804f40",
+  "flowerItem": "polyphase:raw_cassiterite",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedbackpacks:battery_upgrade"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ],
+  "type": "sophisticatedcore:upgrade_next_tier",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "sophisticatedbackpacks:upgrade_base"
+    },
+    "G": {
+      "item": "polyphase:gold_plate"
+    },
+    "R": {
+      "tag": "c:storage_blocks/redstone"
+    },
+    "A": {
+      "item": "polyphase:control_module"
+    },
+    "C": {
+      "item": "polyphase:carbon_electrode"
+    }
+  },
+  "pattern": [
+    "GAG",
+    "CBR",
+    "GRG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedbackpacks:battery_upgrade"
+  }
+}

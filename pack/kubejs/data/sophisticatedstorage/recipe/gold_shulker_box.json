@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:gold_shulker_box"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ],
+  "type": "sophisticatedstorage:storage_tier_upgrade",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "polyphase:gold_plate"
+    },
+    "S": {
+      "item": "sophisticatedstorage:iron_shulker_box"
+    },
+    "A": {
+      "item": "polyphase:control_module"
+    },
+    "B": {
+      "item": "polyphase:steel_plate"
+    },
+    "C": {
+      "item": "polyphase:steel_plate"
+    }
+  },
+  "pattern": [
+    "GAG",
+    "BSC",
+    "GGG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:gold_shulker_box"
+  }
+}

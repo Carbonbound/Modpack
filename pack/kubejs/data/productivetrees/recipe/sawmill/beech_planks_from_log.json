@@ -1,0 +1,26 @@
+{
+  "type": "productivetrees:sawmill",
+  "input": {
+    "type": "neoforge:difference",
+    "base": {
+      "tag": "productivetrees:beech_logs"
+    },
+    "subtracted": [
+      {
+        "item": "productivetrees:beech_log"
+      },
+      {
+        "item": "productivetrees:beech_wood"
+      }
+    ]
+  },
+  "output": {
+    "count": 6,
+    "id": "productivetrees:beech_planks"
+  },
+  "secondary": {
+    "count": 2,
+    "id": "productivetrees:sawdust"
+  },
+  "tertiary": {}
+}

@@ -1,0 +1,7 @@
+# ProductiveLib 0.2.0 resolves tag outputs in Productive Bees centrifuges and hives.
+# It seeds minecraft first, then overwrites entries from this list. Keeping
+# minecraft explicitly AFTER polyphase is required for canonical metal outputs.
+# Other native defaults retain their original order. This does not merge tags.
+# New worlds inherit this file. Existing worlds use their own serverconfig copy;
+# update that copy and restart to rebuild ProductiveLib's cached preferences.
+modPreference = ["polyphase", "minecraft", "productivebees", "productivetrees", "alltheores", "ato", "thermal", "tconstruct", "create", "immersiveengineering", "mekanism", "enderio", "silents_mechanisms"]

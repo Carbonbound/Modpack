@@ -1,0 +1,23 @@
+{
+  "type": "productivetrees:sawmill",
+  "input": [
+    {
+      "item": "minecraft:mangrove_log"
+    },
+    {
+      "item": "minecraft:mangrove_wood"
+    }
+  ],
+  "output": {
+    "count": 6,
+    "id": "minecraft:mangrove_planks"
+  },
+  "secondary": {
+    "count": 2,
+    "id": "productivetrees:sawdust"
+  },
+  "tertiary": {
+    "id": "farmersdelight:tree_bark",
+    "count": 1
+  }
+}

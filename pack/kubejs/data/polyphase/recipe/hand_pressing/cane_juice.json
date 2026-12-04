@@ -1,0 +1,22 @@
+{
+  "type": "polyphase:hand_pressing",
+  "work_ticks": 145,
+  "item_inputs": [
+    {
+      "item": "minecraft:sugar_cane",
+      "count": 3
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "farmersdelight:straw",
+      "count": 1
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:cane_juice",
+      "amount": 400
+    }
+  ]
+}

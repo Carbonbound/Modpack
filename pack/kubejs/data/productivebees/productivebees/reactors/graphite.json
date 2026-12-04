@@ -1,0 +1,16 @@
+{
+  "primaryColor": "#1b2012",
+  "secondaryColor": "#77796d",
+  "tertiaryColor": "#4a4e40",
+  "particleColor": "#a6a69c",
+  "beeTexture": "productivebees:textures/entity/bee/graphite/bee",
+  "size": 0.8,
+  "selfbreed": false,
+  "flowerItem": "polyphase:raw_graphite",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
+}

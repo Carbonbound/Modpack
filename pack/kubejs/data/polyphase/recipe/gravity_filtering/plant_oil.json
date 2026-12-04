@@ -1,0 +1,34 @@
+{
+  "type": "polyphase:gravity_filtering",
+  "work_ticks": 300,
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:raw_plant_oil",
+      "amount": 500
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:spent_biomass",
+      "count": 1
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:plant_oil",
+      "amount": 400
+    }
+  ],
+  "advanced": {
+    "item_catalysts": [
+      {
+        "ingredient": {
+          "item": "polyphase:cloth_filter",
+          "count": 1
+        },
+        "scope": "shared",
+        "damage_per_operation": 1
+      }
+    ]
+  }
+}

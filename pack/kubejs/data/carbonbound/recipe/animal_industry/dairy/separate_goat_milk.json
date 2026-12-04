@@ -1,0 +1,30 @@
+{
+  "type": "polyphase:centrifuging",
+  "item_inputs": [
+    {
+      "item": "meadow:wooden_goat_milk_bucket",
+      "count": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "meadow:wooden_bucket",
+      "count": 1
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:milk_fat",
+      "amount": 90
+    },
+    {
+      "id": "polyphase:skim_milk",
+      "amount": 910
+    }
+  ],
+  "duration": 100,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

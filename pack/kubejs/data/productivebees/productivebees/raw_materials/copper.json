@@ -1,0 +1,11 @@
+{
+  "primaryColor": "#F48702",
+  "secondaryColor": "#804f40",
+  "flowerItem": "polyphase:raw_chalcopyrite",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
+}

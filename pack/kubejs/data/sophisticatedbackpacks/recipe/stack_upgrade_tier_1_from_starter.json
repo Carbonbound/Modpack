@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedbackpacks:stack_upgrade_tier_1"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:storage_blocks/iron"
+    },
+    "S": {
+      "item": "sophisticatedbackpacks:stack_upgrade_starter_tier"
+    },
+    "A": {
+      "item": "polyphase:control_module"
+    },
+    "B": {
+      "item": "polyphase:steel_plate"
+    },
+    "C": {
+      "item": "polyphase:iron_wrench"
+    }
+  },
+  "pattern": [
+    " A ",
+    "BSC",
+    " I "
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedbackpacks:stack_upgrade_tier_1"
+  }
+}

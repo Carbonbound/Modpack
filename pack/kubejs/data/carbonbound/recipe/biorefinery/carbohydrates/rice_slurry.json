@@ -1,0 +1,26 @@
+{
+  "type": "polyphase:mixing",
+  "item_inputs": [
+    {
+      "tag": "carbonbound:biorefinery_rice",
+      "count": 3
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 1000
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:starch_slurry",
+      "amount": 1500
+    }
+  ],
+  "duration": 150,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

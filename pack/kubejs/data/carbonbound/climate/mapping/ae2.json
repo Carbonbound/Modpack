@@ -1,0 +1,7 @@
+[
+  {
+    "selector": "ae2:spatial_storage",
+    "profile": "polyphase:sheltered",
+    "priority": 20
+  }
+]

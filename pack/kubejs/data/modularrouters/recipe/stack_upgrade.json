@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modularrouters:blank_upgrade"
+    },
+    {
+      "item": "polyphase:steel_plate"
+    },
+    {
+      "item": "polyphase:reinforced_control_module"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "modularrouters:stack_upgrade"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "polyphase:mortar_grinding",
+  "work_ticks": 78,
+  "item_inputs": [
+    {
+      "item": "crabbersdelight:fish_bones",
+      "count": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "minecraft:bone_meal",
+      "count": 3
+    }
+  ]
+}

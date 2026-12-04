@@ -1,0 +1,24 @@
+{
+  "type": "polyphase:assembling",
+  "item_inputs": [
+    {
+      "item": "polyphase:amylase_preparation",
+      "count": 3
+    },
+    {
+      "item": "polyphase:technical_silk_cloth",
+      "count": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:immobilized_amylase",
+      "count": 1
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 256,
+  "conditions": {
+    "minimum_voltage": 512
+  }
+}

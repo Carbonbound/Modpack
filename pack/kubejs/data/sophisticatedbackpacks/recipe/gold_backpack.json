@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedbackpacks:gold_backpack"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ],
+  "type": "sophisticatedbackpacks:backpack_upgrade",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "sophisticatedbackpacks:iron_backpack"
+    },
+    "G": {
+      "item": "polyphase:gold_plate"
+    },
+    "A": {
+      "item": "polyphase:control_module"
+    },
+    "C": {
+      "item": "polyphase:steel_plate"
+    },
+    "D": {
+      "item": "polyphase:steel_plate"
+    }
+  },
+  "pattern": [
+    "GAG",
+    "CBD",
+    "GGG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedbackpacks:gold_backpack"
+  }
+}

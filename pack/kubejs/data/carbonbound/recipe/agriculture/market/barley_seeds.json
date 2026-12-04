@@ -1,0 +1,14 @@
+{
+  "type": "farmingforblockheads:market",
+  "category": "farmingforblockheads:seeds",
+  "icon": {
+    "id": "productivefarming:barley_seeds",
+    "count": 1
+  },
+  "preset": "conservatory:field_seeds",
+  "result": {
+    "item": "productivefarming:barley_seeds",
+    "count": 2
+  },
+  "sortIndex": 10
+}

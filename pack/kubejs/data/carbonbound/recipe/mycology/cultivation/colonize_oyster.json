@@ -1,0 +1,36 @@
+{
+  "type": "polyphase:fermenting",
+  "item_inputs": [
+    {
+      "item": "polyphase:oyster_culture",
+      "count": 1
+    },
+    {
+      "item": "polyphase:straw_culture_bed",
+      "count": 2
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:purified_water",
+      "amount": 375
+    },
+    {
+      "fluid": "polyphase:protein_hydrolysate",
+      "amount": 125
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:oyster_biomass",
+      "count": 2
+    }
+  ],
+  "duration": 240,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128,
+    "temperature_kelvin": 315,
+    "pressure_kpa": 200
+  }
+}

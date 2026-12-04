@@ -1,0 +1,27 @@
+{
+  "type": "polyphase:screw_pressing",
+  "item_inputs": [
+    {
+      "item": "productivefarming:peanuts",
+      "count": 6
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:protein_residue",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:raw_plant_oil",
+      "amount": 1000
+    }
+  ],
+  "duration": 100,
+  "energy_per_tick": 24,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

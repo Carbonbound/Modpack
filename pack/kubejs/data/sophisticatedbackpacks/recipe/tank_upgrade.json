@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedbackpacks:tank_upgrade"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ],
+  "type": "sophisticatedcore:upgrade_next_tier",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "sophisticatedbackpacks:upgrade_base"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "A": {
+      "item": "polyphase:fibre_mat"
+    }
+  },
+  "pattern": [
+    "GAG",
+    "GBG",
+    "GGG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedbackpacks:tank_upgrade"
+  }
+}

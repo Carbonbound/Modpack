@@ -1,0 +1,11 @@
+{
+  "primaryColor": "#A4A6B1",
+  "secondaryColor": "#804f40",
+  "flowerItem": "polyphase:raw_bauxite",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "productivetrees:cured_rubber",
+      "required": false
+    }
+  ]
+}

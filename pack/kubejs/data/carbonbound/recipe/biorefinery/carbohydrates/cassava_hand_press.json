@@ -1,0 +1,16 @@
+{
+  "type": "polyphase:hand_pressing",
+  "item_inputs": [
+    {
+      "item": "productivefarming:cassava",
+      "count": 2
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:starch_slurry",
+      "amount": 750
+    }
+  ],
+  "work_ticks": 200
+}

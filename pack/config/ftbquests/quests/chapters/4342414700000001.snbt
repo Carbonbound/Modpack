@@ -1,0 +1,219 @@
+{
+ id: "4342414700000001"
+ title: "Agriculture"
+ icon: "productivefarming:yellow_dent_corn"
+ order_index: 7
+ default_hide_dependency_lines: false
+ quests: [
+ {
+  id: "4342414700010001"
+  title: "A Breeding Garden"
+  x: 0
+  y: 0
+  description: ["Plant starter crops near flowers and a hive. Find missing ordinary seeds at the Market or from farmers."]
+  tasks: [{ id: "4342414700030001", type: "checkmark", title: "Plant a starter garden" }]
+  dependencies: []
+  icon: "productivefarming:yellow_dent_corn"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342414700010002"
+  title: "Collect Pollen"
+  x: -6.6
+  y: 2.2
+  description: ["Install a Pollen Sieve in an Advanced Beehive near your breeding plot. Keep some bees flying."]
+  tasks: [{ id: "4342414700030002", type: "item", item: { id: "productivelib:upgrade_pollen_sieve", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342414700010001", "4342424500010001"]
+  icon: "productivelib:upgrade_pollen_sieve"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342414700010003"
+  title: "First Mutation"
+  x: -6.6
+  y: 4.4
+  description: ["Apply Cornflower pollen to Yellow Dent Corn, then harvest the mature plant. See JEI for more crosses."]
+  tasks: [{ id: "4342414700030003", type: "item", item: { id: "productivefarming:blue_jade_corn", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342414700010002"]
+  icon: "productivefarming:blue_jade_corn"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342414700010004"
+  title: "Specialty Corn"
+  x: -6.6
+  y: 6.6
+  description: ["Cross Blue Jade and Black Aztec Corn for Sugar Pearl Corn, an alternative sugar feedstock."]
+  tasks: [{ id: "4342414700030004", type: "item", item: { id: "productivefarming:sugar_pearl_corn", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342414700010003"]
+  icon: "productivefarming:sugar_pearl_corn"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342414700010005"
+  title: "Food Book"
+  x: -4.4
+  y: 2.2
+  description: ["Try different foods for permanent extra hearts. The Food Book tracks what you have eaten."]
+  tasks: [{ id: "4342414700030005", type: "item", item: { id: "solcarrot:food_book", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342414700010001"]
+  icon: "solcarrot:food_book"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342414700010006"
+  title: "A Varied Kitchen"
+  x: -4.4
+  y: 4.4
+  description: ["Grow and eat different vegetables and fruits. Try the alternate salads and Beefsteak Tomato sauce in JEI."]
+  tasks: [{ id: "4342414700030006", type: "checkmark", title: "Prepare and eat three different foods" }]
+  dependencies: ["4342414700010005"]
+  icon: "farmersdelight:fruit_salad"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342414700010007"
+  title: "Compact Cultivation"
+  x: -2.2
+  y: 2.2
+  description: ["Selected common crops grow in Botany Pots. These produce fixed yields, not improved seed genetics."]
+  tasks: [{ id: "4342414700030007", type: "checkmark", title: "Harvest an allowed crop in a Botany Pot" }]
+  dependencies: ["4342414700010001"]
+  icon: "minecraft:flower_pot"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342414700010008"
+  title: "Fibre Crops"
+  x: 0
+  y: 2.2
+  description: ["Cut flax or jute on a Cutting Board for string. Use it for canvas and industrial filter materials."]
+  tasks: [{ id: "4342414700030008", type: "checkmark", title: "Cut flax or jute into string" }]
+  dependencies: ["4342414700010001"]
+  icon: "productivefarming:flax"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342414700010009"
+  title: "Peanut Oil"
+  x: 2.2
+  y: 2.2
+  description: ["Press peanuts in an LV Screw Press. Filter the oil and use the protein residue for feed."]
+  tasks: [{ id: "4342414700030009", type: "checkmark", title: "Press and filter a batch" }]
+  dependencies: ["4342414700010001"]
+  icon: "productivefarming:peanuts"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "434241470001000A"
+  title: "Permanent Soil"
+  x: 4.4
+  y: 2.2
+  description: ["Improve ordinary farmland with Growth or Yield Fertilizer. Fish meal is an alternate source of growth fertilizer."]
+  tasks: [{ id: "434241470003000A", type: "item", item: { id: "farmingforblockheads:green_fertilizer", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342414700010001"]
+  icon: "farmingforblockheads:green_fertilizer"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "434241470001000B"
+  title: "Mineral Fertilizer"
+  x: 4.4
+  y: 4.4
+  description: ["Wash Fluorapatite and mix it with compost and fertilizer for six Yield Fertilizer."]
+  tasks: [{ id: "434241470003000B", type: "checkmark", title: "Mix a batch of phosphate fertilizer" }]
+  dependencies: ["434241470001000A"]
+  icon: "polyphase:fluorapatite_purified_crushed_ore"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "434241470001000C"
+  title: "Production Farm"
+  x: 6.6
+  y: 2.2
+  description: ["Form a working multifarm and keep its output inventory clear. Route the harvest into storage or machines."]
+  tasks: [{ id: "434241470003000C", type: "checkmark", title: "Harvest with a formed farm" }]
+  dependencies: ["4342414700010001", "43494E4400010010"]
+  icon: "productivefarming:farm_controller"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "434241470001000D"
+  title: "Stable Harvest"
+  x: 8.8
+  y: 4.4
+  description: ["Use Stability in production fields to stack harvested goods. Do not use it to collect breeding stock."]
+  tasks: [{ id: "434241470003000D", type: "item", item: { id: "productivelib:upgrade_stability", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["434241470001000C"]
+  icon: "productivelib:upgrade_stability"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "434241470001000E"
+  title: "Nutrient Water"
+  x: 6.6
+  y: 4.4
+  description: ["Feed a farm Nutrient Water from aquaculture or the existing protein hydrolysate route."]
+  tasks: [{ id: "434241470003000E", type: "checkmark", title: "Supply Nutrient Water to a farm" }]
+  dependencies: ["434241470001000C"]
+  icon: "productivefarming:nutrient_water_bucket"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ ]
+}

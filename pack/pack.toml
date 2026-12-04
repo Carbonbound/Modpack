@@ -1,12 +1,12 @@
 name = "Carbonbound"
 author = "Carbonbound"
-version = "0.1.0-nursery"
+version = "0.1.0-dev-polyphase"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2e367b7a2db89d0398f2198de5c01b0af6d52042011a1536e78628e747abb8c0"
+hash = "33dbb3cf78079ba5e85a90e271484f1384d48ee7b3b0fe524fe5437c3ac225ab"
 
 [versions]
 minecraft = "1.21.1"

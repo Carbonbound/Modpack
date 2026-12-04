@@ -1,0 +1,31 @@
+{
+  "type": "polyphase:pyrolyzing",
+  "item_inputs": [
+    {
+      "tag": "c:sawdust",
+      "count": 8
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "minecraft:charcoal",
+      "count": 1
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:wood_tar",
+      "amount": 125
+    },
+    {
+      "id": "polyphase:pyrolysis_gas",
+      "amount": 250
+    }
+  ],
+  "duration": 160,
+  "energy_per_tick": 96,
+  "conditions": {
+    "minimum_voltage": 128,
+    "temperature_kelvin": 800
+  }
+}

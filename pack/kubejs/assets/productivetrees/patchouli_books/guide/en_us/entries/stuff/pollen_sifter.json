@@ -1,0 +1,16 @@
+{
+  "name": "Pollen Sifter",
+  "icon": "productivetrees:pollen_sifter",
+  "category": "productivetrees:stuff",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivetrees:pollen_sifter",
+      "text": "Feed the sifter leaves from the tree you want pollen from. Each attempt consumes a leaf and takes 30 seconds without upgrades. Time upgrades speed it up. Empty the output before switching species or when it fills."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "productivetrees:pollen_sifter"
+    }
+  ]
+}

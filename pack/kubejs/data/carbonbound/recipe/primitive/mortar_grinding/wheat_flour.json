@@ -1,0 +1,16 @@
+{
+  "type": "polyphase:mortar_grinding",
+  "work_ticks": 90,
+  "item_inputs": [
+    {
+      "item": "minecraft:wheat",
+      "count": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "farm_and_charm:flour",
+      "count": 2
+    }
+  ]
+}

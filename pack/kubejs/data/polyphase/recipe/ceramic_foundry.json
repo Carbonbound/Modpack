@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B B",
+    "H H",
+    "BCB"
+  ],
+  "key": {
+    "B": {
+      "item": "polyphase:refractory_casing"
+    },
+    "H": {
+      "item": "mariculture:heating_component"
+    },
+    "C": {
+      "item": "polyphase:refractory_brick"
+    }
+  },
+  "result": {
+    "id": "polyphase:ceramic_foundry",
+    "count": 1
+  }
+}

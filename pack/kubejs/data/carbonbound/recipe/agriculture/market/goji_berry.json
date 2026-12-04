@@ -1,0 +1,14 @@
+{
+  "type": "farmingforblockheads:market",
+  "category": "farmingforblockheads:seeds",
+  "icon": {
+    "id": "productivefarming:goji_berry",
+    "count": 1
+  },
+  "preset": "conservatory:field_seeds",
+  "result": {
+    "item": "productivefarming:goji_berry",
+    "count": 2
+  },
+  "sortIndex": 160
+}

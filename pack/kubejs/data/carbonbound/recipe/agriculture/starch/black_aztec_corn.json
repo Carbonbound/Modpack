@@ -1,0 +1,32 @@
+{
+  "type": "polyphase:mixing",
+  "item_inputs": [
+    {
+      "item": "productivefarming:black_aztec_corn",
+      "count": 4
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:spent_biomass",
+      "count": 2
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 750
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:starch_slurry",
+      "amount": 1500
+    }
+  ],
+  "duration": 140,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "polyphase:assembling",
+  "item_inputs": [
+    {
+      "item": "polyphase:steel_ring",
+      "count": 2
+    },
+    {
+      "item": "polyphase:steel_spring",
+      "count": 1
+    },
+    {
+      "item": "polyphase:copper_foil",
+      "count": 1
+    },
+    {
+      "item": "spore_and_stem:bouncecap_gel",
+      "count": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:valve_assembly",
+      "count": 1
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128
+  }
+}

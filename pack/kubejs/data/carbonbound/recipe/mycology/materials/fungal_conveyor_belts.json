@@ -1,0 +1,32 @@
+{
+  "type": "polyphase:assembling",
+  "item_inputs": [
+    {
+      "item": "polyphase:drive_assembly",
+      "count": 1
+    },
+    {
+      "item": "spore_and_stem:mycoleather",
+      "count": 2
+    },
+    {
+      "item": "spore_and_stem:mycelial_thread",
+      "count": 2
+    },
+    {
+      "item": "polyphase:iron_rod",
+      "count": 2
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:conveyor",
+      "count": 2
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128
+  }
+}

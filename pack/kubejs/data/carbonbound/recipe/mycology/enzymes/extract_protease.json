@@ -1,0 +1,30 @@
+{
+  "type": "polyphase:solvent_extracting",
+  "item_inputs": [
+    {
+      "item": "polyphase:portobello_biomass",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:purified_water",
+      "amount": 250
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:protease_preparation",
+      "count": 2
+    },
+    {
+      "id": "polyphase:spent_mushroom_substrate",
+      "count": 1
+    }
+  ],
+  "duration": 160,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128
+  }
+}

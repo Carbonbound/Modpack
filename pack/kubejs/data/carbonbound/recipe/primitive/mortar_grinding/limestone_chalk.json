@@ -1,0 +1,16 @@
+{
+  "type": "polyphase:mortar_grinding",
+  "work_ticks": 100,
+  "item_inputs": [
+    {
+      "item": "mariculture:limestone",
+      "count": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "mariculture:chalk",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "polyphase:assembling",
+  "item_inputs": [
+    {
+      "item": "spore_and_stem:mycelial_thread",
+      "count": 1
+    },
+    {
+      "item": "spore_and_stem:lumen_spores",
+      "count": 2
+    },
+    {
+      "item": "minecraft:glass_pane",
+      "count": 2
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "spore_and_stem:glowcap_lantern",
+      "count": 2
+    }
+  ],
+  "duration": 100,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

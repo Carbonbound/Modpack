@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " BG",
+    " ZB",
+    "M  "
+  ],
+  "key": {
+    "B": {
+      "tag": "c:dyes/black"
+    },
+    "G": {
+      "tag": "c:nuggets/gold"
+    },
+    "Z": {
+      "tag": "c:storage_blocks/iron"
+    },
+    "M": {
+      "item": "polyphase:iron_plate"
+    }
+  },
+  "result": {
+    "id": "modularbees:electrode_iron",
+    "count": 1
+  }
+}

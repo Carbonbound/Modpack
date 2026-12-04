@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#f0e2b9",
+  "secondaryColor": "#b7944b",
+  "flowerItem": "polyphase:starch",
+  "selfbreed": true,
+  "createComb": true,
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
+}

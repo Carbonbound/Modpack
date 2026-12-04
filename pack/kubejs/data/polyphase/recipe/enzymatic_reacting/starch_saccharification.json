@@ -1,0 +1,37 @@
+{
+  "type": "polyphase:enzymatic_reacting",
+  "item_inputs": [
+    {
+      "item": "polyphase:starch",
+      "count": 4
+    },
+    {
+      "item": "polyphase:amylase_preparation",
+      "count": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "minecraft:sugar",
+      "count": 8
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "tag": "c:purified_water",
+      "amount": 500
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "minecraft:water",
+      "amount": 500
+    }
+  ],
+  "duration": 160,
+  "energy_per_tick": 256,
+  "conditions": {
+    "minimum_voltage": 512,
+    "temperature_kelvin": 320
+  }
+}

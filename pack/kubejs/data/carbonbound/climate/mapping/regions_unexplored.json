@@ -1,0 +1,147 @@
+[
+  {
+    "selector": "regions_unexplored:steppe",
+    "profile": "polyphase:steppe",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:outback",
+    "profile": "polyphase:hot_desert",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:sparse_rainforest",
+    "profile": "polyphase:monsoon",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:rainforest",
+    "profile": "polyphase:rainforest",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:tropics",
+    "profile": "polyphase:rainforest",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:redwoods",
+    "profile": "polyphase:oceanic",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:dry_bushland",
+    "profile": "polyphase:steppe",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:frozen_tundra",
+    "profile": "polyphase:tundra",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:bayou",
+    "profile": "polyphase:humid_subtropical",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:old_growth_bayou",
+    "profile": "polyphase:humid_subtropical",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:autumnal_maple_forest",
+    "profile": "polyphase:continental",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:bamboo_forest",
+    "profile": "polyphase:rainforest",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:clover_plains",
+    "profile": "polyphase:continental",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:cold_boreal_taiga",
+    "profile": "polyphase:subarctic",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:cold_deciduous_forest",
+    "profile": "polyphase:subarctic",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:eucalyptus_forest",
+    "profile": "polyphase:savanna",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:flower_fields",
+    "profile": "polyphase:continental",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:frozen_pine_taiga",
+    "profile": "polyphase:subarctic",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:fungal_fen",
+    "profile": "polyphase:subarctic",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:hyacinth_deeps",
+    "profile": "polyphase:tundra",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:magnolia_woodland",
+    "profile": "polyphase:continental",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:marsh",
+    "profile": "polyphase:continental",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:mauve_hills",
+    "profile": "polyphase:continental",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:pine_slopes",
+    "profile": "polyphase:subarctic",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:prairie",
+    "profile": "polyphase:savanna",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:rocky_meadow",
+    "profile": "polyphase:continental",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:rocky_reef",
+    "profile": "polyphase:rainforest",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:tropical_river",
+    "profile": "polyphase:rainforest",
+    "priority": 20
+  },
+  {
+    "selector": "regions_unexplored:wisteria_grove",
+    "profile": "polyphase:continental",
+    "priority": 20
+  }
+]

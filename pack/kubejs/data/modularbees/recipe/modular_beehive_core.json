@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P1P",
+    "BHB",
+    "P2P"
+  ],
+  "key": {
+    "1": {
+      "item": "productivelib:upgrade_simulator"
+    },
+    "2": {
+      "item": "productivelib:upgrade_adult"
+    },
+    "P": {
+      "item": "modularbees:scented_plank"
+    },
+    "B": {
+      "item": "polyphase:aluminium_plate"
+    },
+    "H": {
+      "tag": "productivebees:advanced_beehives"
+    }
+  },
+  "result": {
+    "id": "modularbees:modular_beehive_core",
+    "count": 1
+  }
+}

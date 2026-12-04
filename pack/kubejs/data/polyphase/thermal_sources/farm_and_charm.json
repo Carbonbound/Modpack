@@ -1,0 +1,6 @@
+{
+  "required_mod": "farm_and_charm",
+  "blocks": ["farm_and_charm:stove"],
+  "state": {"lit": "true"},
+  "heat_per_tick": 80
+}

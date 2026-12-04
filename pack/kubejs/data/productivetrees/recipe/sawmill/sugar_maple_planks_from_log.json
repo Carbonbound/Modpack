@@ -1,0 +1,26 @@
+{
+  "type": "productivetrees:sawmill",
+  "input": {
+    "type": "neoforge:difference",
+    "base": {
+      "tag": "productivetrees:sugar_maple_logs"
+    },
+    "subtracted": [
+      {
+        "item": "productivetrees:sugar_maple_log"
+      },
+      {
+        "item": "productivetrees:sugar_maple_wood"
+      }
+    ]
+  },
+  "output": {
+    "count": 6,
+    "id": "productivetrees:sugar_maple_planks"
+  },
+  "secondary": {
+    "count": 2,
+    "id": "productivetrees:sawdust"
+  },
+  "tertiary": {}
+}

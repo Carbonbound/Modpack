@@ -1,0 +1,34 @@
+{
+  "type": "polyphase:mixing",
+  "item_inputs": [
+    {
+      "item": "polyphase:fluorapatite_purified_crushed_ore",
+      "count": 1
+    },
+    {
+      "item": "farmersdelight:organic_compost",
+      "count": 2
+    },
+    {
+      "item": "farm_and_charm:fertilizer",
+      "count": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "farmingforblockheads:green_fertilizer",
+      "count": 6
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 250
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

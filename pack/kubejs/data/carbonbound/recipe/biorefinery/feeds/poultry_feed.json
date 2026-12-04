@@ -1,0 +1,28 @@
+{
+  "type": "polyphase:mixing",
+  "item_inputs": [
+    {
+      "tag": "carbonbound:feed_grains",
+      "count": 2
+    },
+    {
+      "item": "polyphase:protein_residue",
+      "count": 1
+    },
+    {
+      "item": "minecraft:wheat_seeds",
+      "count": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "farm_and_charm:chicken_feed",
+      "count": 6
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

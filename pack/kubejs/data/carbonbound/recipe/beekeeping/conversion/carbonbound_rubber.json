@@ -1,0 +1,15 @@
+{
+  "type": "productivebees:bee_conversion",
+  "source": "minecraft:bee",
+  "result": "productivebees:carbonbound_rubber",
+  "item": {
+    "item": "productivetrees:rubber"
+  },
+  "chance": 1,
+  "neoforge:conditions": [
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "productivebees:carbonbound_rubber"
+    }
+  ]
+}

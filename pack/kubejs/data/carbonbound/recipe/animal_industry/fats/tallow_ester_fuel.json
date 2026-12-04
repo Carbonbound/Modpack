@@ -1,0 +1,29 @@
+{
+  "type": "polyphase:catalytic_reacting",
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:rendered_tallow",
+      "amount": 1000
+    },
+    {
+      "fluid": "polyphase:ethanol",
+      "amount": 250
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:ester_fuel",
+      "amount": 875
+    },
+    {
+      "id": "polyphase:glycerol",
+      "amount": 250
+    }
+  ],
+  "duration": 180,
+  "energy_per_tick": 384,
+  "conditions": {
+    "minimum_voltage": 512,
+    "temperature_kelvin": 335
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "primaryColor": "#cdcdcd",
+  "secondaryColor": "#804f40",
+  "particleColor": "#b6b6b6",
+  "flowerItem": "polyphase:raw_hematite",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
+}

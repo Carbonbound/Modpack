@@ -1,0 +1,21 @@
+{
+  "type": "polyphase:extracting",
+  "item_inputs": [
+    {
+      "item": "naturalist:fat",
+      "count": 4
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:rendered_tallow",
+      "amount": 500
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32,
+    "temperature_kelvin": 370
+  }
+}

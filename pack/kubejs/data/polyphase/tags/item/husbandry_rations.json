@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "polyphase:poultry_ration",
+    "polyphase:cattle_ration",
+    "polyphase:small_ruminant_ration",
+    "polyphase:pig_ration"
+  ]
+}

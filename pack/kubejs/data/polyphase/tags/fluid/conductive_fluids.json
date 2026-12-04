@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "hybrid_aquatic:brine", "required": false},
+    {"id": "hybrid_aquatic:flowing_brine", "required": false}
+  ]
+}

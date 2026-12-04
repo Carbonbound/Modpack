@@ -1,0 +1,11 @@
+{
+  "primaryColor": "#E9EBE7",
+  "secondaryColor": "#804f40",
+  "flowerItem": "polyphase:raw_sphalerite",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
+}

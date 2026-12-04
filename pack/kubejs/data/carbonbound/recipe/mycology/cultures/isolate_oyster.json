@@ -1,0 +1,31 @@
+{
+  "type": "polyphase:fermenting",
+  "item_inputs": [
+    {
+      "item": "productivefarming:oyster_mushroom",
+      "count": 1
+    },
+    {
+      "item": "polyphase:starch",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 250
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:oyster_culture",
+      "count": 2
+    }
+  ],
+  "duration": 180,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32,
+    "temperature_kelvin": 302
+  }
+}

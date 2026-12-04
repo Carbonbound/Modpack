@@ -1,0 +1,23 @@
+{
+  "mod_priorities": [
+    "minecraft"
+  ],
+  "priority_overrides": {},
+  "stone_variants": [],
+  "tags": [
+    "c:storage_blocks/copper",
+    "c:storage_blocks/gold",
+    "c:storage_blocks/iron"
+  ],
+  "ignored_tags": [],
+  "ignored_items": [
+    "minecraft:(waxed_|exposed_|weathered_|oxidized_).*"
+  ],
+  "ignored_recipe_types": [
+    "cucumber:shaped_tag"
+  ],
+  "ignored_recipe_ids": [],
+  "recipe_viewer_hiding": true,
+  "loot_unification": true,
+  "ignored_loot_tables": []
+}

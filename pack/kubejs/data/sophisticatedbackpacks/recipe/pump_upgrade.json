@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedbackpacks:pump_upgrade"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ],
+  "type": "sophisticatedcore:upgrade_next_tier",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "sophisticatedbackpacks:upgrade_base"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "S": {
+      "item": "minecraft:sticky_piston"
+    },
+    "U": {
+      "item": "minecraft:bucket"
+    },
+    "A": {
+      "item": "polyphase:control_module"
+    },
+    "C": {
+      "item": "polyphase:electric_motor"
+    }
+  },
+  "pattern": [
+    "AUC",
+    "PBS",
+    "GUG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedbackpacks:pump_upgrade"
+  }
+}

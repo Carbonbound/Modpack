@@ -1,0 +1,26 @@
+{
+  "type": "polyphase:solvent_extracting",
+  "duration": 180,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128
+  },
+  "item_inputs": [
+    {
+      "item": "polyphase:protein_residue",
+      "count": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:protease_preparation",
+      "count": 2
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:fermentation_broth",
+      "amount": 1000
+    }
+  ]
+}

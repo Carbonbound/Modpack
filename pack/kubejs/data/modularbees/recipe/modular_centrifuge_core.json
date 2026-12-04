@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "N1N",
+    "WCW",
+    "N2N"
+  ],
+  "key": {
+    "1": {
+      "item": "productivelib:upgrade_entity_filter"
+    },
+    "2": {
+      "item": "polyphase:reinforced_control_module"
+    },
+    "N": {
+      "item": "polyphase:aluminium_plate"
+    },
+    "W": {
+      "tag": "c:storage_blocks/wax"
+    },
+    "C": {
+      "item": "productivebees:powered_centrifuge"
+    }
+  },
+  "result": {
+    "id": "modularbees:modular_centrifuge_core",
+    "count": 1
+  }
+}

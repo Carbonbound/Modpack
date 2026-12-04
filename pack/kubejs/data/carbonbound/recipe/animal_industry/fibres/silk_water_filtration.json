@@ -1,0 +1,36 @@
+{
+  "type": "polyphase:membrane_separating",
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 1500
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:purified_water",
+      "amount": 1350
+    },
+    {
+      "id": "minecraft:water",
+      "amount": 150
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 80,
+  "conditions": {
+    "minimum_voltage": 128
+  },
+  "advanced": {
+    "item_catalysts": [
+      {
+        "ingredient": {
+          "item": "polyphase:technical_silk_cloth",
+          "count": 1
+        },
+        "scope": "shared",
+        "damage_per_operation": 1
+      }
+    ]
+  }
+}

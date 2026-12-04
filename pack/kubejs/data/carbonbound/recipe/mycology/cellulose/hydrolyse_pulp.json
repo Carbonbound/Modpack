@@ -1,0 +1,31 @@
+{
+  "type": "polyphase:enzymatic_reacting",
+  "item_inputs": [
+    {
+      "item": "polyphase:cellulose_pulp",
+      "count": 4
+    },
+    {
+      "item": "polyphase:cellulase_preparation",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:purified_water",
+      "amount": 750
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:cellulose_hydrolysate",
+      "amount": 1000
+    }
+  ],
+  "duration": 240,
+  "energy_per_tick": 256,
+  "conditions": {
+    "minimum_voltage": 512,
+    "temperature_kelvin": 320
+  }
+}

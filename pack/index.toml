@@ -1,6 +1,58 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/adchimneys-common.toml"
+hash = "2802f71110d739e4673156f039bd9092ec8346352b989c72f2d1070bc52a9d54"
+
+[[files]]
+file = "config/adchimneys/Emitters/polyphase$advanced_crusher.cfg"
+hash = "b980f2f577e4b9f1768d9b874824712f1b715923546110d305e18f7eabdc36e4"
+
+[[files]]
+file = "config/adchimneys/Emitters/polyphase$biofuel_generator.cfg"
+hash = "d523ac505590d09c35726857bf2232834b82ba450a7aead814e2f771bd63de1f"
+
+[[files]]
+file = "config/adchimneys/Emitters/polyphase$ceramic_firebox.cfg"
+hash = "8f697c9f2edd8f5c20f6f7c463beb0f150448d215b39c316ce93858f1d235d51"
+
+[[files]]
+file = "config/adchimneys/Emitters/polyphase$coal_generator.cfg"
+hash = "b96f8317b1d17ac1af3a43aea9855c8ddeb8a874303484cc073885063983f344"
+
+[[files]]
+file = "config/adchimneys/Emitters/polyphase$coke_oven.cfg"
+hash = "f7de209304bc9c3e90242419b03b71bc92292aecae9a9d0a016afd5f3e7cc4c8"
+
+[[files]]
+file = "config/adchimneys/Emitters/polyphase$combustion_generator.cfg"
+hash = "adc65f7f02f7082f404a3233257fbf9c368b8797dab2c94eb76776c64d190c09"
+
+[[files]]
+file = "config/adchimneys/Emitters/polyphase$crusher.cfg"
+hash = "eb2c3b27245c55839038ea0ba3bc97f889f6d1272b94f99cdece200eed6a1218"
+
+[[files]]
+file = "config/adchimneys/Emitters/polyphase$fuel_heater.cfg"
+hash = "f15edfdc69d5ec6caf921bf77cea52e52b542e4c59e1c8658a05266a4dd1137c"
+
+[[files]]
+file = "config/adchimneys/Emitters/polyphase$gas_turbine.cfg"
+hash = "cd6bd1917363edd0bdc995b3a5a35c510269a712d6e7fdefe0afc4bd5c1eb565"
+
+[[files]]
+file = "config/adchimneys/Emitters/polyphase$hv_crusher.cfg"
+hash = "f1a221e3054213cb47fc60fc8557ebbbbf6d287dbc64efd7eeac37b88c21d5c2"
+
+[[files]]
+file = "config/adchimneys/Emitters/polyphase$industrial_crusher.cfg"
+hash = "94c2ca598e5204ab9ca55ad40c77e5845bf64437b7b6bcb22b203bbf362ac13b"
+
+[[files]]
+file = "config/adchimneys/Emitters/polyphase$pyrolysis_kiln.cfg"
+hash = "0ba0c7254a0d178feba1eda12caf7c4b6f3c302a6fddfe20134681fef3ef4cf4"
+
+[[files]]
 file = "config/adpother-common.toml"
 hash = "f374378c5d29bc9215c930f32518cf8495b6ce7f2e7639a4bd6fdd13a6dc7ead"
 
@@ -11,6 +63,66 @@ hash = "40a34de49e8fe598b75d34e871f2ad5f044f3bc9f4661d1576ffd09ade722934"
 [[files]]
 file = "config/adpother/Emitters/minecraft$lava.cfg"
 hash = "f95479c51c6ce0d1d171031ed1b91de9648ee99d235eac5192da115c3c9d78ca"
+
+[[files]]
+file = "config/adpother/Emitters/polyphase$advanced_crusher.cfg"
+hash = "b87febcd610a59522b8c27afd2c8a19a906c6736fae10852b6eb62e879704c9f"
+
+[[files]]
+file = "config/adpother/Emitters/polyphase$biofuel_generator.cfg"
+hash = "4555136e974fb79a13e8aa4825335edd991c70fd605b67a4bf57e44f3f4bcfa9"
+
+[[files]]
+file = "config/adpother/Emitters/polyphase$ceramic_firebox.cfg"
+hash = "20967ebfb9a381e21ac96d9f98beefef75ccb5dc1efe578c7342e1a7745b5b95"
+
+[[files]]
+file = "config/adpother/Emitters/polyphase$coal_generator.cfg"
+hash = "6b383befd7e6dc36f81ce96c6df045e4a0e9b49fe25b3318255d52d4083e1c36"
+
+[[files]]
+file = "config/adpother/Emitters/polyphase$coke_oven.cfg"
+hash = "d7e7c2bbf2c439a2c2f325ffa098d7eaafd6e19d164d5bb16e450886859188c0"
+
+[[files]]
+file = "config/adpother/Emitters/polyphase$combustion_generator.cfg"
+hash = "287206a73c3ea9cea4cde332241ff6a0e51d9c0d6844541972843d9122caf38e"
+
+[[files]]
+file = "config/adpother/Emitters/polyphase$crusher.cfg"
+hash = "dc52259cf466c82972479202d2769b2791540c0d747f545a502b533c6f035394"
+
+[[files]]
+file = "config/adpother/Emitters/polyphase$fuel_heater.cfg"
+hash = "65a3e551ff2d7b5a36abfeed3dcfdc6c7777b3067f18c5c2d6db86a02ec25ae9"
+
+[[files]]
+file = "config/adpother/Emitters/polyphase$gas_turbine.cfg"
+hash = "4b1891592d7fa23791185ba0bb1ce739519de81bd00b8298ce54f87e5fcca4a0"
+
+[[files]]
+file = "config/adpother/Emitters/polyphase$hv_crusher.cfg"
+hash = "51f0d83345c1469817b7cdd91317d8adeb395cdb7b0bb4efac89a9ce244422fd"
+
+[[files]]
+file = "config/adpother/Emitters/polyphase$industrial_crusher.cfg"
+hash = "afed5f769f4b6ebe537ba76c4e8e62b187c873196b5e6e4d50475a9d6ffc4bca"
+
+[[files]]
+file = "config/adpother/Emitters/polyphase$pyrolysis_kiln.cfg"
+hash = "b2c4027329f4ca0db44702a2a3f1fe6620d82299405f5567a63c46f8f28b2d54"
+
+[[files]]
+file = "config/adpother/Pollutants/carbon.cfg"
+hash = "dedb64a7e24854c267fb688085fd73961a8b0f07f3a44f51a1e36e6895011c2e"
+
+[[files]]
+file = "config/adpother/Pollutants/dust.cfg"
+hash = "49093dfbed36144d711e8f1d2fd2f350fd0e709f29ede063d74890e6df7e439f"
+
+[[files]]
+file = "config/adpother/Pollutants/sulfur.cfg"
+hash = "8f1b6a47efc708c6f4cb6fd34e31dbaf770f746b05b2c310ed211cd487940f87"
 
 [[files]]
 file = "config/ae2-common.toml"
@@ -29,8 +141,12 @@ file = "config/almostunified/tags.json"
 hash = "a16551f507f6ed363ac9245ba96503d11ba9b7b9f737557608b6b4f178af5bab"
 
 [[files]]
+file = "config/almostunified/unification/functional_storage_blocks.json"
+hash = "9819ab3c31677dce7435f40e4ade6aa6b193390e4b733be9914cbfa82deb84ee"
+
+[[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "7b9a0d0e75db47c23045f69ff0a63a5a089ad336cddb865537f0c4b19b45f516"
+hash = "05d4098c7a8dabf7f322d4d4846a7c582748c521008c11851d35aaab967b616c"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
@@ -41,20 +157,48 @@ file = "config/extendedae-common.toml"
 hash = "a5ecdd9e3dd3c30a2b07eb4ffe1d33506462c1907d570b99febb9ddadf3a03cf"
 
 [[files]]
+file = "config/farm_and_charm-common.toml"
+hash = "0dd10d49acf03614aaf97ce8076dcd4a1521030c890f64a802f4dbc95be1d8e3"
+
+[[files]]
 file = "config/farmingforblockheads-common.toml"
-hash = "1983ef929844bddb80a34f0f3ecf7b55186b0b819ce5abe2626a503b5387d076"
+hash = "44cb9c4c19d9a13a3cdc3aff8c38c0d1220d3d129e78f862ea0aea99d955146f"
 
 [[files]]
 file = "config/fml.toml"
 hash = "2e31b69f452203e1fe7315b950ef7b7b1a1519ef44f5e6364d86967101bf43e8"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/4342414700000001.snbt"
+hash = "e1ea6e349a36ba3c4e2af32c710281fbf2979a88638c89e56c9f6379eb10d0de"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/4342424500000001.snbt"
+hash = "f4a1850b7daa7031e74aaef663b6c1a06144b8e795188586a2a12205c7fc914b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/4342494e00000003.snbt"
+hash = "478e5ca4da67f1c1902b25b98d91d1d28b1b970ad30cc3ceb178aaf625247add"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/4342494e00000004.snbt"
+hash = "f0f81192a4445b6e017e9a7eb77f806cad18582d2987e86c69c33314ff1fa3bd"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/4342494e00000005.snbt"
+hash = "9f91c62e93837803d322eecfffe2057a36afff3ccf91036ed338ed3cac4f8ca0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/4342494e00000006.snbt"
+hash = "89e1ded8903b2f3eb4a5f1c835d8262991fb4aff74580eda4fbc0d99f32c74b2"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/43424E4400000004.snbt"
-hash = "523145bc51141c2ff8b86bbcfb86a25baaf3971bb6503205f290bdf171252ca6"
+hash = "3816569c80743298b95d163b22cba9c7599e254a7c1aded10acf317bd6d2ef08"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/4649454c00000001.snbt"
-hash = "eaeee161c8ed094617c41decb845054a72aeddd14565a15673669aac0eeb7c7e"
+hash = "2a7b5cc746b28cffd334911a77b0fdeade6ea29495cf7d2f872c9b31077feaa4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
@@ -101,6 +245,26 @@ file = "config/pingwheel.server.json"
 hash = "82d4b0744e5d7616153511e904a4831156320dbfc6b6fea01810dc55be030cc3"
 
 [[files]]
+file = "config/polyphase-materials.toml"
+hash = "6c3563cd1d1ce8bb98dc7872cb7d669611610f87991cf9c532a02f261b351961"
+
+[[files]]
+file = "config/productivefarming-server.toml"
+hash = "4364950e8d39bffad36eea89c621e2217c18f1c213eb61815647dc67ddccbb97"
+
+[[files]]
+file = "config/productivefarming-startup.toml"
+hash = "736285c1329a80c4c37708d1542fdbba0a22e7d334c84bac2f0b9d8325c2001b"
+
+[[files]]
+file = "config/productivetrees-server.toml"
+hash = "124c6bec822bb04028b2eb3893f23d580f720e4346da1e8f414185ddd6a46be8"
+
+[[files]]
+file = "config/solcarrot-server.toml"
+hash = "a58a0e79d2d3a2dc1543258edbffb722b73966b37797fb840a8584e6317516ed"
+
+[[files]]
 file = "config/tectonic.json"
 hash = "d4215b51a4279b25b9864071eebb3416fb1a316ab2c08c53484a12b87c22c18a"
 
@@ -125,8 +289,32 @@ file = "defaultconfigs/neoecoae-server.toml"
 hash = "3b6a53cf43ea00e4ea44f4c6c9e4477cdbcf0241860d236b54be61b8920bbc87"
 
 [[files]]
+file = "defaultconfigs/productivelib-server.toml"
+hash = "1dd6de03119b4b2c72ce7ef1d301a1f0654144df6dc41d0f79c6a994bb1661a7"
+
+[[files]]
+file = "defaultconfigs/sophisticatedbackpacks-server.toml"
+hash = "0a35cf0ff121b83ec2a1807fd37d21e7f8a1fead68317d87b1b32960a83b7a2f"
+
+[[files]]
+file = "kubejs/assets/productivebees/lang/en_us.json"
+hash = "de9c92f6af54817e81d193828efa1cfe018a13eef0a6438cd157e5f4eb9f0349"
+
+[[files]]
+file = "kubejs/assets/productivetrees/patchouli_books/guide/en_us/entries/guide/start.json"
+hash = "4e0250c4b989233468be58983fc596b02217f0cd4012b2140371afcc1b6132e3"
+
+[[files]]
 file = "kubejs/assets/productivetrees/patchouli_books/guide/en_us/entries/stuff/pollen_sieve.json"
 hash = "67e041cc728478438ca623206c6727e1a113dc77e23041178f63c560641b45cf"
+
+[[files]]
+file = "kubejs/assets/productivetrees/patchouli_books/guide/en_us/entries/stuff/pollen_sifter.json"
+hash = "da6af71e0a353dbb64805f6614bc9182e0857fa496289143f3d16b7713e52037"
+
+[[files]]
+file = "kubejs/assets/productivetrees/patchouli_books/guide/en_us/entries/stuff/sawmill.json"
+hash = "9e8855ab02e682143270ef5c30be315ce4479215ca9a1ed564c8d4fd4b617a39"
 
 [[files]]
 file = "kubejs/assets/productivetrees/patchouli_books/guide/en_us/entries/treetap/maple_syrup.json"
@@ -185,6 +373,10 @@ file = "kubejs/data/c/tags/item/crops/corn.json"
 hash = "920b128a9961806d6aef5faac1776490655915a6597442be8420ad4d079c0824"
 
 [[files]]
+file = "kubejs/data/c/tags/item/crops/tomato.json"
+hash = "3767f94708c4b33224852a926c408d70e7a107753d97af7a8c62357cf75898b3"
+
+[[files]]
 file = "kubejs/data/c/tags/item/doughs.json"
 hash = "ba9866ac666ad8748aaf605316d6a0111378fb5adfb136dbbce2ffbf34889202"
 
@@ -197,6 +389,10 @@ file = "kubejs/data/c/tags/item/flours.json"
 hash = "9891b89ea4d1a77b4c5aeb2e1ef3f26b7c7dea9ea074c8ca18a4ec41ec58f8ee"
 
 [[files]]
+file = "kubejs/data/c/tags/item/foods/berry.json"
+hash = "996c6bb8007e5718d86cc0fec2fb76815ccccdf4e0453fc7ade838e9f794df94"
+
+[[files]]
 file = "kubejs/data/c/tags/item/grain/corn.json"
 hash = "1436a96765259a7ccb1f163d2f39fdafc9efe10dc39cc76b16b573c1db92b8c1"
 
@@ -205,8 +401,32 @@ file = "kubejs/data/c/tags/item/grains/corn.json"
 hash = "1436a96765259a7ccb1f163d2f39fdafc9efe10dc39cc76b16b573c1db92b8c1"
 
 [[files]]
+file = "kubejs/data/c/tags/item/rubbers/natural.json"
+hash = "323e77cfe8805b934abf06d33b92a1d3de12992beb1f3f5df86ff99ce7656ddc"
+
+[[files]]
+file = "kubejs/data/c/tags/item/rubbers/neoprene.json"
+hash = "ccdbd8c355b52d14fc61f1c67764a35bb17d3e86956dc34a7bec80eb73e0baab"
+
+[[files]]
 file = "kubejs/data/c/tags/item/salts.json"
 hash = "0737265a59f41dfff99755ac048f9408ef8956768fce146d65c5220367835de2"
+
+[[files]]
+file = "kubejs/data/c/tags/item/salts/sodium_chloride.json"
+hash = "897396ea75c09108a4e86f8a7ccf2bc3cbd2ef5049ed06f5d5087bf67bd28c45"
+
+[[files]]
+file = "kubejs/data/carbonbound/climate/mapping/ae2.json"
+hash = "380c1746eb39df46fd0a0b3760da3a86d17dec7b45b00f9abbcab59ba975e33d"
+
+[[files]]
+file = "kubejs/data/carbonbound/climate/mapping/hybrid_aquatic.json"
+hash = "8448fe5f8dab4846be72b204f87a98faf63534fa634ab10d65f5704c68b9d201"
+
+[[files]]
+file = "kubejs/data/carbonbound/climate/mapping/regions_unexplored.json"
+hash = "3a9579c2f63ebe023534f5fec587465c6c6d11258f1b8281968641bd4fb6217f"
 
 [[files]]
 file = "kubejs/data/carbonbound/loot_table/primitive/crate_treasure.json"
@@ -217,12 +437,556 @@ file = "kubejs/data/carbonbound/market_presets/pumpkin_seed_exchange.json"
 hash = "a227a3b065adda227e3516a42a312fa0ebfd376d0302442b323b7f57f3f7647e"
 
 [[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/culinary/beefsteak_sauce.json"
+hash = "48aaec39cfd4d4313bc93f31730197ca25846b96d27d8975af4e717740dd5b89"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/culinary/golden_fruit_salad.json"
+hash = "ffcd691589efc0b0ef254682dcacd6a0b70d06ac164a7572d1b7c6d8a1d5869f"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/culinary/miracle_fruit_salad.json"
+hash = "177605e5893f9036d4709ae7a0e69487f1471ce8fa4f05a51352037d1f772e18"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/culinary/pepper_salad.json"
+hash = "fd78c2cebd527e4c33e2ab26c8f390c814c770981feb3264177bcf14740ef0c8"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/culinary/rainbow_salad.json"
+hash = "f873caa03b2e5591bae6cda4056d107340a2285bc7a1cf2876c9c5049327d797"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/culinary/white_pepper_salad.json"
+hash = "0552892ad5867fd39bb71775f69029df495316b6a8c7a77ca18a224819af1c48"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/fertilizer/fish_growth.json"
+hash = "13ffb18326e13ea4333aefbd2f8c0c4634186a2d8aef66f48689fca362bb04b4"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/fertilizer/phosphate_soil.json"
+hash = "57b9f06983f7c171ac97c5d083747830b01d268437c45353a1a540316cd5c2bd"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/fibres/flax_string.json"
+hash = "b5e2f5aaa9843d0a66f72f2f984c62738759c564e9b6c2580a9fc4fb2d680424"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/fibres/jute_string.json"
+hash = "318e30963dd8ce0af7646697281c4d2be6006ead7c5461242fab9ab568d0e7c1"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/arrowroot.json"
+hash = "9feeaa81a74b239d140897c7d9eac47a4e405f882078d94905f68b75ee818abe"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/barley_seeds.json"
+hash = "af55019e787a056429f1032be3da64a61ea0da7c66bc91ca2bb526d8f76a97f2"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/cassava.json"
+hash = "084b98d4550c133e7230d08fca00aad7eb19c4132b83524661ebe252c4025288"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/cherry_tomato.json"
+hash = "41a27794cf18642b84ea2dda346a53d2c97bdde493377adb90813084b28c3d96"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/flax_seeds.json"
+hash = "232fa98bacdf90cb48c8388aacf00af2531878639595bed0e4c4e5d9d3390179"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/goji_berry.json"
+hash = "b1db9611aa28fd1089d09fc3b2b7d5a278fbb6a59ae581c1afce6eac3e5bf9fb"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/green_bell_pepper.json"
+hash = "50ef0dad1d546f6fdc30aedd858314b7fd44b4d51e86abccf327ec5fd1bcef56"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/green_grape_seeds.json"
+hash = "e691db9181e9580f004bd618efa96915dfb0f5920f6bf6e4f816ba37dd0fd92e"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/jute_seeds.json"
+hash = "b6c45ab99d0e1effe20b37208aea9605be6dd67fbdc25bd7d6502dce625533c2"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/peanuts.json"
+hash = "0c1610360378931f90a96f3dd34df216e7fbc1f26b114b64ec1fd892cf947974"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/raspberry.json"
+hash = "dbe3c9556311a82fdcae7476751a3b01a7f04e6ac2a8b4421315e3e0dc37a0fd"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/red_bell_pepper.json"
+hash = "4029a728a2132370786fce0f75eafdf907ccf79d42be71db302f963cd1ed7b7e"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/red_grape_seeds.json"
+hash = "13a2597e5d6d63beda8144057d9e31c0954a70368e849b6b899d0c1cb1c36d39"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/roma_tomato.json"
+hash = "5149bf89d4eca4b26f84314fd79a871ada5fc8aa4bebecf419b8d92634f04069"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/sugar_beet_seeds.json"
+hash = "ba6298be7158af36d0ab71b796d092f0163e2e2af4c2bb065dc080b8078062cd"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/market/yellow_bell_pepper.json"
+hash = "994ab8ad71d46dd2157271e71cf83206262703c2654b05ff3a1f58acb3c916b7"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/oil/peanut_press.json"
+hash = "b297ed323aed6babd959551dfabafb06a5e88bed217b1f60ddbc021995a116e2"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/pigments/black_aztec_corn.json"
+hash = "64581f33c4b38344f32219c57e6e0f9b520ef8974730563793d7db83c8265ae9"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/pigments/black_beauty_tomato.json"
+hash = "dae888a7f1b2ecb174ffe2556f2ae9878775f98ea433082710a496655247f6c9"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/pigments/black_bell_pepper.json"
+hash = "ea93c93c32f940853b89d2f2fa7b9bc9e9259ce5ff6501beeb9f37f157d21877"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/pigments/blue_beauty_tomato.json"
+hash = "3d66909d79cbe17e3febe54ab8b246a4ef021aa1f9c9d08794506f9ba5a0521c"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/pigments/blue_jade_corn.json"
+hash = "3e2c43ba2adf66ccb48a06f176075aaa0920ea476a813d2fdc71622114e4bfd9"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/pigments/chocolate_pear_tomato.json"
+hash = "97f8028b3824b2442fba2613fe988f74d05d2174908eb9667d2cc11e7c7ce6f5"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/pigments/orange_bell_pepper.json"
+hash = "4a9cc208754fe8e49d3838a519ec21974ee1fb9ebe53284478ede8408deb75ed"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/pigments/purple_bell_pepper.json"
+hash = "8317917986010a5be3c64a6671de8ee97bcc83131079c75f7c01e72272cf3369"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/pigments/rainbow_blue.json"
+hash = "b7974702cd8166923a30f659360c25840c79a6a3e2c3d8c9f7b2c07fde26f6b3"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/pigments/rainbow_red.json"
+hash = "920f620ea5b3129bcf557ccf68357725ceac92ae532bd2029c8239ef7748e9c2"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/pigments/rainbow_yellow.json"
+hash = "d67710b48e7a72a4f8ab6c12ac49c649b2c1f02ef99949931bc2c0fa8aa757ef"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/pigments/sungold_tomato.json"
+hash = "99dded1649700092d17957b86a8a674bfc5507b9ab2396ce96208368c67da634"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/pigments/white_bell_pepper.json"
+hash = "49a0636916705dd712ad2a9dc7861d0ae9a96d3064af864838340cfe8b441ca7"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/pigments/white_wonder_tomato.json"
+hash = "3552b08601e23365ccd11674bca4454d19137440e470d3b2c429095f9ec4ce75"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/pigments/yellow_pear_tomato.json"
+hash = "f8b34c51ea2815678ab906a369f89e66351a8806a306377a585818e978293a75"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/starch/black_aztec_corn.json"
+hash = "08fbd8f4b5a3c9158bdfbd121b88917e2ea61aa631b1ff3bf2c4cd66d43ccb12"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/starch/blue_jade_corn.json"
+hash = "c3cfff7cedbcc4c0ac306878a12d196b130a25305f1a8762ee7e60991ede5d8a"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/starch/rainbow_corn.json"
+hash = "fa2bbc30baede2039bc36a383337d0d36fac509757983c033f09e3d246d305ef"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/starch/sugar_pearl_corn.json"
+hash = "64fad04f7039fd98f39fd1df4423873d84ad9e83c51d0bb30aab85895613c8ec"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/starch/yellow_dent_corn.json"
+hash = "9b5c21e456325ce9db212dc3ba97d841b5585f7810df1b58655bbdc90832f6c1"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/sugar/concord_grape.json"
+hash = "20b3d05225eae091f29c744afb8603b1a13c1512c4f84fc1dfd455ab62be973a"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/sugar/cotton_candy_grape.json"
+hash = "d897368e01c9225a63801819a46ed70f29fe0424755fadd99e732f124475dc9a"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/agriculture/sugar/sugar_pearl_corn.json"
+hash = "26dbadf972c5417f7073ed9e410d65209983a4ac507e6ab5ab3a50ac1f1e3811"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/dairy/separate_buffalo_milk.json"
+hash = "6911a2b739a81fdcd42c8da28983972c47307cad11a2cb8d3d13b0bfb6ea698e"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/dairy/separate_cow_milk.json"
+hash = "cf575f98d5f16fb7e4ca75141937ba4a273709c0b0a4e2b6b236044a8ac35ce3"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/dairy/separate_goat_milk.json"
+hash = "d57dff29174fd9b361f0132c3c152dd63cb77316abbd706a1da9d11930efeba4"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/dairy/separate_sheep_milk.json"
+hash = "e1b9a42fc2fe5d16f9472de2554fce7efff929ca2e260e6653c1e3b9e22a9de0"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/dairy/skim_buffalo_milk_with_acetic_acid.json"
+hash = "196e146f020663a4e3fdf15e12c186c2c28afaafa03038c145981ed18297131f"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/dairy/skim_buffalo_milk_with_lactic_acid_solution.json"
+hash = "cc5da35f9e62740f5e6b2322151b313ea5518491d01da3acec645fd517b932e0"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/fats/render_tallow.json"
+hash = "e733bcc638074267e05f425e9887408163fd80b19382c87edac363f85a90a0be"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/fats/soap_from_rendered_tallow.json"
+hash = "9997bcba2daff4ed4abebded3214db05d8b51f01363076ff157fee6af018bacf"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/fats/tallow_ester_fuel.json"
+hash = "452308e964d345d90cbdb01174d6fb5a3d65d5a03df75281c7c6c5dd09aeb74d"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/fats/tallow_lubricant.json"
+hash = "3a381c6c58477afcbae2085447c851d0d932bfe8bf86d35dcb7600f6e884d0d6"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/feed/cattle_ration.json"
+hash = "106205b90513ee1ec5896785103ba496f1b73b02c19ae3162a0f00eb9fc267b4"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/feed/fish_flakes.json"
+hash = "1ba7f6b22f387497c87c5378466bdbd571809fcf7cb2f269b650397d63cdb1b9"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/feed/horse_fodder.json"
+hash = "1db660778d94b0a4d195b313dde3db9f0bdd15d1e4b6a3c3e415fa95530d3165"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/feed/phosphate_from_antler.json"
+hash = "166bedfd4c0704fa36c894507a955ad6fa896db740c10edd895678d887035274"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/feed/phosphate_from_bone.json"
+hash = "278e45d4f1e66cfc8c155325f73f02d7fa2113362e08283b581df006d1e52275"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/feed/pig_ration.json"
+hash = "b73cfe80f4c60e3ef7d9948c1edf41d68701daf40a2fd213beb61f5e72b4c2b2"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/feed/poultry_ration.json"
+hash = "95a1dfffe2cd4ae9849f78612bbe4a75d9b9b90714626b87f9f87cf65ac5777d"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/feed/small_ruminant_ration.json"
+hash = "4cc7ddc34d8d19a915e5404235cc87bb317341ee0b739130ed2c6f44c9cecec0"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/fibres/insulation_with_beeswax.json"
+hash = "1eccc4a15d7ad324196c1eb801bcdae7a79f612431cdf77b35d47656d9ba42af"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/fibres/scour_silkworm_fabric.json"
+hash = "6e1a9cdc2f4d652afe6a28b85252a40c939ceeedb39c00fb7500ecb38ddbb383"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/fibres/silk_amylase_carrier.json"
+hash = "6e563a0486cb5044796befb51542f21f95533930eede1af7a20edad78852d35c"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/fibres/silk_water_filtration.json"
+hash = "6202db61ecaf2dad08d487d7c4b2a010a63eb634778f0ef355f60e92a4b4b130"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/fibres/wash_yak_hair.json"
+hash = "2d647d55e700cc0f5998a5de99c4b018630ee2d29646f1454587fd4c8d4ed21e"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/animal_industry/fibres/weave_spider_silk.json"
+hash = "b53b7355cbef19b484100f6a1fec2ee909a16eccc8a4207a718141c9bd9dbd2a"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/beekeeping/centrifuge/carbonbound_rubber.json"
+hash = "ef992b6f0bcdc0346e2fb02c735dd0fed6d0c51eaacba98f5743500bb4319c9a"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/beekeeping/centrifuge/carbonbound_starch.json"
+hash = "2142b1e883b03b91fc96f525132c720562e71ea3d43d7101c48ea65942b5243c"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/beekeeping/conversion/carbonbound_rubber.json"
+hash = "c7df0aaaae5f183b87e73b42c3831c7fd43a7f923a28d6505b3cb04d001d28d7"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/beekeeping/conversion/carbonbound_starch.json"
+hash = "42cf884cf86e35d68e8dcd04a4bc22bfb41b20114b55d2c4f3fea1681d9558e9"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/beekeeping/production/carbonbound_rubber.json"
+hash = "2cdd54d611f190bccc0740f2c364ec58556ea8ae7078e935c9f5427b3a73dfbe"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/beekeeping/production/carbonbound_starch.json"
+hash = "467e41a64e48dc50b9b07001c87cb5603bcc66fb262dc1c4a4c5c87db698d4f4"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/beekeeping/treater/barley.json"
+hash = "83e08f5b6044b41254db7b81f5c948396330f88992c3ef31bcc91b18bbc54e52"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/beekeeping/treater/soybean.json"
+hash = "cda60c8e81df4404abad0e7b06c82ab12a5ed1f3857799b1ec254c4204bdce60"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/beekeeping/treater/sugar_beet.json"
+hash = "c0268075162f3f28b9b14a5e09a740d56ebe2c6007246863bcd4a912db657b53"
+
+[[files]]
 file = "kubejs/data/carbonbound/recipe/biology/fish_meal_fertilizer.json"
 hash = "b4ff061e52bbfce07847e00e9261a1cf798dc92e4b0018ff140eb05439156492"
 
 [[files]]
 file = "kubejs/data/carbonbound/recipe/biology/silk_fishing_net.json"
 hash = "d7ac54bd16121f820939b344f170324c15ff005136036ccaec14efcd613ec208"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/amaranth_slurry.json"
+hash = "6ff7037cc65aafe03aa9bba2a424a928f6eb1769572259815280db310b37fcbb"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/arrowroot_hand_press.json"
+hash = "7f05f5d2eaadb9fb22c522d2e7b1def97c7780e3f8b15bd981c1260f6aa39834"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/arrowroot_slurry.json"
+hash = "a68f43060f2b16076e08a91a102f5c8a887a7900881e71a84dc13611345ce899"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/barley_slurry.json"
+hash = "af9260641ed35850bdce63d718b5a8df51fb8c15112af3cdf857c047753aaf8a"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/beet_sugar.json"
+hash = "c02e714b6068947b70deafc3132a109961ee82db830f66c16754e7f65d1088e1"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/cassava_hand_press.json"
+hash = "7732abac9e414ea73c33f0b578b96d7b2c0803a6f9e77c220ef5b5ffc45e6666"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/cassava_slurry.json"
+hash = "6f4c1d5b47c65076d5516972cdafbb7303e6ad169f2b2af9b35275140dd08059"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/croptopia_corn_slurry.json"
+hash = "157140bb4d6f8f0b19ebaac2e28dd771fe2455f858d59a7faf185828a78d71f9"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/cultural_corn_cob_slurry.json"
+hash = "c1e2fd93eadea538706b5441b76e31cfeb09ac876db5e98d058ac17c788914b7"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/farm_charm_corn_slurry.json"
+hash = "c0c5c216b552c827f2f282bee6d63d85f3ada940efb6dc9485836203b541e833"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/germinate_barley.json"
+hash = "45e4904a752ed97452b848334993da00843c0f6905047427f3db3118a977a165"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/gravity_filter_starch.json"
+hash = "64064cdb5e09005eb0ca1cd6ba634eadc13b22dddd05c79b121ee0b54f4906be"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/kiln_barley_malt.json"
+hash = "5f62bad0ae92d1568d2a58dd54986276449278f6d2923743ba2517f5e1248910"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/malt_saccharification.json"
+hash = "da46d6ed5003922f996cd9c5a31c11cad158501417568f97b458a586e501e314"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/oats_slurry.json"
+hash = "2c96b25991fab5b57b4dc8a6cedf6c1c9d395737275f7910112d8a960c3cb3ed"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/potato_hand_press.json"
+hash = "0035591dd20c1d2e2866a4cc88fa1a8261dec98b062462c36b5b5dfb84b5ce89"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/press_sugar_beet.json"
+hash = "3983ae848c213f21157399fb070091c7cbfd741f0801a39abb3818dbc266527b"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/rice_slurry.json"
+hash = "d44fcb4842e4be7fa20333cedee7a093cacfc140c81f08ba68a0338d84627ac8"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/rye_slurry.json"
+hash = "a9f17b7c3bd8d30956c6f177a982ef6820b673f93a2706eb06c173f666c7c78f"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/sorghum_slurry.json"
+hash = "a70cd55b011ab5afeeed6c4b24665c15347ac0a951ccdfc5e564054589c5af69"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/steep_barley.json"
+hash = "9f6c5ec2fea1ce596e62eae872585b0ccd4fc4ab8fd05d1f27333cd5a4c28aaf"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/sweet_potato_slurry.json"
+hash = "971398927efa60f1341fcd14231f766bb15b9f619889ab72ebc873070a65c077"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/wheat_slurry.json"
+hash = "a452ee08c7abb99863dfa1e4fe8e67a5c25211d4da6b0e92b23d41cb56f2bea1"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/carbohydrates/yam_slurry.json"
+hash = "9a4f17ad4ce33f6554ab69087246df7badaa1cbb2ef99f23eaf4972e4bae063a"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/enzymes/extract_amylase.json"
+hash = "a4569a85a245ae289d26e73ef9d4528910d0c86c35ac52a08c450b6be9f8330d"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/enzymes/immobilize_amylase.json"
+hash = "2083c3f20ac14a1a9c61b4697120077923210ba323dedcc57b211b6ba98f549e"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/enzymes/immobilized_saccharification.json"
+hash = "07463d3e4c72d4eb7cb72033843195da142c96d4c5d92a8985f56061b1135645"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/enzymes/mv_protein_hydrolysis.json"
+hash = "1c0ca00115b4c8b6f14b2f5f0bb9e855328a40751b8944c9e1648759a15f8481"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/enzymes/recover_legacy_amylase.json"
+hash = "fd07bff3429f1ec48048302597ba6913ffd54d5f4f07d213d5987180c16f463d"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/enzymes/recover_legacy_protease.json"
+hash = "1708bc9050426459767235fe145d3f412fd1531c31c7c849ceeb71301fcb1156"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/enzymes/refine_amylase.json"
+hash = "4620a07c1da71ea51c5a3d08604f7ec50927661de25305b766513f1660e223c0"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/feeds/aquaculture_feed.json"
+hash = "78025208a545c2b7e2c2e41b2999d555ddd08918b4eb55dca5529259b3d0acd8"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/feeds/poultry_feed.json"
+hash = "26aaba9f8f6e69c5d28ecbabaf872bc3755d08eae7a80e83f7a25207f89200eb"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/press_soybeans.json"
+hash = "4dce2cf6933916b6efd4978466602b5553abd835e4e79e67ce9527d6c53293b5"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/biorefinery/separate_soybean_oil.json"
+hash = "5122a6f3946c04f10633b287ca75174ac7f69529bace5b2bdd64baeb2edfb124"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/acacia_with_bark.json"
+hash = "620edd3309d325570a31b457e6eb12b0edaf3af5c81917cedc18d49061a2b87b"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/balsa_with_bark.json"
+hash = "ec3c41d0b343300c5c09acac49258b18f5b2de98f00c5f3a199504ac1b1fcba9"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/beech_with_bark.json"
+hash = "5f2c7354f600dee36967afc679fc32a3603dabe7aa343295e80f8560e04383d2"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/birch_with_bark.json"
+hash = "9c6fcd9c0385860b0c7f5fc6f7fd2d77f49d6658e1c6d69f84bb397ab12cdeb8"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/cherry_with_bark.json"
+hash = "09b9b3fcea7bcfb2db574f07671d18001b4371695e4d58ed2420d8703a1c23a0"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/dark_oak_with_bark.json"
+hash = "1accc503b505eadd39ae4b731780c774b9954a3d02604a261128902d4c4aec88"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/european_larch_with_bark.json"
+hash = "65cd8ca44bc1cb806c3ad93c2792ba59e86e77c76e735f79d5f7475f192af020"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/jungle_with_bark.json"
+hash = "29d7fd2fa4d1211ac79f12754bdc23addc75c08b2bb2c95dd1ae5efa881e8519"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/mangrove_with_bark.json"
+hash = "7721f48fac3c62a7f42efe4212bf5107559e8cba1aaf28389a7ccdbbd66297b7"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/oak_with_bark.json"
+hash = "2a96e75b8e981fffc4710e61b29537c7c5989908666a1c4b1f1ee8ec3b4741ed"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/rubber_tree_with_bark.json"
+hash = "83a3ae0943b75ccb89d2bb66ff01e7f4649432002085b6d9f7c54f09ced27104"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/sawdust_pulp.json"
+hash = "67492698e608032d2210d3e6fc562dfacf0ce183498ccc439813a5225bc2cc42"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/sawdust_pyrolysis.json"
+hash = "7cd840073082986f926332a80a4a9f853e4582e917b47ece49959d91abb1bad5"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/silver_lime_with_bark.json"
+hash = "bde472a270e0c4d4414dce8d96dce048321e842d482dc272bf55bf8c50ea8212"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/spruce_with_bark.json"
+hash = "21919febd65715ad29719cee2ac0d8712a99b5a18bf5c0b12939d06ce49f25bd"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/forestry/timber/sugar_maple_with_bark.json"
+hash = "e7d522939ce6fcbb33bcade1bd455e00c9212cec52e8736f2be315b5f360eef1"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/foundation/biomass_compost.json"
+hash = "e75f9132549547275125d69aecd2878423df2e2361bf04af4562aa9372001b54"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/foundation/bottle_plant_oil.json"
+hash = "4f328027926a3ea693f11015d84625d984377e8937567e7cd46c0864aa710d25"
 
 [[files]]
 file = "kubejs/data/carbonbound/recipe/foundation/flour_dough.json"
@@ -253,6 +1017,162 @@ file = "kubejs/data/carbonbound/recipe/foundation/stove_stone.json"
 hash = "9706367bfe2f5bde3404f30b1105a29c5a98e1de128cd753f0589bada536a76c"
 
 [[files]]
+file = "kubejs/data/carbonbound/recipe/foundation/technical_textile_refining.json"
+hash = "144ccfbfd0cf13195118a9c6f6d80c169502d54883abef22f31a7fe8d17502f4"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cellulose/ferment_hydrolysate.json"
+hash = "f9ebe981f010fc4b5068f0de033bd88a5689872c27145070e2a2557737bdeef0"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cellulose/hydrolyse_pulp.json"
+hash = "44e3196982862616e5833900f1606a68a0f55a62f2bf189d94e20a8a923a4988"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cellulose/hydrolyse_pulp_immobilized.json"
+hash = "470c468c49533c2307fd3864e941a1f2c4263e6f0483be6baea9fe659b16ea9a"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cellulose/laccase_bark_pulp.json"
+hash = "27dda8055f3c9f549aca24ad220a5cb028b2f3031855958d07c9de820bc62acb"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cultivation/colonize_oyster.json"
+hash = "6efcf0ece3963eac08c30dd0888054b30c90a73a8678cdff2271faf953b0277d"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cultivation/colonize_portobello.json"
+hash = "d7764c1edc8c917a54a101fca35944417d71f267dac587ae00271b93a388b3db"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cultivation/colonize_shiitake.json"
+hash = "8aa5995e948683c3f26f1bc7b8d0e46c7c9249f6154ebc0741d47e58602c899e"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cultivation/fruit_oyster_lv.json"
+hash = "6676afb628d37f4ad4ed42d9a8fcc5b42e2ca07dd4db1b8f9d648b03fb87897c"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cultivation/fruit_portobello_lv.json"
+hash = "4371b84c6ecb21c9114d286d8f0b1a3dd6b49ca54f549dcd82306a23be9b59d4"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cultivation/fruit_shiitake_lv.json"
+hash = "672503871e36bd44c0de18839f4cf70d5cf0f434cba926f7d204f92038837a06"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cultivation/harvest_oyster.json"
+hash = "80ffc5c4928a1f4509b1486aa84f723113b8b789d9315760cf3719551599ae55"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cultivation/harvest_portobello.json"
+hash = "e1020f20314cdaed8a639cdab09577164e61ef4244c72d1bd4b0ad2a9559eb08"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cultivation/harvest_shiitake.json"
+hash = "612496bfb54f5cbd3ad6c3323b090d8b4dda4e4bcb404989bccbfe484f9113e6"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cultures/isolate_oyster.json"
+hash = "a1541629e17c91533e98692186dd9f1f134165db99799785aa3fbf1cd8fc2293"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cultures/isolate_portobello.json"
+hash = "73123aa636e3bd489561296b87b05fcb314fc8ca6e6703cfd418cc2b9793ef17"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cultures/isolate_shiitake.json"
+hash = "5f0613bf71dbc1a5dfdf2dd6ea200c79346c49dc7f3912620110c42008ba35af"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cultures/propagate_oyster.json"
+hash = "7e0f02878db9c2cf10bd5cc06b1864e912a5da67abcf559294d19bbc2e35a813"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cultures/propagate_portobello.json"
+hash = "101f8a9a67cae9633b756bb30d0115e7ed7da01c39bfafb868cc2b282c427be0"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/cultures/propagate_shiitake.json"
+hash = "e9c8bac3c8058ded274ad5937b4bd3203f2a4cd74ace1085c36d351239462ac3"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/enzymes/extract_cellulase.json"
+hash = "1054c0c9065e114f4596ad2f1be7f9c45d17510c0856f4f0c8779db9cce6ab14"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/enzymes/extract_laccase.json"
+hash = "93710f78219536cf61f2976c6ca0a590a7207e698f68bba14af8ab82fde26b2f"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/enzymes/extract_protease.json"
+hash = "76c30a12e5aa9d5a09ba212266921fab626a36614932f875e9e6eed55050a629"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/enzymes/immobilize_cellulase.json"
+hash = "335d0c1a79fb9d63c6b8eb5f62042d1e08246b8b1dfc90b59af195e5c1e222ef"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/enzymes/refine_cellulase.json"
+hash = "4888023072153f94ff6fa316293045792b086d177fc0928f6cb103003e5d047f"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/materials/dry_mycelium_mat.json"
+hash = "5cb41dd17b0314dd8deb8e6d1b32b40521abd6df4aececb7c94f211a937dc581"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/materials/fungal_conveyor_belts.json"
+hash = "e84b97b05a4830c1ad9b47e63b6f2bbb9c67fc2feb66370c11183b0d32ae05b9"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/materials/mycelium_composite.json"
+hash = "c1c639e2a1be12079886b7434dc12d634e60807f9e296abbc1047d9dbd2bd90c"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/materials/reinforce_mycelium.json"
+hash = "fe81356e36167c86eaaed062ad49a343a0d59a7bc73758543cff845e646e3321"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/materials/use_mycelial_filter.json"
+hash = "3cb992cd7ca5d53128029cfeae0fa1243eb0343e0cd47d53a3acee9547326d9d"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/materials/weave_mycelial_filter.json"
+hash = "73228c7b7a044a2df75bbff466619582b217e856f9d8559f049d47436e7de612"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/recycling/blend_spent_substrate_compost.json"
+hash = "3ecf44590e727434e7027138ee3eff47952ec36b19886cf0d1ab619a2d72f9cf"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/recycling/dewater_spent_substrate.json"
+hash = "4ee4a8e1602bff23a55a1019b303587a2769be33f790127e3d15afcb51618d8a"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/specialties/assemble_glowcap_lantern.json"
+hash = "57d12770d5092c4cc69e52186e5c24fe50aef4ac13581922deebad9730915175"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/specialties/bouncecap_valve.json"
+hash = "af51cd82bf9b7c95b083f38565b8f55b8055f46772ff8474c9088e59fc1035e9"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/specialties/press_inkcap_dye.json"
+hash = "b140f77ebe68658979f0e137a3ada996eb5ee1f6cf6007e2edbed03df0523346"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/substrates/compost.json"
+hash = "20a625bcd5a57523f881e56b729af5147fcaedfa645efc6dc0402a8f0fe98efb"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/substrates/straw.json"
+hash = "ed72bae64e2d80c449f5f496132c1986dd7fc4de129e1c545fa4af70924a60fb"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/mycology/substrates/wood.json"
+hash = "655b5d66946ff4bae32a9fb99fbe9541dbfd72d487ff37f3f583543c1caafb11"
+
+[[files]]
 file = "kubejs/data/carbonbound/recipe/primitive/bound_fishing_rod.json"
 hash = "90979214a64fc002070f03240bd9788233117034055efdd6af5acf20d301f5cf"
 
@@ -269,6 +1189,10 @@ file = "kubejs/data/carbonbound/recipe/primitive/charcoal.json"
 hash = "74e17a91d6bd8e8b3d06f21c8b0bf67cd8d2096258790776582630fb2bef1d3e"
 
 [[files]]
+file = "kubejs/data/carbonbound/recipe/primitive/cloth_filter.json"
+hash = "19e46b7762de0aedf3c3b884cc349d1d33d18a77578c29cbf7f9d0cad21c3342"
+
+[[files]]
 file = "kubejs/data/carbonbound/recipe/primitive/dry_kelp.json"
 hash = "a9f86c3e9772662d7a04d23e0718babf4228db14ebbb2ae128bcecd22fd1e2c6"
 
@@ -279,6 +1203,54 @@ hash = "6de684b9032dd0bb8c33bef8d70be289e215afedfeda1eb949bf003285195155"
 [[files]]
 file = "kubejs/data/carbonbound/recipe/primitive/fishing_net_from_rope.json"
 hash = "43f6d5c20389ed1ebdc6d9f21044047da2c62283d7e863d8ac60195cdbf2cf2f"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/primitive/hand_pressing/olive.json"
+hash = "70c2b5122c3a701788506a7ef71f9454650668f2b11780b54bb3771f8c6c7a09"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/primitive/hand_pressing/peanut.json"
+hash = "62d0ee81d80c748fe0ef903745ec6591d376c8bd3fbec8c5fe496b15c655c059"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/primitive/hand_pressing/soybean.json"
+hash = "83dba60b179e8d132d191495dca1ace736a4cc08208243d0ce9aee4c2c550b87"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/primitive/mortar_grinding/aquaculture_fish_bones.json"
+hash = "f2060a71105db8ace4d78532a1ddb19d929d607531d8fc12fccf3b2d2777d080"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/primitive/mortar_grinding/barley_flour.json"
+hash = "15268a7f534dabaf4933026c7018363fb02da0709eaab5e1f36577aa90ca9491"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/primitive/mortar_grinding/crabbers_fish_bones.json"
+hash = "5a2d387d8a12333fc351df7a6abb22070affe9839e733b42943c265531f69bb1"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/primitive/mortar_grinding/dyers_polypore.json"
+hash = "a10c4ea1e062a029d21eafeea6c676f19d609945530d4d97ec491307683320b4"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/primitive/mortar_grinding/limestone_chalk.json"
+hash = "4927556bacd6e0beddadb82a9a586333c2dd59399d07251c99feae8402ff311d"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/primitive/mortar_grinding/thieves_fish_bone.json"
+hash = "871027fea8f60c1bdbcadb40cdf81e183be58212573efe3e9474d28a6b5925a2"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/primitive/mortar_grinding/turkey_tail.json"
+hash = "ccc67196154348149aa08d0e2a8e1eda193307f8898572fcc1e844f7813bd879"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/primitive/mortar_grinding/wheat_flour.json"
+hash = "26d45bf7cbcf84a80e318ad9f4a05531d96db44ed82a2ee3eeefcaa0a15fe979"
+
+[[files]]
+file = "kubejs/data/carbonbound/recipe/primitive/mortar_grinding/wood_blewit.json"
+hash = "6e1d8f5ffe2b28e3026580f4a431e2f9c156dafb40bfc001f6338ad174f76c37"
 
 [[files]]
 file = "kubejs/data/carbonbound/recipe/primitive/pumpkin_seed_exchange.json"
@@ -297,8 +1269,28 @@ file = "kubejs/data/carbonbound/recipe/primitive/wicker_from_rope.json"
 hash = "79748a8227341e8b848ca1c965122ca151f5ae10cb90546d0cb14cfb5b148c64"
 
 [[files]]
+file = "kubejs/data/carbonbound/tags/item/biorefinery_oats.json"
+hash = "70e0108047fa6959e1fa7e0a2c3fdeaceec15d144e57cb7c47d5471ba86e89af"
+
+[[files]]
+file = "kubejs/data/carbonbound/tags/item/biorefinery_rice.json"
+hash = "debbc8898811254864f78aeeedb9de38e5efff4e002d997f35fb15d9d0c0bba9"
+
+[[files]]
+file = "kubejs/data/carbonbound/tags/item/biorefinery_yams.json"
+hash = "ca443b326d42b64449fd7604abe84730acc0711cb9860a3cab73dff3a7978f40"
+
+[[files]]
 file = "kubejs/data/carbonbound/tags/item/feed_grains.json"
 hash = "d7c7d8d5dc4593ceb1ca48713da91df29fd1d6c6d1aefad9bcbf2a88877f9a75"
+
+[[files]]
+file = "kubejs/data/carbonbound/tags/item/malting_barley.json"
+hash = "fc4ff3acb34ff921a01f09c3d148822acac249c0743575124a26855fb50082d3"
+
+[[files]]
+file = "kubejs/data/carbonbound/tags/item/soybeans.json"
+hash = "95a43a4132c64f0798d11cbfda6fc4abbc57d459869cd03a29732ff5898deb39"
 
 [[files]]
 file = "kubejs/data/carbonbound/tags/item/technical_textiles.json"
@@ -349,12 +1341,28 @@ file = "kubejs/data/farm_and_charm/recipe/cutting_board_assembly/chicken_feed.js
 hash = "b65ddcbeb285cfb0f32a34632ef26eb21bd29657f6c28878a5e4a4ee786b8fd3"
 
 [[files]]
+file = "kubejs/data/farm_and_charm/recipe/drying/fertilized_soil_from_podzol.json"
+hash = "27a28041da64b320863146ace88f234e8ab15f6ba990c165071827040ebfe772"
+
+[[files]]
 file = "kubejs/data/farm_and_charm/recipe/fertilized_soil.json"
-hash = "b551147c6c6da3aae3885c2e5e73a342fbf84ebe622d3d575e6375699192224b"
+hash = "3d62797cf77d05337b51f4568640644f4232ac36700dc46c431d87485f6b5fdd"
 
 [[files]]
 file = "kubejs/data/farmersrespite/recipe/red_dye_from_coffee_berries.json"
 hash = "31c93447fad84613c1e3be719989d13ce11f47c13afe555747bc261f15c284fc"
+
+[[files]]
+file = "kubejs/data/farmingforblockheads/recipe/green_fertilizer.json"
+hash = "0014c21e0d8309e2c65c010c652900de37948e515e4ca2f4d2d1bff0c0ec2af2"
+
+[[files]]
+file = "kubejs/data/farmingforblockheads/recipe/red_fertilizer.json"
+hash = "e109be605dd84ad25c09231625ba7d7654c60535744f7e9c1bef80012d74f3aa"
+
+[[files]]
+file = "kubejs/data/farmingforblockheads/recipe/yellow_fertilizer.json"
+hash = "d1a4d9257797ce55ee358fa9b2ddc97a7e2adbe97ed71acdffa8f153b4224003"
 
 [[files]]
 file = "kubejs/data/hybrid_aquatic/loot_table/entities/scalyfoot_snail.json"
@@ -497,16 +1505,868 @@ file = "kubejs/data/minecraft/recipe/stone_sword.json"
 hash = "ddd32bbe356e0dba0c437c71030041bd4b8fac857f9b210e87f3ef55419752b9"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/item/chicken_food.json"
+hash = "faa6e3fe62d4d8d8293a6151823d15e8d3783f60ece58e7a616761557d9df8b4"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/cow_food.json"
+hash = "44854c19f0596a48c7f8f4c058b830065e74ecdb4131e30c8b8d53adc6dc1457"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/goat_food.json"
+hash = "5f2c53b47a9d17231814c24bbacc77f5202c823e69a15122cc0905401e2863dd"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/pig_food.json"
+hash = "cc3934b34fb60099fd70441a4f008a81a85bf07ac47ee0980da018fa3dbcc136"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/sheep_food.json"
+hash = "5f2c53b47a9d17231814c24bbacc77f5202c823e69a15122cc0905401e2863dd"
+
+[[files]]
+file = "kubejs/data/modularbees/recipe/electrode_copper.json"
+hash = "4d6a34e0279e9d73c8c696355ae318dc2ab168aec80d6f1811d06120112c9280"
+
+[[files]]
+file = "kubejs/data/modularbees/recipe/electrode_gold.json"
+hash = "6a7484e794c7067369294fa9e10a8bb9e0ba0fb16dfba36dbb3806b6c3991e5f"
+
+[[files]]
+file = "kubejs/data/modularbees/recipe/electrode_iron.json"
+hash = "7ec84e30a947f0fc161c1864d73793097902759ea2ef52b8ddd3c301dc86a506"
+
+[[files]]
+file = "kubejs/data/modularbees/recipe/modular_beehive_core.json"
+hash = "95585305120e91f0695bc1db8f2dc91614f9ce0a71d2949923740646058d59fa"
+
+[[files]]
+file = "kubejs/data/modularbees/recipe/modular_centrifuge_core.json"
+hash = "53fd7d5f8e102eb56a5c8df9fc4f4088686c79a17697674e719a260f7a41323b"
+
+[[files]]
+file = "kubejs/data/modularbees/recipe/modular_centrifuge_overclocker.json"
+hash = "51f4c43bc79593b39c5a117e1dba0c5a7cf7b06288b5ee50882beba012fad1d2"
+
+[[files]]
+file = "kubejs/data/modularbees/recipe/modular_centrifuge_part.json"
+hash = "deb4c3183277eae2a039ef29c9687362d6197710b51ec01f00e3a3f2022c7b5d"
+
+[[files]]
+file = "kubejs/data/modularbees/recipe/modular_overclocker.json"
+hash = "dae9a87bfc1e8ffe79fceffe2000438fe3f85570d0020d313cbc8948b8ff130e"
+
+[[files]]
 file = "kubejs/data/modularrouters/recipe/modular_router.json"
-hash = "f7f88920337eaacf6dbbb7026959c23c2e5f3f0328318436a4b3e4b7107cf751"
+hash = "bdd23ce63113da7f5f3472a2e3e238c91c735a347bad7151bfeb77d6ebb97480"
+
+[[files]]
+file = "kubejs/data/modularrouters/recipe/speed_upgrade.json"
+hash = "5c1af5155c70b44850c8b1a204e2835cd767c2d7cac595e5bb83f5cde8f78b91"
+
+[[files]]
+file = "kubejs/data/modularrouters/recipe/stack_upgrade.json"
+hash = "633bfd2183740a46b15d84fef8b7f9a5af0147727b2dd8c9f7ab7906a50f163b"
+
+[[files]]
+file = "kubejs/data/polyphase/recipe/ceramic_foundry.json"
+hash = "e783fbe1ff1f2e6079181deb5c7838b5c83aa96b047d37c9418134c02a621802"
+
+[[files]]
+file = "kubejs/data/polyphase/recipe/crystallizing/cane_sugar.json"
+hash = "229e3bae7dbaec2f4973eb0ffc897bde47ed1a15ee641d5bab6741d35ca7f749"
+
+[[files]]
+file = "kubejs/data/polyphase/recipe/enzymatic_reacting/protein_hydrolysate.json"
+hash = "1d98b37a7191f422b852e6c70502340131d21e5712bac733aafa67f0450a2dba"
+
+[[files]]
+file = "kubejs/data/polyphase/recipe/enzymatic_reacting/starch_saccharification.json"
+hash = "3d970c1475e9e165fc2fde83c5fbbea2120849241ba707847523cd47c9af7b92"
+
+[[files]]
+file = "kubejs/data/polyphase/recipe/enzymatic_reactor.json"
+hash = "20e6accfaf51e3c74196712dffa6b44b5dc8388f19a1f18cae905d3c900a6c4a"
+
+[[files]]
+file = "kubejs/data/polyphase/recipe/gravity_filter.json"
+hash = "d29cc5bc0badc39a8bfa4b7ffd2d2996fb7aa3b431f979ffe270305a45ef4ea7"
+
+[[files]]
+file = "kubejs/data/polyphase/recipe/gravity_filtering/plant_oil.json"
+hash = "4c46060a94e5a99c9861aaf522f3c366ec32497cec64154aa729cbef22999b75"
+
+[[files]]
+file = "kubejs/data/polyphase/recipe/hand_pressing/cane_juice.json"
+hash = "81a1441cb135ee903aade13f941f333159248c1ef187ec3133df7a85b0baf4d0"
+
+[[files]]
+file = "kubejs/data/polyphase/recipe/hand_pressing/fibre_mat.json"
+hash = "1a43bd56c4fb55de4fc488086eee9216f8a807b8742bb22813d86ee5ebd1a41e"
+
+[[files]]
+file = "kubejs/data/polyphase/recipe/hand_pressing/pumpkin_seeds.json"
+hash = "5420de3fc4805a3101212fd91b4c6466bcfbbbac463d96a58116e239a8817509"
+
+[[files]]
+file = "kubejs/data/polyphase/recipe/mortar_and_pestle.json"
+hash = "164800df780ff8665313a5bdb605e62fc3bbf0b1e6e371c9883181de70e9a5f1"
+
+[[files]]
+file = "kubejs/data/polyphase/recipe/solvent_extracting/enzyme_preparation.json"
+hash = "2981088ddee47412393f9aa3912dd8bc44a13a5c2e201050f1be028c5cddde47"
+
+[[files]]
+file = "kubejs/data/polyphase/tags/fluid/conductive_fluids.json"
+hash = "03a3a5e631c12699cf78f6f61841ba005d4b3fcbfa738350418e36197fc4058a"
+
+[[files]]
+file = "kubejs/data/polyphase/tags/fluid/no_canister_storage.json"
+hash = "0c615d27d6e7932dab70603593b0d4b2098f06e605c17c7e8549a677ec84ef94"
+
+[[files]]
+file = "kubejs/data/polyphase/tags/item/husbandry_rations.json"
+hash = "b4b5147cf4e289cff8b41c37e2a702dcbae2e976afff828970f136968ca76279"
+
+[[files]]
+file = "kubejs/data/polyphase/thermal_sources/farm_and_charm.json"
+hash = "e814ad6de0e55a363086370ef5a04cf13d3c3399c77c77c9dcb15ae73fffb52f"
+
+[[files]]
+file = "kubejs/data/polyphase/thermal_sources/farmers_delight.json"
+hash = "b29ede544812c243f201b3c44e39a77a78842eb80b1cf14cc638a22ff463975c"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/carbonbound/carbonbound_rubber.json"
+hash = "53bef4bb83c6d999e7aaef62d1469ec4f9884093726dadcc06bb054579dfb0fa"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/carbonbound/carbonbound_starch.json"
+hash = "fd219284d59a3045c6440ca73e046b2631e43a6e257fd1131be25ab6cbd3adcc"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/dusts/sulfur.json"
+hash = "64e9d3ee56618767ecb74a6eec7ebdc662c0489d5d14a01df84d3b9d5df92924"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/gems/apatite.json"
+hash = "939422a2ff978230f6fbead2a61604c04231bb914273cfa6e43874e6546bc12d"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/raw_materials/aluminum.json"
+hash = "b837a8502fc2da081e765d285857b084d8fa995b244805ee83cf8ab4d0d6f3eb"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/raw_materials/copper.json"
+hash = "e1d05943ef2af53034b4a5c790be59ebc78004f75b661c2ef110ffd9c028a7da"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/raw_materials/iron.json"
+hash = "46dbb08070830fc6abed9bb15ea083190863c799b973e428f35ae2f282031e00"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/raw_materials/lead.json"
+hash = "ba99dbe327fad49ad8ed153df5862f9e5610dbdb4a36e74954e67a1c6765a673"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/raw_materials/nickel.json"
+hash = "39b038a6192b4968b5090cdebc59425083b4e7825baf35982a4e6e1b72507d5c"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/raw_materials/tin.json"
+hash = "b33c9da1c487ae15c2805499cc22639f95dc0a566c2ccdff679878176006bbe9"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/raw_materials/zinc.json"
+hash = "22966f7eb1bddfa22cdce8358c1bd965b59a112cd8cd7068fbd5abbf20c28b9b"
+
+[[files]]
+file = "kubejs/data/productivebees/productivebees/reactors/graphite.json"
+hash = "ee0aa04ad2cf711132f51e62f9ee14a2858215988234ed78f689d8e0b2ccff95"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/bee_conversion/gems/apatite_bee.json"
+hash = "d396c9a87dfef3907d8c84760c9818950b951c5c5740e5c7190210a54eabd853"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/bee_conversion/reactors/graphite_bee.json"
+hash = "8d0a7ac58acde0f9b574cfface4be3da1b7033fef9e130547b84ba16af444b38"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/breeding_chamber.json"
+hash = "4b25a20efdbe72b08baea5cd2995c9bde7cfa14081214b65a4d0696a1a6de9e2"
 
 [[files]]
 file = "kubejs/data/productivebees/recipe/centrifuge.json"
-hash = "b1ad08dbb1133f34742fb1d80c760f64fa619f063529ec232de02d6c51c5bfe2"
+hash = "16c1e262d6f0161c2d18e57ed216e547fe49a4f5cec55475daa26f0b45db5941"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/dusts/honeycomb_aluminium.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/dusts/honeycomb_leaden.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/dusts/honeycomb_nickel.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/dusts/honeycomb_sulfur.json"
+hash = "10059aa7cf68d369c74561b6769d7e1596e816db350a0dbda4ae27d5c50c4084"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/dusts/honeycomb_tin.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/dusts/honeycomb_zinc.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/gems/honeycomb_apatite.json"
+hash = "b5590683803312314bb8ae72ddc9d40f03090fd5a1fad9f2fa016f6a3cb3243b"
 
 [[files]]
 file = "kubejs/data/productivebees/recipe/centrifuge/modularbees/honeycomb_imperial.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/raw_materials/honeycomb_aluminium.json"
+hash = "d7913bb4a037939aee100ead40b4165abe047ac89955a161bfff3ebbec3d38b3"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/raw_materials/honeycomb_copper.json"
+hash = "065a8323a4b1f7fd9471a376604cca765687f4a7f72fa608e85816458a00bb6a"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/raw_materials/honeycomb_iron.json"
+hash = "cfba93b3bcd7b6fee0a2c176ab61f89e317c87558ca3f2cbc11b624e64cc4eee"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/raw_materials/honeycomb_leaden.json"
+hash = "d0666693a7782cb7f2fc00340a3aa52b2c7c8fa2c068d8a4b784e196eb44c8be"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/raw_materials/honeycomb_nickel.json"
+hash = "407f0ffdc518fa618482eaf7ddbfeb167ddd47a9d4615f417d283f03a894ca21"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/raw_materials/honeycomb_tin.json"
+hash = "9038d5f009d82a01fb1d271a712879c6ab0ed17f4679770b1f27a2e7b9fbf935"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/raw_materials/honeycomb_zinc.json"
+hash = "a1f3f36424c86c02410a0f97a78ee5a29d33bd1540317e6c4d9654b0a1affc24"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/centrifuge/reactors/honeycomb_graphite.json"
+hash = "3786524e6043883290ac37d92024ee1ad6c597181510f45b9232c839d88d58f7"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/gene_indexer.json"
+hash = "eacda721a063c586da1115bfc1372e7a79a5d171f8653f0c1d775295244dad4d"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/heated_centrifuge.json"
+hash = "24cbeb9005f290ec7daf37dd42b7916ad2b49d0f4e642d20f6e3c5d59d4fc048"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/incubator.json"
+hash = "743690c1d90a7c0c292ca5308bac807ceb3d1902b1a7e713c3a3cf8d1a37a4ce"
+
+[[files]]
+file = "kubejs/data/productivebees/recipe/powered_centrifuge/vanilla.json"
+hash = "590037cf3c0d1d5277e44641ce756c5ec4cedc3c97a76daa7858e94e0ae5eb1e"
+
+[[files]]
+file = "kubejs/data/productivefarming/recipe/farm_controller.json"
+hash = "082ed96940cd97779d290c223ff132525c93ed756d788369ee690ef2405dd6b9"
+
+[[files]]
+file = "kubejs/data/productivelib/recipe/upgrades/productivity.json"
+hash = "30c51166744888a5f3f35098d9b6d876c7a32f00236d1822bb6857e34857c32a"
+
+[[files]]
+file = "kubejs/data/productivelib/recipe/upgrades/time.json"
+hash = "3d5b0deda6880931ba5578170aa3871f9e43becad9cdb5cfef4dd71c034d9f64"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/pollen_sifter.json"
+hash = "31c7ca1b0cd394f061fdc98790204ca359e92304914b409ea32533839556ba84"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/pollination/alder.json"
+hash = "4acdcb03ae5e1e8c2889e1159db62b8b23767660e0bb0ab63f5fd355374e3ba9"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/pollination/bull_pine.json"
+hash = "a6f639b62b5b4cce07d564acd3100a99e209cc99704ae3684b59a007eedc0822"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/pollination/european_larch.json"
+hash = "0ee24cc56acf7e95b8e7a955879319d66caff637f4da4af959bd6032dbe44c97"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/pollination/loblolly_pine.json"
+hash = "a3fee191154f0cf0677e108e0b5c44534dca16ced5cba24634f97923ade105bb"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/pollination/olive.json"
+hash = "8fc1297e3de6c48ff67f4a3e413a2305f749ac280107780f38dbd9947ce34542"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/pollination/red_maple.json"
+hash = "8a25cd3eca7cf1a75f20d47ba40f7b54dd0addc25a2d27f2b3dac62425d3fc37"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/pollination/rubber_tree.json"
+hash = "6e27d04ef87af5d642a5ac0f48ef7b06ed9f8ff921c9ca054ba98e86e81c3b63"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/pollination/sugar_maple.json"
+hash = "3166b9d0c883aad89cc0bbe668b20c5c43119071495c702153952f886983a696"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/pollination/sweetgum.json"
+hash = "19452f01c874bb92b8cc0c0b857b35b735aa3f78596b05b3a78086f64b04027f"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/pollination/walnut.json"
+hash = "dcf0bca140ce2ff545995982c82b6e8e783a9dc7eb0145235e222ca5527ae02f"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/pollination/wild_cherry.json"
+hash = "0ad49f493c5f93523479aa1917d3f950a84fc1098b4e928f3732afe4ad87f90d"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/sawmill/acacia_planks_from_log.json"
+hash = "b65fcba3a9c30c666d1ec151d5b9cee7eaeec777408f9d572e5cecafc467bc5b"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/sawmill/balsa_planks_from_log.json"
+hash = "ce312c4ab8ea487221374dbf2d57c40b60c445a75bd7d27b7298fa4801105f67"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/sawmill/beech_planks_from_log.json"
+hash = "c165f1e33237806dce9b1592c792bb72807d05d4c9db9a704a9bdb5914069812"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/sawmill/birch_planks_from_log.json"
+hash = "e7399d0024d706a9e93996d8e4bf6033e358404a556c27da1e79b708d757fe1f"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/sawmill/cherry_planks_from_log.json"
+hash = "ce9f62686e4c10979e210f4148c8adc4e1c35b12bf97f5b77ee7bc0a9cd99b99"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/sawmill/dark_oak_planks_from_log.json"
+hash = "6cc3a7b90818c450aab214d537736701530bbe379f7c7cbe9c4eaf4eeb488fdf"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/sawmill/european_larch_planks_from_log.json"
+hash = "6ada59410930c2dba4a595d98772845b14046cafa92ad7c9e9255a327d23a23c"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/sawmill/jungle_planks_from_log.json"
+hash = "177d427ca26339d3cf104c62661406263460dfc7203ff373bf002dc5aca49206"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/sawmill/mangrove_planks_from_log.json"
+hash = "a5232f3ff518d2433296913bcd96630e3cb6aa99e8f6756b180a2b20a2d7e44e"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/sawmill/oak_planks_from_log.json"
+hash = "eb581942ca42d2653e68abaeff6c804dfef775dbf3f7b8207eeffda887a8e9fd"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/sawmill/rubber_tree_planks_from_log.json"
+hash = "a51c855ae14d07129e5dc6508f801e3bf92ec03ca18045899a82800411a23add"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/sawmill/silver_lime_planks_from_log.json"
+hash = "de7f3a96fc8120ca032b9c000a2e12a3fd6e5a6d1012ac42c12c719af98c6372"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/sawmill/spruce_planks_from_log.json"
+hash = "fe7df47923bfd15296d667c8a393efd0be27c413280e622abe05dfd47b2530fc"
+
+[[files]]
+file = "kubejs/data/productivetrees/recipe/sawmill/sugar_maple_planks_from_log.json"
+hash = "cdf5fdc7d73f64b7b08e8aeead9365ca59f1b39c8412e7834af3ce04782d6e83"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/loot_table/inject/chests/abandoned_mineshaft.json"
+hash = "a30bd4fb2b9cbf0331db949eeffcddb378e12ca814e266cd6c632a419735b03d"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/loot_table/inject/chests/bastion_treasure.json"
+hash = "e15bc74c9f6adf70d213b677855512f3068553ea8c0b3e66505c2f9153a8c037"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/loot_table/inject/chests/desert_pyramid.json"
+hash = "4ebc3aed228c84f0544f32988521746c63a2f53a892ebd0093aa962e92b6e77f"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/loot_table/inject/chests/end_city_treasure.json"
+hash = "5fc1bc9e4e92ea1d76636cfeb3f8a464935f8564971e454de4e84b0bce3c03fe"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/loot_table/inject/chests/nether_bridge.json"
+hash = "42af2b856f6b912ac264e2af7bacfbe904afbdfe9c52cb3289cbedcde820bfee"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/loot_table/inject/chests/shipwreck_treasure.json"
+hash = "e0a0835e4826bbba184192b91ba819ee319525f79ab5c3e4cfd24364b3ee4fe6"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/loot_table/inject/chests/woodland_mansion.json"
+hash = "cf0eba1ecbf9a4404d12b9ebf7ca582b2957dc816fb150fc15f86b3ae5d5c89d"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/advanced_magnet_upgrade.json"
+hash = "0fdbf47383965bdafe61c91b653feebd7aff069a8544c988a76d52ffd1249e06"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/advanced_magnet_upgrade_from_basic.json"
+hash = "dad1788d0b59936f06c73afc19b9f716a3d0f8659b800acab09223ab2f650489"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/advanced_pump_upgrade.json"
+hash = "03f59c4523f7a465f07a2a57fd726454fbeb246c42ba3167178164250e0ef64f"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/battery_upgrade.json"
+hash = "8b6a26ba866d6e97203697d49a130a14fdb313863132436e4702a2ab909bd49d"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/copper_backpack.json"
+hash = "d66b14b07db2e94f612eb3623ac38945b9e45844c8136806e825a309ce893baf"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/diamond_backpack.json"
+hash = "1d8e992c2a4c54449ee64e5665c915f58b2025600b60668949ac42f526c498fe"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/gold_backpack.json"
+hash = "2d93b21ebc570df64110e04a0f8347c1eaaca0a9dafc6d8306d12748d61b106f"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/iron_backpack.json"
+hash = "c5968b6841d2c16609346233f1d5d1def819aec808f0a8b7a2dce93d28dac8b1"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/iron_backpack_from_copper.json"
+hash = "4e327b0e5c4a4366c293bfe4233a4a7022e8a3777ab376a625cf6f132feaa2f5"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/magnet_upgrade.json"
+hash = "b39980f618119ed114cb71f82647d88b2fd6fe4d610ee241128f6846a7e8c0fa"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/pump_upgrade.json"
+hash = "4d750fb046a8d59f4b8c9441202a210399c5e01ce7ba2c4cc3cdda6b32f23272"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_starter_tier.json"
+hash = "771d2dacb2846c0f978b65b96f5f07721cf5abdbee7233588295a53b72f67f98"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_starter_tier_to_tier_1_conversion.json"
+hash = "8f1940728f1f336ea9f6f6a734646acd85a1b6c2cec6b91fd4044cd01b23afe7"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_starter_tier_to_tier_2_conversion.json"
+hash = "f10b91fc278c75032893c9edf806abfa9105046426355ea87381127ea109b063"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_starter_tier_to_tier_3_conversion.json"
+hash = "cba6527512401ef94247ca749dcc10ef47a9d6f5550dc51424880651cd7da17d"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_starter_tier_to_tier_4_conversion.json"
+hash = "78b2490bbae72b4eb72f14c984e4899d8f10fa92a83c55401916103250fcb4f7"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_tier_1.json"
+hash = "c4b46486577fd7ae608c8abda3171406ab6d62b52799391f9581d37d0cdd751d"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_tier_1_from_starter.json"
+hash = "0eadce6a0b88cca551f1139ba03f5f40603ec1d755e9df2f8ef5253a954d74bb"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_tier_1_to_tier_2_conversion.json"
+hash = "9c3a2182d67bf01587d180f4bb2ebb77c488fe368de2968fcac0b69fc34e7310"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_tier_1_to_tier_3_conversion.json"
+hash = "fc08df3e0c2bdba055d612d9518b87cc9a45d3c84ebd8e44202639ab4d1337ff"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_tier_1_to_tier_4_conversion.json"
+hash = "3e3c181b9d3437b21a90271b55042790a8528bee52d7dbdb4669ce5feef885b3"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_tier_2.json"
+hash = "8c7716712507a8689ec7add41b142b288e41105408607d6faf04bbf928575186"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_tier_2_to_tier_3_conversion.json"
+hash = "748dcd49602172b0866ddab03c85469ed4103419198eb2764cca756e3d0fb21d"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_tier_2_to_tier_4_conversion.json"
+hash = "692c98b9b222610bd13a045d77b35c00bdb920914f757dcc8734b4f57f7f7bb6"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_tier_3.json"
+hash = "10174cb4d743ed7b0ef7db1d0dcd3b17a30a335432aa89bb3c3b11fed7e70d3b"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_tier_3_to_tier_4_conversion.json"
+hash = "655951dccab2bfec7ecd01186e8c1a88510a44e8ddf459f2d56328ee55b7698f"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/stack_upgrade_tier_4.json"
+hash = "de882192b24723076d3c344cd733b08228b6e81c52e08600900041a11f018f91"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/tank_upgrade.json"
+hash = "a28197cab7a2f869a5071f52ec39062726620ecb6f73b90df6bc0353bc78ad6f"
+
+[[files]]
+file = "kubejs/data/sophisticatedbackpacks/recipe/upgrade_base.json"
+hash = "32057776dda0e8042ff174a12f8216ba7542e925b688e8f9ae7eaa3aeed2b181"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/advanced_magnet_upgrade.json"
+hash = "3d05cf76aa7ce532194f4953922673aa4f04f6560645e3b74c2aab011cbede8b"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/advanced_magnet_upgrade_from_basic.json"
+hash = "d7d30958ebbe5f9f6ac2f9ce9da18f5632bfe87561cdb48470d402fc17b198ba"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/basic_to_copper_tier_upgrade.json"
+hash = "d9f419114aec0676688c8c0b36923f3ca5d9bee5c6846a83acda49a94ca75f36"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/basic_to_diamond_tier_upgrade.json"
+hash = "e3b7f8d1748f5fb8d23133e0f5edbaf3678d5e3814afc983aed9e68b2f76e304"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/basic_to_gold_tier_upgrade.json"
+hash = "3c13d5bfc1ca1b34deca2a95be05141c34546bf7c3ebf67e850221ec37e62d3a"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/basic_to_iron_tier_from_basic_to_copper_tier.json"
+hash = "d78c4891c445ee70ae176e2cced6c351c0ade3ae188461a4f4ac5045c1737722"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/basic_to_iron_tier_upgrade.json"
+hash = "adfdfffa04dfaebf6cce47d22db71fb37af586535f5d731fcd8f93c10efd5991"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/controller.json"
+hash = "3134ecb681d38b2d35dba8ee27213f99ed6cfa95ed1a729ac1284c7481363f51"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/copper_barrel.json"
+hash = "0546aecce35c6a2bd1610a46dc580983b849fc90631b7dac6f0cc94f52ddd574"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/copper_chest.json"
+hash = "ba2c3c0b5d554686358a7b4a93218c71574f4e594b4b68f9681e738212cf1134"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/copper_shulker_box.json"
+hash = "0a18ea0e1bfc4a6d98d6c1878fb61751363bf98ceead42a75fa6b16ac6533a50"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/copper_tank.json"
+hash = "af15fab43f0e450327790d9bc570802367d1f35681c777cc0871c1b2590db714"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/copper_to_diamond_tier_upgrade.json"
+hash = "6592ae5d789b7786141ffe98ceb305eefa43f9fdb043ccc06bcc80bf905db2fd"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/copper_to_gold_tier_upgrade.json"
+hash = "eb78990acee16e38b3d48e051deecdc4d3b5cc00d548f5ad452fd56dfa0f718b"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/copper_to_iron_tier_upgrade.json"
+hash = "eeb90ea0fbb11878f26ae4f0028b04e795a83b3902c8b4bf6ae24e33f346ac8f"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/diamond_barrel.json"
+hash = "05729be4558d322cd44dcc45900190d82a3247d9a3676a5c94a5b3523ade9bfb"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/diamond_chest.json"
+hash = "aeb2fa85ddafff6de9326e1a5d432d1976d357ea5b25a7c6982c611c2eb67658"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/diamond_shulker_box.json"
+hash = "00bd2659354ca23d008c4aee7308572da78b2739ea1294b88aa245f7043f3e84"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/diamond_tank.json"
+hash = "a8aaa5e53bb282e3d8e4db1ca31a99de22e354b0e8b857f111134e378cccfa26"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/double_copper_chest.json"
+hash = "82a066273fd45755ed3483ea4ba3e67dc7aa2b4c4c36b20e62fe17dbeab62ecc"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/double_diamond_chest.json"
+hash = "1ca05f9efef85589b40b461a104ceac40af6dc396ce2529950d6fdf7dc2f1160"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/double_gold_chest.json"
+hash = "6e2ef1bea81eb405693c8bf45185aaab67236cde7c1e504aa0613abf8dfb990f"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/double_iron_chest.json"
+hash = "fde42b9a722e28fb33c9221398fb45f4d11d779ae468673963fd46b8b8c6d043"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/double_iron_chest_from_copper_chest.json"
+hash = "ba7aae5ed7542de174c84089ecd46ae44f8c7ce8d8608d53bb8d2a4b1ee493fb"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/gold_barrel.json"
+hash = "1bb400f7cbabd0bf3e56e45cc7d4b4a8c3d0e273a6f40461367006660d699d96"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/gold_chest.json"
+hash = "c570ae2cfbdab78020b0abd89dbd9197baebf6a013af222b4e3984c8fde2ced5"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/gold_shulker_box.json"
+hash = "b91529ce3d6e9667efc5ba806ec4533b4803c9ee4c8aa30b5a320a2f476d136e"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/gold_tank.json"
+hash = "50263d0a2784fbc108bcf94d951c86557609224af5df2eb579505e4abde7d716"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/gold_to_diamond_tier_upgrade.json"
+hash = "cfb3fc972251bc56ed4ab5fb72e80c50cfc375f6a772a8a25e8beb272fd0bce0"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/iron_barrel.json"
+hash = "5548037f26ce2114e995fa970ca23d7176c7cdf0f939b8408f619a961776b292"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/iron_barrel_from_copper_barrel.json"
+hash = "628c095ef8f5e55c0136952c74443b913e1ec723e86c96a278d576f0839ba0f5"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/iron_chest.json"
+hash = "7807dffa72c1cdb20cdf269eda9cfb7892bbf6cf0eca2cf20f776410399d8c8b"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/iron_chest_from_copper_chest.json"
+hash = "9d40aff0193d3cf6c4a962e8c42b9de483ca7e9ed27e93dad033cd7242afb82c"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/iron_shulker_box.json"
+hash = "791a51255ab92580465f48825f7404a02ce8468e706ff51b2aa57637a7ac31ee"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/iron_shulker_box_from_copper_shulker_box.json"
+hash = "a356db747b945e1dac3f0ef4874a837ec7a26337469828c695d5f2e7d77ba70a"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/iron_tank.json"
+hash = "01191424c32c269bfa788156cc226005887e0e67bdf2fc99f77e7f44bb15ff5b"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/iron_tank_from_copper_tank.json"
+hash = "84580099a1bfc5e8d0976950884018dc6533ecca29e81bc29a1c261a64e07d00"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/iron_to_diamond_tier_upgrade.json"
+hash = "8cad3345dd3fa6b222c887f04eb8d462eef904e96cebe0be375e72cd75df9640"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/iron_to_gold_tier_upgrade.json"
+hash = "d132307a2239968c1766e940840291f1ef3156706921344d17b59bc81dc24260"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_copper_barrel_1.json"
+hash = "117c043a293033f8e4c4d0e0bbd99139839d1ae90c7264dce375285080470636"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_copper_barrel_2.json"
+hash = "28287f72df12609a8afbf4c60f423447a708efd78b4e0e7bf495c61946aba592"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_copper_barrel_3.json"
+hash = "9c4e2533e091df66e01cf1e39b2022ccc15b05f024406fcddb8e994a616f760d"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_copper_barrel_4.json"
+hash = "b0d17fcbf1b4f6c70bb3f7ec77504c7709af3adc56a4ed19a11c4e115d330662"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_diamond_barrel_1.json"
+hash = "fc8722ad2f868df0d5605e2189fdb3e2797386d61355c00d1ae1fb2981c21325"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_diamond_barrel_2.json"
+hash = "0ec6af0d8f9866e94bf17c68f45c85bb2490c37114aea1b929d4f4e2ef9aa88e"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_diamond_barrel_3.json"
+hash = "be6b133a53190a7d9dcf9405a4225f6556cd474a637e04da2366d7ce4f55f92a"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_diamond_barrel_4.json"
+hash = "833072b91469df5b20eb1b1fadb110813a26235a6518532f7aa7ff12bee60242"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_gold_barrel_1.json"
+hash = "5ced7196c2d1353d84495c67d94b6ae7b86f464004a800f518a24542a70ee49b"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_gold_barrel_2.json"
+hash = "3b1d347ed5ca22f33401e6dedb17a86eb4393f477c00d50e81093e9693e6566c"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_gold_barrel_3.json"
+hash = "c4f8b4d9187a37eea20f9568108921dfd21895893036db4e623a1e2e455484e3"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_gold_barrel_4.json"
+hash = "a9b95fcd4c5eaa1ef2ea3a4ad03fe2f06feed5f46d858d37958490bec47c1d2a"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_iron_barrel_1.json"
+hash = "44fa56b326f17ef20ae51b9504b6ad4a3867264293be18adcb0b065b503804d1"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_iron_barrel_1_from_limited_copper_barrel_1.json"
+hash = "266e667aa8537c53881f85f433f12a34ae03b44a22fb4cdd377ba800a33da641"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_iron_barrel_2.json"
+hash = "ba682acc7d9b39c3c4295ac0cb214686e760bfa8b854b8ad7450045a2d3208c8"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_iron_barrel_2_from_limited_copper_barrel_2.json"
+hash = "8616807ccaa63488e4c24a27af22cd1555f187daae0ff9ee38e955e6df2bf571"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_iron_barrel_3.json"
+hash = "3e7dbdea0a1ec38f31efe1bd10a42b84a480a7aa542b1daaed20dd1cc30a2bd7"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_iron_barrel_3_from_limited_copper_barrel_3.json"
+hash = "1613103bfce06a5b2ffc5b95540c60ccd83be537068773f8db7773f0cfcac829"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_iron_barrel_4.json"
+hash = "2a041b88d9189d75eb3ea4be1d2433fd613f0b13cc65aa984d8b92c10371bf13"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/limited_iron_barrel_4_from_limited_copper_barrel_4.json"
+hash = "4105393ca9a47e0023e9450ff44539fa5935b1705af33de39ebfb36a2eabf9fb"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/magnet_upgrade.json"
+hash = "e013bd6983e3c410e20cf7b5635c0b0f55067c8b92c88defe5d7256f073ee281"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_1_plus.json"
+hash = "2279f1b7211d8e2b737ecf0f616fe5e73437ced431492dcfe357aa4f6a5194f1"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_1_plus_to_tier_2_conversion.json"
+hash = "23274763112a2c5b342d59da4642814c57da0ef3128b2f0c826e50d5355a112e"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_1_plus_to_tier_3_conversion.json"
+hash = "60cf462da08a29cc4b9713cfd84c897961d0e0053ba3e48848627101442c63a2"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_1_plus_to_tier_4_conversion.json"
+hash = "cdf0b2bfa8216115a6b959e7f1db12f8cbde0937daaa182481c1e83fd1da8503"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_1_plus_to_tier_5_conversion.json"
+hash = "9578bbfc16ab48a7f867fb73da2bddc3204645557115d249567f84356ba33576"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_1_to_tier_1_plus_conversion.json"
+hash = "5b57aab8553dd6f13cc964644d146e64480ae43f643136469982154f20d0d110"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_1_to_tier_2_conversion.json"
+hash = "1855f3b7352ccbae0d5a8dbb66cbd00f47ef98add606ebcb93a59dc6b23fe3a5"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_1_to_tier_3_conversion.json"
+hash = "6311a486fc5e50b25544f9f420e396579486d57696fc6861fde9487d8b007dc2"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_1_to_tier_4_conversion.json"
+hash = "ad00ba343bf3e26c538ec84e5d1083293d143266395ac7032e0d8903a3487246"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_1_to_tier_5_conversion.json"
+hash = "a2b415b9a4d45768f80b17a047334e7ee36328c9e3759e82d767f02e844bbbbc"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_2.json"
+hash = "9a21c4d77cb26ead55b057bc382eb9bde7c4644929da01586d8add516a055861"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_2_from_tier_1_plus.json"
+hash = "9aee152cc99fec049c95d33d440651e0b9d4522095fc9c3796aa36627a1ab94e"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_2_to_tier_3_conversion.json"
+hash = "2dacf019a1214ddf35552fd85b43c7b4a911d8870127642630800b6a60090a04"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_2_to_tier_4_conversion.json"
+hash = "e4ca2cbcc8f7d29b08fa4f25bbc044c90da888242d98e49b36608e3990f51f22"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_2_to_tier_5_conversion.json"
+hash = "5c2c0f5bc51ac1b45763056005a09b2df0d9d18da6100fb64c5f436e02e1a9f4"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_3.json"
+hash = "24eba0ad63b2c58dbef0c9a3d2e72c5c9d86e516f46b6cedc50ddb431b3a606b"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_3_to_tier_4_conversion.json"
+hash = "82a47e0094182bda18556aa302c26798dba35b46dbb8f08df6aec7915852c7f8"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_3_to_tier_5_conversion.json"
+hash = "eaf0f13d2555e50ef93a6db67909ae0b6d3296815856c01190d630ded0468335"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_4.json"
+hash = "210442abfe0c8744080ccff2d87bfb3a6d29c16210a7ab2a0364107b98175fe8"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_4_to_tier_5_conversion.json"
+hash = "9cba5863c50f479b8580b7b5c08ecf1d30be71a14960991779b71ca4b6e90056"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_5.json"
+hash = "9929e73c662f1813a848222e4e989c62675b7f966fba530872cfdbcf19c72351"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/upgrade_base.json"
+hash = "d34429b6f3f23440eccf0aff6242299557d0541d172722ef7953fbde29f08a00"
 
 [[files]]
 file = "kubejs/data/spelunkery/neoforge/biome_modifier/mountain_modifier.json"
@@ -521,6 +2381,14 @@ file = "kubejs/data/spelunkery/recipe/wooden_channel.json"
 hash = "2c37433073bdc3233ae5a0e6e561a8f6cae851eefc010f7cf376649c7f4d4aef"
 
 [[files]]
+file = "kubejs/data/torchmaster/recipe/dreadlamp.json"
+hash = "9b552a386d8d82bfca14af615f87c82eaedb58d962bd88c608f8d083c7d12655"
+
+[[files]]
+file = "kubejs/data/torchmaster/recipe/megatorch.json"
+hash = "72532aa18c64214a6036ec1eac1930290bd1bf7a88f065214ac0bc1bfa1c992c"
+
+[[files]]
 file = "kubejs/data/treetap/recipe/id_menril.json"
 hash = "69a98a6e0944156dcbd47076fa74974a6cb71df782d92b9192c51964e30c0a2a"
 
@@ -533,6 +2401,10 @@ file = "kubejs/server_scripts/chains/agriculture/crop_identity.js"
 hash = "b2cf0b6ad5dda3aa3fb1c8247d874646b8a1476f1cb05017038dbc7fb9517910"
 
 [[files]]
+file = "kubejs/server_scripts/chains/agriculture/cultivar_market.js"
+hash = "301406a93238284d7058eabc0df4c766a831bf522a6813d8c7e2bc826185811f"
+
+[[files]]
 file = "kubejs/server_scripts/chains/agriculture/fieldwork.js"
 hash = "23f09ccebabcc3026b6bd25b10fbf60005c1f293e45e7b6230cb635b0c0cd3a0"
 
@@ -541,12 +2413,28 @@ file = "kubejs/server_scripts/chains/agriculture/nursery.js"
 hash = "7a8ebd36ef26edab25b1f00b896d467443850fe706c44b561fdd9238001d3e02"
 
 [[files]]
+file = "kubejs/server_scripts/chains/bioindustry/processes.js"
+hash = "ae957da64f3411f95ba369625a70783d56817bec853a716b9bda86b84267ae32"
+
+[[files]]
+file = "kubejs/server_scripts/chains/emissions/equipment.js"
+hash = "cc9e2938552378e02e900ea4ba749a788ef9cd947ceb52bf4d86d0e6bd94eb5c"
+
+[[files]]
 file = "kubejs/server_scripts/chains/forestry/native_processing.js"
 hash = "d7a0d711ca01cebfa36aefda9d1f7d7ddb143975addc01ca22bd58b9c10c19ee"
 
 [[files]]
+file = "kubejs/server_scripts/chains/forestry/polyphase_processing.js"
+hash = "b15c38dcd8099ad861e17d02a3f5e58b0141ec2dd6e0afc6013f1d007cd21903"
+
+[[files]]
 file = "kubejs/server_scripts/chains/materials/native_progression.js"
 hash = "ac02cb9bd22ed4e4270abf06f15bac0d336d8fe5187801636bc148539f9774d9"
+
+[[files]]
+file = "kubejs/server_scripts/chains/thermal/mariculture_foundry.js"
+hash = "f5500ee97cb119d32f6502de786c8e35821f11c23380c107353b2ed8a54ae343"
 
 [[files]]
 file = "kubejs/server_scripts/chains/thermal/vanilla_retirement.js"
@@ -554,11 +2442,15 @@ hash = "0f558dedded5a368c7bd6fb327697d1ae377ac66a07a0a1ca75c74b82ff9e151"
 
 [[files]]
 file = "kubejs/server_scripts/mods/botanypots/cultivation.js"
-hash = "f31303f1953d2a418528eb23289a1706e4e4f63c7f24da9a67e6c2854bb40057"
+hash = "280b52ab644ca63a5c287e23123057424e04fdadbd27241281a8164f9b390016"
 
 [[files]]
 file = "kubejs/server_scripts/mods/farmingforblockheads/fertilizers.js"
-hash = "e71bf66e374230ba29b112bcc7cb29e3e1c7790b1dbebbf218a9dc5a5f81054b"
+hash = "4b58f2050574bad84ef94704a1e7cac09dfe4cdb35fda1c9b05bf9721a631d3c"
+
+[[files]]
+file = "kubejs/server_scripts/mods/mariculture/casting_and_vats.js"
+hash = "b778af20219552e042a4bb61a1d6b6d05d702ea0931c564a829434bc97f5efd6"
 
 [[files]]
 file = "kubejs/server_scripts/mods/toolbelt/mycoleather.js"
@@ -571,6 +2463,10 @@ hash = "bff2269cc721d899820e949b38c7a498ba4438ea3e7b353433cabcbe42cec7f8"
 [[files]]
 file = "kubejs/server_scripts/shared/context.js"
 hash = "5737c013e06f0569194773e4130aeb4b2b085960211fe416f126f19ee0212233"
+
+[[files]]
+file = "kubejs/server_scripts/shared/data/mariculture_fish_oil.js"
+hash = "7bd71d17ec70d856c0abd8679d7c81a33eb7f46dc563684b80b21e40a8ad423f"
 
 [[files]]
 file = "kubejs/startup_scripts/carbonbound.js"

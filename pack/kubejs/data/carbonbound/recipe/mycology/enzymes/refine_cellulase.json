@@ -1,0 +1,26 @@
+{
+  "type": "polyphase:centrifuging",
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:crude_cellulase_extract",
+      "amount": 500
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:cellulase_preparation",
+      "count": 2
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "minecraft:water",
+      "amount": 250
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128
+  }
+}

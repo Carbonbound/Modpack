@@ -1,0 +1,14 @@
+{
+  "type": "farmingforblockheads:market",
+  "category": "farmingforblockheads:seeds",
+  "icon": {
+    "id": "productivefarming:arrowroot",
+    "count": 1
+  },
+  "preset": "conservatory:field_seeds",
+  "result": {
+    "item": "productivefarming:arrowroot",
+    "count": 2
+  },
+  "sortIndex": 60
+}

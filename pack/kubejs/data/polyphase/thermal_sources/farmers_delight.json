@@ -1,0 +1,6 @@
+{
+  "required_mod": "farmersdelight",
+  "blocks": ["farmersdelight:stove"],
+  "state": {"lit": "true"},
+  "heat_per_tick": 60
+}

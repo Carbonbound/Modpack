@@ -1,0 +1,31 @@
+{
+  "name": "Getting Started",
+  "icon": "minecraft:writable_book",
+  "category": "productivetrees:guide",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "flag": "mod:productivebees",
+      "text": "Plant two parent trees near a hive and give the bees flowers. Keep both sets of leaves within four blocks of the hive. Range upgrades add two blocks each. Returning bees can pollinate the leaves."
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:productivebees",
+      "text": "Start with oak and birch for Beech or Silver Lime. Spruce and birch can produce European Larch. Silver Lime and Larch lead toward Sugar Maple; Larch also opens the pine branch."
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:productivebees",
+      "text": "Fit one Pollen Sieve in an Advanced Beehive to collect pollen from nearby trees. More sieves in the same hive do not help. An Allergy Bee collects pollen more often."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "For pollen from a particular species, shear its leaves and feed them into a Pollen Sifter. Check the sapling in JEI, then use pollen from one parent on leaves of the other. A pair with several possible offspring gives a random result."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:spyglass",
+      "text": "Hold a spyglass to spot pollinated leaves. Keep spare saplings of both parents: some crosses have more than one possible offspring."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "productivefarming:miracle_berry"
+    },
+    {
+      "item": "productivefarming:cotton_candy_grape"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "id": "farmersdelight:fruit_salad",
+    "count": 1
+  }
+}

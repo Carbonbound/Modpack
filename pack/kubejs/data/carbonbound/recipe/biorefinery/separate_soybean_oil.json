@@ -1,0 +1,27 @@
+{
+  "type": "polyphase:centrifuging",
+  "item_inputs": [],
+  "item_outputs": [
+    {
+      "id": "polyphase:soy_lecithin_dust",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:crude_soybean_oil",
+      "amount": 1000
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:plant_oil",
+      "amount": 800
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 24,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "type": "polyphase:fibre_refining",
+  "item_inputs": [
+    {
+      "item": "crittersandcompanions:silk",
+      "count": 3
+    },
+    {
+      "item": "polyphase:fibre_mat",
+      "count": 1
+    },
+    {
+      "item": "polyphase:soap",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 250
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:technical_silk_cloth",
+      "count": 1
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "productivefarming:black_aztec_corn"
+    },
+    {
+      "item": "productivefarming:black_aztec_corn"
+    }
+  ],
+  "result": {
+    "id": "minecraft:black_dye",
+    "count": 2
+  }
+}

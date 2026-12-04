@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:oat",
+      "required": false
+    },
+    {
+      "id": "productivefarming:oats",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:oat",
+      "required": false
+    }
+  ]
+}

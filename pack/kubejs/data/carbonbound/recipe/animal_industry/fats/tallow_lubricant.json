@@ -1,0 +1,25 @@
+{
+  "type": "polyphase:mixing",
+  "fluid_inputs": [
+    {
+      "tag": "c:plant_oil",
+      "amount": 250
+    },
+    {
+      "fluid": "polyphase:rendered_tallow",
+      "amount": 500
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:formulated_lubricant",
+      "amount": 625
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128,
+    "temperature_kelvin": 335
+  }
+}

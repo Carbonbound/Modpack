@@ -1,0 +1,29 @@
+{
+  "type": "polyphase:fermenting",
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:cellulose_hydrolysate",
+      "amount": 1000
+    },
+    {
+      "fluid": "polyphase:protein_hydrolysate",
+      "amount": 125
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:fermentation_broth",
+      "amount": 1500
+    },
+    {
+      "id": "polyphase:carbon_dioxide",
+      "amount": 125
+    }
+  ],
+  "duration": 180,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128,
+    "temperature_kelvin": 310
+  }
+}

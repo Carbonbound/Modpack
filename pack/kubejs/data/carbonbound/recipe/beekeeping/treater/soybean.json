@@ -1,0 +1,8 @@
+{
+  "type": "modularbees:treater_food",
+  "food": {
+    "item": "croptopia:soybean"
+  },
+  "output": {},
+  "boost": 1.4
+}

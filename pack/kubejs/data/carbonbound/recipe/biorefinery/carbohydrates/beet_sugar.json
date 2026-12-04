@@ -1,0 +1,26 @@
+{
+  "type": "polyphase:crystallizing",
+  "item_outputs": [
+    {
+      "id": "minecraft:sugar",
+      "count": 4
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:sugar_beet_extract",
+      "amount": 750
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "minecraft:water",
+      "amount": 250
+    }
+  ],
+  "duration": 140,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128
+  }
+}

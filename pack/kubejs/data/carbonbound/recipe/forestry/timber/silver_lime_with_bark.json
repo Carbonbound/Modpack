@@ -1,0 +1,23 @@
+{
+  "type": "productivetrees:sawmill",
+  "input": [
+    {
+      "item": "productivetrees:silver_lime_log"
+    },
+    {
+      "item": "productivetrees:silver_lime_wood"
+    }
+  ],
+  "output": {
+    "count": 6,
+    "id": "productivetrees:silver_lime_planks"
+  },
+  "secondary": {
+    "count": 2,
+    "id": "productivetrees:sawdust"
+  },
+  "tertiary": {
+    "id": "farmersdelight:tree_bark",
+    "count": 1
+  }
+}

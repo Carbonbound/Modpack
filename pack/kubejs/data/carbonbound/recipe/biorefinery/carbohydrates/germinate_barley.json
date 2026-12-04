@@ -1,0 +1,20 @@
+{
+  "type": "polyphase:fermenting",
+  "item_inputs": [
+    {
+      "item": "polyphase:barley_steeped_grain",
+      "count": 4
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:barley_green_malt",
+      "count": 4
+    }
+  ],
+  "duration": 600,
+  "energy_per_tick": 8,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

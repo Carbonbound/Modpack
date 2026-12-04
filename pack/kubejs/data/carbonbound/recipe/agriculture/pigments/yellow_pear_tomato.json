@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "productivefarming:yellow_pear_tomato"
+    },
+    {
+      "item": "productivefarming:yellow_pear_tomato"
+    }
+  ],
+  "result": {
+    "id": "minecraft:yellow_dye",
+    "count": 2
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "modularbees:treater_food",
+  "food": {
+    "item": "productivefarming:sugar_beet"
+  },
+  "output": {},
+  "boost": 1.2
+}

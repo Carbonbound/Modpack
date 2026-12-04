@@ -1,0 +1,22 @@
+{
+  "type": "polyphase:gravity_filtering",
+  "work_ticks": 80,
+  "item_inputs": [
+    {
+      "item": "minecraft:glass_bottle",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:plant_oil",
+      "amount": 250
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "rusticdelight:cooking_oil",
+      "count": 1
+    }
+  ]
+}

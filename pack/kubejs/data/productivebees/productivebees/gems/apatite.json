@@ -1,0 +1,15 @@
+{
+  "primaryColor": "#69ffff",
+  "secondaryColor": "#3e5b68",
+  "tertiaryColor": "#20afce",
+  "particleColor": "#69ffff",
+  "size": 0.6,
+  "renderer": "default_crystal",
+  "flowerItem": "polyphase:raw_fluorapatite",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
+}

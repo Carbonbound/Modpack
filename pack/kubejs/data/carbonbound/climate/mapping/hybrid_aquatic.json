@@ -1,0 +1,72 @@
+[
+  {
+    "selector": "hybrid_aquatic:cold_trench",
+    "profile": "polyphase:subarctic",
+    "priority": 20
+  },
+  {
+    "selector": "hybrid_aquatic:coral_reef",
+    "profile": "polyphase:rainforest",
+    "priority": 20
+  },
+  {
+    "selector": "hybrid_aquatic:deep_coral_reef",
+    "profile": "polyphase:oceanic",
+    "priority": 20
+  },
+  {
+    "selector": "hybrid_aquatic:deep_warm_ocean",
+    "profile": "polyphase:rainforest",
+    "priority": 20
+  },
+  {
+    "selector": "hybrid_aquatic:frozen_trench",
+    "profile": "polyphase:tundra",
+    "priority": 20
+  },
+  {
+    "selector": "hybrid_aquatic:lukewarm_trench",
+    "profile": "polyphase:humid_subtropical",
+    "priority": 20
+  },
+  {
+    "selector": "hybrid_aquatic:red_meadow",
+    "profile": "polyphase:rainforest",
+    "priority": 20
+  },
+  {
+    "selector": "hybrid_aquatic:seagrass_bed",
+    "profile": "polyphase:rainforest",
+    "priority": 20
+  },
+  {
+    "selector": "hybrid_aquatic:sulfuric_caves",
+    "profile": "polyphase:oceanic",
+    "priority": 20
+  },
+  {
+    "selector": "hybrid_aquatic:tide_pools",
+    "profile": "polyphase:humid_subtropical",
+    "priority": 20
+  },
+  {
+    "selector": "hybrid_aquatic:trench",
+    "profile": "polyphase:oceanic",
+    "priority": 20
+  },
+  {
+    "selector": "hybrid_aquatic:tropical_deep_coral_reef",
+    "profile": "polyphase:rainforest",
+    "priority": 20
+  },
+  {
+    "selector": "hybrid_aquatic:tropical_river",
+    "profile": "polyphase:rainforest",
+    "priority": 20
+  },
+  {
+    "selector": "hybrid_aquatic:warm_trench",
+    "profile": "polyphase:rainforest",
+    "priority": 20
+  }
+]

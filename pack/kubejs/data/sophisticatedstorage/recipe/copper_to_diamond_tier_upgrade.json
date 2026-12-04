@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:copper_to_diamond_tier_upgrade"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "T": {
+      "item": "sophisticatedstorage:copper_to_gold_tier_upgrade"
+    },
+    "A": {
+      "item": "polyphase:reinforced_control_module"
+    },
+    "B": {
+      "item": "polyphase:polyethylene_sheet"
+    },
+    "C": {
+      "item": "polyphase:polyethylene_sheet"
+    }
+  },
+  "pattern": [
+    "DAD",
+    "BTC",
+    "DDD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:copper_to_diamond_tier_upgrade"
+  }
+}

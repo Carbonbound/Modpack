@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IDI",
+    "IHI",
+    "IMI"
+  ],
+  "key": {
+    "I": {
+      "item": "polyphase:steel_plate"
+    },
+    "D": {
+      "item": "minecraft:rose_bush"
+    },
+    "H": {
+      "item": "productivelib:upgrade_child"
+    },
+    "M": {
+      "item": "polyphase:reinforced_control_module"
+    }
+  },
+  "result": {
+    "id": "productivebees:breeding_chamber",
+    "count": 1
+  }
+}

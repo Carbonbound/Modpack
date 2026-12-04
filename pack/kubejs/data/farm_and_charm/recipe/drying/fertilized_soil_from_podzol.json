@@ -1,0 +1,17 @@
+{
+  "type": "farm_and_charm:drying",
+  "ingredient": {
+    "item": "minecraft:podzol"
+  },
+  "recipe_type": "MEAT",
+  "result": {
+    "id": "farmersdelight:organic_compost",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
+}

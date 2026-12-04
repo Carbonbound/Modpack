@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BSB",
+    "WCW",
+    "BSB"
+  ],
+  "key": {
+    "B": {
+      "item": "polyphase:steel_plate"
+    },
+    "S": {
+      "item": "polyphase:steel_gear"
+    },
+    "W": {
+      "item": "polyphase:copper_wire"
+    },
+    "C": {
+      "item": "minecraft:cauldron"
+    }
+  },
+  "result": {
+    "id": "modularbees:modular_centrifuge_part",
+    "count": 1
+  }
+}

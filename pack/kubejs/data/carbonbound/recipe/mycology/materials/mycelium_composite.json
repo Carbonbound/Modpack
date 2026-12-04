@@ -1,0 +1,13 @@
+{
+  "type": "polyphase:pressing",
+  "ingredient": {
+    "item": "polyphase:dried_mycelium_mat"
+  },
+  "result": {
+    "id": "polyphase:mycelium_composite_block",
+    "count": 1
+  },
+  "duration": 100,
+  "energy_per_tick": 24,
+  "minimum_voltage": 32
+}

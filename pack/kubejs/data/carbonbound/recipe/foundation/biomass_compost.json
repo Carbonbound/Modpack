@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:dirt"
+    },
+    {
+      "item": "farmersdelight:straw"
+    },
+    {
+      "item": "farmersdelight:straw"
+    },
+    {
+      "item": "farmersdelight:tree_bark"
+    },
+    {
+      "item": "farmersdelight:tree_bark"
+    },
+    {
+      "item": "polyphase:spent_biomass"
+    },
+    {
+      "item": "polyphase:spent_biomass"
+    }
+  ],
+  "result": {
+    "id": "farmersdelight:organic_compost",
+    "count": 1
+  }
+}

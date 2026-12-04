@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:advanced_magnet_upgrade"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ],
+  "type": "sophisticatedcore:upgrade_next_tier",
+  "category": "misc",
+  "key": {
+    "E": {
+      "tag": "c:ender_pearls"
+    },
+    "I": {
+      "item": "polyphase:iron_plate"
+    },
+    "L": {
+      "tag": "c:gems/lapis"
+    },
+    "P": {
+      "item": "sophisticatedstorage:advanced_pickup_upgrade"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "A": {
+      "item": "polyphase:reinforced_control_module"
+    }
+  },
+  "pattern": [
+    "EAE",
+    "IPI",
+    "R L"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:advanced_magnet_upgrade"
+  }
+}

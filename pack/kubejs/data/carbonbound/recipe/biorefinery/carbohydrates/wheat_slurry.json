@@ -1,0 +1,32 @@
+{
+  "type": "polyphase:mixing",
+  "item_inputs": [
+    {
+      "item": "minecraft:wheat",
+      "count": 4
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "farmersdelight:straw",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 750
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:starch_slurry",
+      "amount": 1500
+    }
+  ],
+  "duration": 135,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "type": "polyphase:laminating",
+  "item_inputs": [
+    {
+      "item": "polyphase:mycelium_composite_block",
+      "count": 2
+    },
+    {
+      "item": "polyphase:fibre_mat",
+      "count": 1
+    },
+    {
+      "item": "mushroomquest:tree_resin",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "tag": "c:glycerol",
+      "amount": 125
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:composite_panel",
+      "count": 2
+    }
+  ],
+  "duration": 180,
+  "energy_per_tick": 256,
+  "conditions": {
+    "minimum_voltage": 512,
+    "temperature_kelvin": 420,
+    "pressure_kpa": 1500
+  }
+}

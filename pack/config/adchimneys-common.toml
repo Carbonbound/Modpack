@@ -1,0 +1,16 @@
+[Smoke]
+emitFromFireBlock = false
+replaceVanillaCampfireSmoke = false
+# Pollution of the Realms owns exposure effects; visual particles add no second damage system.
+poisonAnimals = false
+poisonHostileMobs = false
+poisonNPCs = false
+poisonPlayers = false
+
+[Pump]
+# Use the existing Polyphase native-to-FE output converter to power extraction.
+powerSource = "FORGE_ENERGY"
+
+[Pump.ForgeEnergy]
+capacity = 10000
+consumption = 50

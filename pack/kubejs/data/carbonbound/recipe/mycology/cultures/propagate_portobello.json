@@ -1,0 +1,35 @@
+{
+  "type": "polyphase:fermenting",
+  "item_inputs": [
+    {
+      "item": "polyphase:portobello_culture",
+      "count": 1
+    },
+    {
+      "item": "polyphase:compost_culture_bed",
+      "count": 1
+    },
+    {
+      "item": "minecraft:sugar",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:fermentation_broth",
+      "amount": 125
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:portobello_culture",
+      "count": 3
+    }
+  ],
+  "duration": 180,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32,
+    "temperature_kelvin": 304
+  }
+}

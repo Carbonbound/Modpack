@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "polyphase"}
+  ],
+  "type": "polyphase:hand_pressing",
+  "work_ticks": 240,
+  "item_inputs": [
+    {"tag": "carbonbound:technical_textiles", "count": 1}
+  ],
+  "item_outputs": [
+    {"id": "polyphase:fibre_mat", "count": 1}
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "modularrouters:blank_upgrade"
+    },
+    "G": {
+      "tag": "c:gunpowders"
+    },
+    "I": {
+      "item": "polyphase:drive_assembly"
+    },
+    "N": {
+      "tag": "c:nuggets/gold"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "Z": {
+      "tag": "c:rods/blaze"
+    }
+  },
+  "pattern": [
+    "RIR",
+    "NBN",
+    "GZG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "modularrouters:speed_upgrade"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
+}

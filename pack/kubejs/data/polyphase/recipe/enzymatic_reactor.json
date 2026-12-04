@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SPS",
+    "MBC",
+    "SRS"
+  ],
+  "key": {
+    "S": {
+      "item": "polyphase:steel_double_plate"
+    },
+    "P": {
+      "item": "polyphase:protease_preparation"
+    },
+    "M": {
+      "item": "polyphase:drive_assembly"
+    },
+    "B": {
+      "item": "polyphase:reinforced_control_module"
+    },
+    "C": {
+      "item": "polyphase:gold_wire"
+    },
+    "R": {
+      "item": "polyphase:polyethylene_sheet"
+    }
+  },
+  "result": {
+    "id": "polyphase:enzymatic_reactor",
+    "count": 1
+  }
+}

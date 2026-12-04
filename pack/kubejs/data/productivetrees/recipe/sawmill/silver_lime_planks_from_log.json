@@ -1,0 +1,26 @@
+{
+  "type": "productivetrees:sawmill",
+  "input": {
+    "type": "neoforge:difference",
+    "base": {
+      "tag": "productivetrees:silver_lime_logs"
+    },
+    "subtracted": [
+      {
+        "item": "productivetrees:silver_lime_log"
+      },
+      {
+        "item": "productivetrees:silver_lime_wood"
+      }
+    ]
+  },
+  "output": {
+    "count": 6,
+    "id": "productivetrees:silver_lime_planks"
+  },
+  "secondary": {
+    "count": 2,
+    "id": "productivetrees:sawdust"
+  },
+  "tertiary": {}
+}

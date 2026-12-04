@@ -1,0 +1,26 @@
+{
+  "type": "polyphase:chemical_bathing",
+  "item_inputs": [
+    {
+      "item": "naturalist:antler",
+      "count": 2
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:lactic_acid_solution",
+      "amount": 125
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:mineral_feed_phosphate",
+      "count": 3
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128
+  }
+}

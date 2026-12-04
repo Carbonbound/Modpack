@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:soybean",
+      "required": false
+    },
+    {
+      "id": "productivefarming:soy_bean",
+      "required": false
+    }
+  ]
+}

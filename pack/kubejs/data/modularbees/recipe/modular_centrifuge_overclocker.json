@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BCB",
+    "RPR",
+    "BXB"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:iron_bars"
+    },
+    "C": {
+      "item": "minecraft:clock"
+    },
+    "R": {
+      "item": "polyphase:copper_wire"
+    },
+    "P": {
+      "item": "modularbees:modular_centrifuge_part"
+    },
+    "X": {
+      "item": "polyphase:control_module"
+    }
+  },
+  "result": {
+    "id": "modularbees:modular_centrifuge_overclocker",
+    "count": 1
+  }
+}

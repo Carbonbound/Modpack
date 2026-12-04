@@ -1,0 +1,14 @@
+{
+  "type": "farmingforblockheads:market",
+  "category": "farmingforblockheads:seeds",
+  "icon": {
+    "id": "productivefarming:cassava",
+    "count": 1
+  },
+  "preset": "conservatory:field_seeds",
+  "result": {
+    "item": "productivefarming:cassava",
+    "count": 2
+  },
+  "sortIndex": 50
+}

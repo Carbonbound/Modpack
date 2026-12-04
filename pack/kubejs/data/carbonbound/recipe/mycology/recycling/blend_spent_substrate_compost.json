@@ -1,0 +1,34 @@
+{
+  "type": "polyphase:mixing",
+  "item_inputs": [
+    {
+      "item": "polyphase:spent_mushroom_substrate",
+      "count": 3
+    },
+    {
+      "item": "farmersdelight:straw",
+      "count": 1
+    },
+    {
+      "item": "minecraft:dirt",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 250
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "farmersdelight:organic_compost",
+      "count": 1
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

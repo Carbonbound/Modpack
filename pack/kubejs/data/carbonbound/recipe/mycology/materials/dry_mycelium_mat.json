@@ -1,0 +1,25 @@
+{
+  "type": "polyphase:drying",
+  "item_inputs": [
+    {
+      "item": "polyphase:shiitake_biomass",
+      "count": 2
+    },
+    {
+      "item": "farmersdelight:tree_bark",
+      "count": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:dried_mycelium_mat",
+      "count": 2
+    }
+  ],
+  "duration": 180,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128,
+    "temperature_kelvin": 370
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "polyphase:gravity_filtering",
+  "item_outputs": [
+    {
+      "id": "polyphase:starch",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:starch_slurry",
+      "amount": 750
+    }
+  ],
+  "work_ticks": 240,
+  "advanced": {
+    "item_catalysts": [
+      {
+        "ingredient": {
+          "item": "polyphase:cloth_filter",
+          "count": 1
+        },
+        "scope": "shared",
+        "damage_per_operation": 1
+      }
+    ]
+  }
+}

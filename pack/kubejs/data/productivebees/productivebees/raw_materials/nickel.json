@@ -1,0 +1,11 @@
+{
+  "primaryColor": "#D8CC93",
+  "secondaryColor": "#804f40",
+  "flowerItem": "polyphase:raw_pentlandite",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
+}

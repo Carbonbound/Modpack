@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:gold_chest"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ],
+  "type": "sophisticatedstorage:double_chest_tier_upgrade",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:storage_blocks/gold"
+    },
+    "G": {
+      "item": "polyphase:gold_plate"
+    },
+    "S": {
+      "item": "sophisticatedstorage:iron_chest"
+    },
+    "A": {
+      "item": "polyphase:control_module"
+    },
+    "C": {
+      "item": "polyphase:steel_plate"
+    },
+    "D": {
+      "item": "polyphase:steel_plate"
+    }
+  },
+  "pattern": [
+    "GAG",
+    "CSD",
+    "GBG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:gold_chest"
+  }
+}

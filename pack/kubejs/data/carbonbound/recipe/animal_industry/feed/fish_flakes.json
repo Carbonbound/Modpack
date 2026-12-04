@@ -1,0 +1,17 @@
+{
+  "type": "polyphase:drying",
+  "item_inputs": [
+    {"item": "mariculture:fish_meal", "count": 2},
+    {"item": "polyphase:protein_residue", "count": 1},
+    {"item": "minecraft:kelp", "count": 1}
+  ],
+  "fluid_inputs": [
+    {"fluid": "polyphase:whey", "amount": 250}
+  ],
+  "item_outputs": [
+    {"id": "fisheggs:fish_food", "count": 8}
+  ],
+  "duration": 160,
+  "energy_per_tick": 64,
+  "conditions": {"minimum_voltage": 128}
+}

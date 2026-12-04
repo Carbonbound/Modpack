@@ -1,0 +1,26 @@
+{
+  "type": "polyphase:screw_pressing",
+  "item_inputs": [
+    {
+      "item": "spore_and_stem:inkcap",
+      "count": 3
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 125
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "minecraft:black_dye",
+      "count": 4
+    }
+  ],
+  "duration": 100,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

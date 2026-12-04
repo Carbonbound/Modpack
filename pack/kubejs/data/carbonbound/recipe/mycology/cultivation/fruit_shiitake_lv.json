@@ -1,0 +1,35 @@
+{
+  "type": "polyphase:fermenting",
+  "item_inputs": [
+    {
+      "item": "polyphase:shiitake_culture",
+      "count": 1
+    },
+    {
+      "item": "polyphase:wood_culture_bed",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 250
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "productivefarming:shiitake",
+      "count": 2
+    },
+    {
+      "id": "polyphase:spent_mushroom_substrate",
+      "count": 1
+    }
+  ],
+  "duration": 300,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32,
+    "temperature_kelvin": 306
+  }
+}

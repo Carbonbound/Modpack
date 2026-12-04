@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "DCD",
+    "SLS"
+  ],
+  "key": {
+    "T": {
+      "item": "minecraft:torch"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "C": {
+      "item": "polyphase:reinforced_control_module"
+    },
+    "S": {
+      "item": "polyphase:steel_plate"
+    },
+    "L": {
+      "item": "minecraft:glowstone"
+    }
+  },
+  "result": {
+    "id": "torchmaster:megatorch"
+  }
+}

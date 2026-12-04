@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#e4ff95",
+  "secondaryColor": "#c9ab4b",
+  "particleColor": "#f1f372",
+  "renderer": "default_crystal",
+  "flowerItem": "polyphase:raw_sulfur",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
+}

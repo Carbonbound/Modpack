@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#d9c9a0",
+  "secondaryColor": "#776641",
+  "flowerItem": "productivetrees:rubber",
+  "selfbreed": true,
+  "createComb": true,
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
+}

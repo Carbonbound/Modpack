@@ -1,0 +1,19 @@
+{
+  "type": "productivebees:bee_conversion",
+  "source": "productivebees:coal",
+  "result": "productivebees:graphite",
+  "item": {
+    "item": "polyphase:raw_graphite"
+  },
+  "chance": 1,
+  "neoforge:conditions": [
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "productivebees:coal"
+    },
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "productivebees:graphite"
+    }
+  ]
+}

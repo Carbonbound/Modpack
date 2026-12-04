@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedbackpacks:diamond_backpack"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ],
+  "type": "sophisticatedbackpacks:backpack_upgrade",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "sophisticatedbackpacks:gold_backpack"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "A": {
+      "item": "polyphase:reinforced_control_module"
+    },
+    "C": {
+      "item": "polyphase:polyethylene_sheet"
+    },
+    "E": {
+      "item": "polyphase:polyethylene_sheet"
+    }
+  },
+  "pattern": [
+    "DAD",
+    "CBE",
+    "DDD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedbackpacks:diamond_backpack"
+  }
+}

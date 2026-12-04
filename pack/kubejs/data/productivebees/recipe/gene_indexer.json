@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IDI",
+    "IHI",
+    "IMI"
+  ],
+  "key": {
+    "I": {
+      "item": "polyphase:steel_plate"
+    },
+    "D": {
+      "item": "minecraft:comparator"
+    },
+    "H": {
+      "tag": "c:workbenches"
+    },
+    "M": {
+      "item": "polyphase:reinforced_control_module"
+    }
+  },
+  "result": {
+    "id": "productivebees:gene_indexer",
+    "count": 1
+  }
+}

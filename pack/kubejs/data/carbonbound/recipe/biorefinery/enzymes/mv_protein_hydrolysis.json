@@ -1,0 +1,30 @@
+{
+  "type": "polyphase:mixing",
+  "duration": 240,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128
+  },
+  "item_inputs": [
+    {
+      "item": "polyphase:protein_residue",
+      "count": 2
+    },
+    {
+      "item": "polyphase:protease_preparation",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 750
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:protein_hydrolysate",
+      "amount": 500
+    }
+  ]
+}

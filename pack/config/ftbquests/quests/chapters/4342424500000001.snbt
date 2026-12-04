@@ -1,0 +1,189 @@
+{
+ id: "4342424500000001"
+ title: "Beekeeping"
+ icon: "productivebees:advanced_oak_beehive"
+ order_index: 6
+ default_hide_dependency_lines: false
+ quests: [
+ {
+  id: "4342424500010001"
+  title: "Advanced Hive"
+  x: 0
+  y: 0
+  description: ["Collect specialty combs in an advanced hive. Use a feeding slab for item-based flowers."]
+  tasks: [{ id: "4342424500030001", type: "item", item: { id: "productivebees:advanced_oak_beehive", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["47454E4500010013"]
+  icon: "productivebees:advanced_oak_beehive"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342424500010002"
+  title: "Breed a Species"
+  x: -2.2
+  y: 2.2
+  description: ["Breed two compatible bees. Check JEI for species combinations."]
+  tasks: [{ id: "4342424500030002", type: "checkmark", title: "Breed a new species" }]
+  dependencies: ["4342424500010001"]
+  icon: "productivebees:bee_cage"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342424500010003"
+  title: "Room to Grow"
+  x: 2.2
+  y: 2.2
+  description: ["Add an expansion box to increase hive capacity."]
+  tasks: [{ id: "4342424500030003", type: "item", item: { id: "productivebees:expansion_box_oak", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342424500010001"]
+  icon: "productivebees:expansion_box_oak"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342424500010004"
+  title: "Renewable Minerals"
+  x: -4.4
+  y: 4.4
+  description: ["Process a mineral bee comb. Its normal-grade ore still needs crushing, washing and extraction."]
+  tasks: [{ id: "4342424500030004", type: "checkmark", title: "Process a mineral comb" }]
+  dependencies: ["4342424500010002", "43494E4400010002"]
+  icon: "polyphase:raw_hematite"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342424500010005"
+  title: "Living Materials"
+  x: -2.2
+  y: 4.4
+  description: ["Use raw rubber or starch to convert a normal bee. Supply the same material on its feeding slab."]
+  tasks: [{ id: "4342424500030005", type: "checkmark", title: "Produce a rubber or starch comb" }]
+  dependencies: ["4342424500010002"]
+  icon: "productivetrees:rubber"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342424500010006"
+  title: "Automated Breeding"
+  x: 0
+  y: 4.4
+  description: ["Automate breeding instead of manually handling every pair."]
+  tasks: [{ id: "4342424500030006", type: "item", item: { id: "productivebees:breeding_chamber", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342424500010002"]
+  icon: "productivebees:breeding_chamber"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342424500010007"
+  title: "Simulated Production"
+  x: 2.2
+  y: 4.4
+  description: ["Install a simulation upgrade to produce without free-flying entities."]
+  tasks: [{ id: "4342424500030007", type: "item", item: { id: "productivelib:upgrade_simulator", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342424500010003"]
+  icon: "productivelib:upgrade_simulator"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342424500010008"
+  title: "Powered Processing"
+  x: 4.4
+  y: 4.4
+  description: ["Use FE power for faster comb processing."]
+  tasks: [{ id: "4342424500030008", type: "item", item: { id: "productivebees:powered_centrifuge", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342424500010003", "43494E4400010002"]
+  icon: "productivebees:powered_centrifuge"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342424500010009"
+  title: "Better Genetics"
+  x: 0
+  y: 6.6
+  description: ["Combine compatible gene samples and use incubation to improve your stock."]
+  tasks: [{ id: "4342424500030009", type: "item", item: { id: "productivebees:gene_indexer", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342424500010006"]
+  icon: "productivebees:gene_indexer"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "434242450001000A"
+  title: "Modular Apiary"
+  x: 2.2
+  y: 6.6
+  description: ["Build a modular hive with aluminium components and add native modules."]
+  tasks: [{ id: "434242450003000A", type: "item", item: { id: "modularbees:modular_beehive_core", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342424500010007"]
+  icon: "modularbees:modular_beehive_core"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "434242450001000B"
+  title: "Feed the Apiary"
+  x: 2.2
+  y: 8.8
+  description: ["Supply sugar beet, barley or soybeans for native treater productivity bonuses."]
+  tasks: [{ id: "434242450003000B", type: "item", item: { id: "modularbees:modular_treater", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["434242450001000A"]
+  icon: "modularbees:modular_treater"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "434242450001000C"
+  title: "Modular Processing"
+  x: 4.4
+  y: 8.8
+  description: ["Scale comb processing using a modular centrifuge, without a mandatory dragon fight."]
+  tasks: [{ id: "434242450003000C", type: "item", item: { id: "modularbees:modular_centrifuge_core", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342424500010008", "434242450001000A"]
+  icon: "modularbees:modular_centrifuge_core"
+  shape: "square"
+  size: 1
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ ]
+}

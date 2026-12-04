@@ -1,0 +1,32 @@
+{
+  "type": "polyphase:solvent_extracting",
+  "item_inputs": [
+    {
+      "item": "polyphase:oyster_biomass",
+      "count": 2
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:purified_water",
+      "amount": 500
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:spent_mushroom_substrate",
+      "count": 2
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:crude_cellulase_extract",
+      "amount": 500
+    }
+  ],
+  "duration": 160,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128
+  }
+}

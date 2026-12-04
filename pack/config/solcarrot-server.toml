@@ -1,0 +1,13 @@
+[milestones]
+baseHearts = 10
+heartsPerMilestone = 1
+milestones = [10, 25, 50, 75, 100, 150, 200, 275, 350, 450]
+
+[filtering]
+blacklist = []
+whitelist = []
+minimumFoodValue = 1
+
+[miscellaneous]
+resetOnDeath = false
+limitProgressionToSurvival = true

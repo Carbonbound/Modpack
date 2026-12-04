@@ -1,0 +1,35 @@
+{
+  "type": "polyphase:autoclaving",
+  "item_inputs": [
+    {
+      "item": "polyphase:clean_fibre",
+      "count": 3
+    },
+    {
+      "item": "polyphase:fibre_mat",
+      "count": 1
+    },
+    {
+      "item": "productivebees:wax",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:starch_gel",
+      "amount": 100
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:fibre_insulation_block",
+      "count": 1
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128,
+    "temperature_kelvin": 350
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "type": "polyphase:mixing",
+  "item_inputs": [
+    {
+      "tag": "carbonbound:feed_grains",
+      "count": 2
+    },
+    {
+      "item": "polyphase:protein_residue",
+      "count": 1
+    },
+    {
+      "item": "minecraft:carrot",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "tag": "c:plant_oil",
+      "amount": 75
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:pig_ration",
+      "count": 8
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

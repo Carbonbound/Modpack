@@ -1,16 +1,16 @@
 {
  id: "4649454C00000001"
- title: "The Foundational Age"
- icon: "farmersdelight:flint_knife"
+ title: "01 - Fired Earth"
+ icon: "polyphase:ceramic_foundry"
  order_index: 0
  default_hide_dependency_lines: false
  quests: [
  {
   id: "4342526400000001"
-  title: "From Clay to Casting"
-  x: 0.0
+  title: "Clay Before Copper"
+  x: -2.2
   y: 0.0
-  description: ["Fire clay into bricks for the Crucible Furnace. Cast copper first."]
+  description: ["Build a Ceramic Foundry and cast copper."]
   tasks: [{ id: "4342526400000002", type: "checkmark", title: "Choose a place for your workshop" }]
   dependencies: []
   icon: "minecraft:crafting_table"
@@ -21,7 +21,7 @@
  {
   id: "4649454C00010001"
   title: "Flint Knife"
-  x: 4.4
+  x: 0.0
   y: 0.0
   description: ["Cut grass for straw. Two straw make four rope for stone tools."]
   tasks: [{ id: "4649454C03000100", type: "item", item: { id: "farmersdelight:flint_knife", count: 1 }, count: 1, consume_items: false }]
@@ -35,8 +35,8 @@
  {
   id: "4342505200010005"
   title: "Stone Tools"
-  x: 6.6
-  y: -2.2
+  x: 2.2
+  y: 0.0
   description: ["Use rope to bind your first stone pickaxe."]
   tasks: [{ id: "4342505203010005", type: "item", item: { id: "minecraft:stone_pickaxe", count: 1 }, count: 1, consume_items: false }]
   dependencies: ["4649454C00010001"]
@@ -49,7 +49,7 @@
  {
   id: "4649454C00010002"
   title: "Cutting Board"
-  x: 6.6
+  x: -2.2
   y: 2.2
   description: ["Strip logs with an axe. Cut crops with a knife."]
   tasks: [{ id: "4649454C03000200", type: "item", item: { id: "farmersdelight:cutting_board", count: 1 }, count: 1, consume_items: false }, { id: "4649454C03000A00", type: "item", item: { id: "farmersdelight:tree_bark", count: 1 }, count: 3, consume_items: false }]
@@ -63,8 +63,8 @@
  {
   id: "4649454C00010009"
   title: "Canvas"
-  x: 6.6
-  y: 0.0
+  x: 0.0
+  y: 4.4
   tasks: [{ id: "4649454C03000C00", type: "item", item: { id: "farmersdelight:canvas", count: 1 }, count: 4, consume_items: false }]
   dependencies: ["4649454C00010001"]
   icon: "farmersdelight:canvas"
@@ -75,25 +75,10 @@
   dep_control_pts: {  }
  }
  {
-  id: "4342505300010001"
-  title: "Fishing Nets and Wicker"
-  x: 4.4
-  y: 2.2
-  description: ["Place nets on water. Pick up catches before they despawn."]
-  tasks: [{ id: "4342505303010001", type: "item", item: { id: "mariculture:fishing_net", count: 1 }, count: 2, consume_items: false }, { id: "4342543103010009", type: "item", item: { id: "mariculture:wicker", count: 1 }, count: 4, consume_items: false }]
-  dependencies: ["4649454C00010001"]
-  icon: "mariculture:fishing_net"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342525700000004", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
   id: "4649454C00010023"
   title: "Campfire"
-  x: 8.8
-  y: -2.2
+  x: 2.2
+  y: 2.2
   description: ["Fire clay on a campfire. Vanilla furnaces are disabled."]
   tasks: [{ id: "4649454C03000E00", type: "item", item: { id: "minecraft:campfire", count: 1 }, count: 1, consume_items: false }]
   dependencies: ["4649454C00010001"]
@@ -106,8 +91,9 @@
  {
   id: "4649454C0001000B"
   title: "Charcoal"
-  x: 8.8
-  y: -4.4
+  x: 6.6
+  y: 2.2
+  description: ["Coal and charcoal reach iron temperature. Wood does not."]
   tasks: [{ id: "4649454C03001000", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 4, consume_items: false }]
   dependencies: ["4649454C00010023"]
   icon: "minecraft:charcoal"
@@ -119,13 +105,13 @@
  }
  {
   id: "4342505200010002"
-  title: "Bricks"
-  x: 11.0
-  y: -2.2
-  description: ["Fire 21 clay balls for the crucible and ingot caster. Save raw clay for heating components."]
-  tasks: [{ id: "4342505203010002", type: "item", item: { id: "minecraft:brick", count: 1 }, count: 21, consume_items: false }]
-  dependencies: ["4649454C00010023"]
-  icon: "minecraft:brick"
+  title: "Refractory Ceramics"
+  x: 6.6
+  y: 0.0
+  description: ["Fire refractory bricks on a campfire. The first shell needs 14 casings, plus the controller, firebox and outlet."]
+  tasks: [{ id: "4342505203010002", type: "item", item: { id: "polyphase:refractory_casing", count: 1 }, count: 14, consume_items: false }]
+  dependencies: ["4649454C00010023", "4342494E00020000"]
+  icon: "polyphase:refractory_casing"
   shape: "hexagon"
   size: 1.2
   rewards: [{ id: "4342525700000007", type: "item", item: { id: "minecraft:clay_ball", count: 1 }, count: 8 }]
@@ -134,9 +120,9 @@
  {
   id: "43494E4400010019"
   title: "Heating Components"
-  x: 11.0
-  y: -4.4
-  description: ["Set aside four clay blocks, eight sand and eight coal or charcoal for two components."]
+  x: 6.6
+  y: -2.2
+  description: ["Set aside four clay blocks, eight sand and eight coal or charcoal for the controller's two components."]
   tasks: [{ id: "43494E4403010019", type: "item", item: { id: "mariculture:heating_component", count: 1 }, count: 2, consume_items: false }]
   dependencies: ["4342505200010005"]
   icon: "mariculture:heating_component"
@@ -147,79 +133,23 @@
  }
  {
   id: "43494E440001001B"
-  title: "Fire the Crucible"
-  x: 13.2
-  y: -2.2
-  description: ["Place an Ingot Caster beside the Crucible Furnace. Set the crucible to eject fluid."]
-  tasks: [{ id: "4342526100010001", type: "item", item: { id: "mariculture:crucible", count: 1 }, count: 1, consume_items: false }, { id: "4342526100010002", type: "item", item: { id: "mariculture:ingot_caster", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342505200010002", "43494E4400010019"]
-  icon: "mariculture:crucible"
+  title: "Fire in the Clay"
+  x: 8.8
+  y: 0.0
+  description: ["Follow the controller preview. Use 14 refractory casings, a Ceramic Firebox and Ceramic Outlet. Keep the Casting Basin outside."]
+  tasks: [{ id: "4342526100010001", type: "item", item: { id: "polyphase:ceramic_foundry", count: 1 }, count: 1, consume_items: false }, { id: "4342526100010002", type: "item", item: { id: "polyphase:casting_basin", count: 1 }, count: 1, consume_items: false }, { id: "4342494E7FFF0001", type: "item", item: { id: "polyphase:copper_ingot" }, count: 1 }]
+  dependencies: ["4342505200010002", "43494E4400010019", "4649454C0001000B"]
+  icon: "polyphase:ceramic_foundry"
   shape: "hexagon"
   size: 1.2
   rewards: [{ id: "4B27040000000001", type: "choice", table_data: { loot_size: 1, rewards: [{ id: "4B27040000000002", type: "item", item: { id: "minecraft:oak_log", count: 1 }, count: 24 }, { id: "4B27040000000003", type: "item", item: { id: "minecraft:clay_ball", count: 1 }, count: 24 }, { id: "4B27040000000004", type: "item", item: { id: "minecraft:sand", count: 1 }, count: 24 }] } }]
   dep_control_pts: {  }
  }
  {
-  id: "4342505300010006"
-  title: "Copper"
-  x: 13.2
-  y: 0.0
-  tasks: [{ id: "4342505303010006", type: "item", item: { id: "minecraft:copper_ingot", count: 1 }, count: 12, consume_items: false }]
-  dependencies: ["43494E440001001B"]
-  icon: "minecraft:copper_ingot"
-  shape: "hexagon"
-  size: 1.2
-  rewards: [{ id: "434252570000000B", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010031"
-  title: "Standard Heating Upgrades"
-  x: 8.8
-  y: -6.6
-  description: ["Craft each upgrade separately. They do not stack."]
-  tasks: [{ id: "4342543103010031", type: "item", item: { id: "mariculture:standard_heating_upgrade", count: 1 }, count: 3, consume_items: false }]
-  dependencies: ["4342543100010019", "4342505300010006"]
-  icon: "mariculture:standard_heating_upgrade"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000007", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 12 }]
-  dep_control_pts: {  }
- }
- {
-  id: "434254310001000F"
-  title: "Iron"
-  x: 17.6
-  y: -2.2
-  description: ["Iron needs more heat than copper. Keep the crucible fuelled."]
-  tasks: [{ id: "434254310301000F", type: "item", item: { id: "minecraft:iron_ingot", count: 1 }, count: 16, consume_items: false }]
-  dependencies: ["43494E440001001B"]
-  icon: "minecraft:iron_ingot"
-  shape: "hexagon"
-  size: 1.2
-  rewards: [{ id: "4B27040000000009", type: "choice", table_data: { loot_size: 1, rewards: [{ id: "4B2704000000000A", type: "item", item: { id: "minecraft:raw_iron", count: 1 }, count: 8 }, { id: "4B2704000000000B", type: "item", item: { id: "minecraft:raw_copper", count: 1 }, count: 12 }, { id: "4B2704000000000C", type: "item", item: { id: "minecraft:flint", count: 1 }, count: 12 }] } }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010010"
-  title: "Iron Pickaxe"
-  x: 19.8
-  y: -4.4
-  description: ["Grind rough cinnabar from redstone ore to get redstone dust."]
-  tasks: [{ id: "4342543103010010", type: "item", item: { id: "minecraft:iron_pickaxe", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["434254310001000F"]
-  icon: "minecraft:iron_pickaxe"
-  shape: "hexagon"
-  size: 1.2
-  rewards: [{ id: "434252570000000D", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12 }]
-  dep_control_pts: {  }
- }
- {
   id: "4342543100010026"
   title: "Stone"
-  x: 11.0
-  y: 0.0
+  x: 0.0
+  y: 6.6
   description: ["Heat cobblestone on a campfire for stone, then heat it again for smooth stone."]
   tasks: [{ id: "4342543103010026", type: "item", item: { id: "minecraft:stone", count: 1 }, count: 6, consume_items: false }]
   dependencies: ["4649454C00010023"]
@@ -231,344 +161,10 @@
   dep_control_pts: {  }
  }
  {
-  id: "4342543100010019"
-  title: "Basic Heating Upgrades"
-  x: 13.2
-  y: -4.4
-  description: ["Fit up to three upgrades. They heat faster, but the fuel's temperature limit stays the same."]
-  tasks: [{ id: "4342543103010019", type: "item", item: { id: "mariculture:basic_heating_upgrade", count: 1 }, count: 3, consume_items: false }]
-  dependencies: ["43494E440001001B"]
-  icon: "mariculture:basic_heating_upgrade"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252630000000A", type: "item", item: { id: "minecraft:clay_ball", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010014"
-  title: "Glass Casting"
-  x: 15.4
-  y: -4.4
-  description: ["Send molten glass from the crucible to a Block Caster. Drain any leftover metal first."]
-  tasks: [{ id: "4342543103010014", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, consume_items: false }, { id: "4342526100010003", type: "item", item: { id: "mariculture:block_caster", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["43494E440001001B"]
-  icon: "minecraft:glass"
-  shape: "hexagon"
-  size: 1.2
-  rewards: [{ id: "434252570000000E", type: "item", item: { id: "minecraft:sand", count: 1 }, count: 12 }]
-  dep_control_pts: {  }
- }
- {
-  id: "43494E4400010001"
-  title: "A Tank Between Batches"
-  x: 13.2
-  y: 2.2
-  tasks: [{ id: "43494E4403010001", type: "item", item: { id: "mariculture:copper_tank", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342505300010006", "4342543100010014"]
-  icon: "mariculture:copper_tank"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342525800000003", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010027"
-  title: "Hopper"
-  x: 19.8
-  y: 6.6
-  tasks: [{ id: "4342543103010027", type: "item", item: { id: "minecraft:hopper", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["434254310001000F"]
-  icon: "minecraft:hopper"
-  shape: "hexagon"
-  size: 1.2
-  rewards: [{ id: "434252630000000B", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 2 }]
-  dep_control_pts: {  }
- }
- {
-  id: "434254310001001A"
-  title: "Storage Upgrade"
-  x: 11.0
-  y: 2.2
-  description: ["Storage and heating upgrades share three slots."]
-  tasks: [{ id: "434254310301001A", type: "item", item: { id: "mariculture:basic_storage_upgrade", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342505300010006"]
-  icon: "mariculture:basic_storage_upgrade"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252630000000C", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 1 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010025"
-  title: "Anvil"
-  x: 15.4
-  y: 0.0
-  tasks: [{ id: "4342543103010025", type: "item", item: { id: "minecraft:anvil", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["434254310001000F"]
-  icon: "minecraft:anvil"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252630000000D", type: "item", item: { id: "minecraft:book", count: 1 }, count: 2 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010018"
-  title: "Gold"
-  x: 17.6
-  y: -6.6
-  tasks: [{ id: "4342543103010018", type: "item", item: { id: "minecraft:gold_ingot", count: 1 }, count: 4, consume_items: false }]
-  dependencies: ["4342543100010010"]
-  icon: "minecraft:gold_ingot"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252630000000E", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4649454C00010004"
-  title: "Wheat"
-  x: -4.4
-  y: 0.0
-  description: ["Cut wheat for straw. Thresh hay bales for bulk straw and seeds."]
-  tasks: [{ id: "4649454C03000400", type: "item", item: { id: "minecraft:wheat", count: 1 }, count: 6, consume_items: false }]
-  dependencies: ["4342526400000001"]
-  icon: "minecraft:wheat"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342525700000010", type: "item", item: { id: "minecraft:wheat_seeds", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4649454C00010007"
-  title: "Organic Compost"
-  x: 4.4
-  y: 6.6
-  description: ["Let Organic Compost mature into Rich Soil before planting."]
-  tasks: [{ id: "4649454C03000700", type: "item", item: { id: "farmersdelight:rich_soil", count: 1 }, count: 2, consume_items: false }]
-  dependencies: ["4649454C00010002"]
-  icon: "farmersdelight:rich_soil"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342525800000002", type: "item", item: { id: "minecraft:wheat_seeds", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4E55525300010000"
-  title: "Improving the Soil"
-  x: 0.0
-  y: 6.6
-  description: ["Apply Red Fertilizer to ordinary farmland."]
-  tasks: [{ id: "4649454C03001E01", type: "item", item: { id: "farmingforblockheads:red_fertilizer", count: 1 }, count: 2, consume_items: false }, { id: "4649454C03000800", type: "item", item: { id: "farmersdelight:rich_soil", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4649454C00010004", "4649454C00010007"]
-  icon: "farmersdelight:rich_soil"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4B27040000000005", type: "choice", table_data: { loot_size: 1, rewards: [{ id: "4B27040000000006", type: "item", item: { id: "minecraft:dirt", count: 1 }, count: 24 }, { id: "4B27040000000007", type: "item", item: { id: "minecraft:wheat_seeds", count: 1 }, count: 16 }, { id: "4B27040000000008", type: "item", item: { id: "minecraft:oak_log", count: 1 }, count: 16 }] } }]
-  dep_control_pts: {  }
- }
- {
-  id: "4649454C00010031"
-  title: "Market"
-  x: 0.0
-  y: 8.8
-  description: ["Trade Red Fertilizer for starter seeds."]
-  tasks: [{ id: "4649454C03002100", type: "item", item: { id: "farmingforblockheads:market", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4E55525300010000"]
-  icon: "farmingforblockheads:market"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000010", type: "item", item: { id: "farmingforblockheads:red_fertilizer", count: 1 }, count: 2 }]
-  dep_control_pts: {  }
- }
- {
-  id: "47454E4500010016"
-  title: "Cotton"
-  x: 6.6
-  y: 4.4
-  description: ["Cut cotton at the Cutting Board for two string."]
-  tasks: [{ id: "47454E4503000A00", type: "item", item: { id: "productivefarming:cotton", count: 1 }, count: 1, consume_items: false }, { id: "47454E4503000A01", type: "item", item: { id: "minecraft:string", count: 1 }, count: 8, consume_items: false }, { id: "4342525900000001", type: "item", item: { id: "farmersdelight:canvas", count: 1 }, count: 2, consume_items: false }]
-  dependencies: ["4649454C00010002"]
-  icon: "minecraft:string"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342525700000013", type: "item", item: { id: "productivefarming:cotton_seeds", count: 1 }, count: 2 }]
-  dep_control_pts: {  }
- }
- {
-  id: "434F4E5300010001"
-  title: "Yellow Dent Corn"
-  x: -4.4
-  y: -2.2
-  description: ["Buy starter corn at the Market if you cannot find it nearby."]
-  tasks: [{ id: "47454E4503000101", type: "item", item: { id: "productivefarming:yellow_dent_corn", count: 1 }, count: 6, consume_items: false }]
-  dependencies: ["4342526400000001"]
-  icon: "minecraft:stone_hoe"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000011", type: "item", item: { id: "minecraft:carrot", count: 1 }, count: 3 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4649454C0001002F"
-  title: "Green Fertilizer"
-  x: 2.2
-  y: 8.8
-  tasks: [{ id: "4649454C03001F00", type: "item", item: { id: "farmingforblockheads:green_fertilizer", count: 1 }, count: 2, consume_items: false }]
-  dependencies: ["4649454C00010007"]
-  icon: "farmingforblockheads:green_fertilizer"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000012", type: "item", item: { id: "minecraft:wheat_seeds", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4649454C00010021"
-  title: "Composter"
-  x: -6.6
-  y: -2.2
-  tasks: [{ id: "4649454C03000500", type: "item", item: { id: "minecraft:composter", count: 1 }, count: 1, consume_items: false }, { id: "4649454C03000501", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4649454C00010004"]
-  icon: "minecraft:composter"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000016", type: "item", item: { id: "minecraft:wheat_seeds", count: 1 }, count: 6 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4649454C00010100"
-  title: "Fishing"
-  x: -2.2
-  y: -2.2
-  tasks: [{ id: "4649454C03010000", type: "checkmark", title: "Catch a fish with a rod" }]
-  dependencies: ["4342526400000001"]
-  icon: "minecraft:fishing_rod"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000018", type: "item", item: { id: "minecraft:string", count: 1 }, count: 3 }]
-  dep_control_pts: {  }
- }
- {
-  id: "434254310001000B"
-  title: "Reed Fishing Rod"
-  x: -2.2
-  y: 2.2
-  tasks: [{ id: "434254310301000B", type: "item", item: { id: "mariculture:reed_fishing_rod", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342526400000001"]
-  icon: "mariculture:reed_fishing_rod"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000019", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "434254310001000C"
-  title: "Bait Sifter"
-  x: 0.0
-  y: 4.4
-  description: ["Place both sifter blocks side by side. Right-click once to load material and again to sift."]
-  tasks: [{ id: "434254310301000C", type: "item", item: { id: "mariculture:sifter", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342505300010001"]
-  icon: "mariculture:sifter"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252630000001A", type: "item", item: { id: "minecraft:cod", count: 1 }, count: 2 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342503000010005"
-  title: "Fish for the Field"
-  x: -4.4
-  y: -6.6
-  tasks: [{ id: "4342503000030005", type: "item", item: { id: "farm_and_charm:fertilizer", count: 1 }, count: 4, consume_items: false }, { id: "4342525900000002", type: "item", item: { id: "mariculture:fish_meal", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342526200000005"]
-  icon: "farm_and_charm:fertilizer"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342525800000001", type: "item", item: { id: "minecraft:carrot", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342503000010004"
-  title: "Crab Trap"
-  x: 4.4
-  y: -2.2
-  description: ["Set the trap in water and load bait. Check the catch table for each bait."]
-  tasks: [{ id: "4342503000030004", type: "item", item: { id: "crabbersdelight:crab_trap", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4649454C00010001"]
-  icon: "crabbersdelight:crab_trap"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252630000001C", type: "item", item: { id: "minecraft:cod", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342505300010003"
-  title: "Sluice"
-  x: 2.2
-  y: 2.2
-  description: ["Run water down the channel. Feed gravel through the grate and collect the drops."]
-  tasks: [{ id: "4342505303010003", type: "item", item: { id: "spelunkery:sluice_grate", count: 1 }, count: 1, consume_items: false }, { id: "4342505303010002", type: "item", item: { id: "spelunkery:wooden_channel", count: 1 }, count: 1, consume_items: false }, { id: "4B27010000000002", type: "checkmark", title: "Run sediment through the water-fed sluice and collect its output" }]
-  dependencies: ["4342505300010001"]
-  icon: "spelunkery:sluice_grate"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342525700000015", type: "item", item: { id: "minecraft:gravel", count: 1 }, count: 12 }]
-  dep_control_pts: {  }
- }
- {
-  id: "43494E440001000D"
-  title: "Feed the Fishery"
-  x: 11.0
-  y: 4.4
-  description: ["Load food and a breeding pair. Check the compendium for temperature, salinity and water volume."]
-  tasks: [{ id: "43494E440301000D", type: "item", item: { id: "mariculture:fish_feeder", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["43494E4400010001"]
-  icon: "mariculture:fish_feeder"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342525800000004", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 1 }]
-  dep_control_pts: {  }
- }
- {
-  id: "43494E440001000E"
-  title: "Hatch the Next Stock"
-  x: 8.8
-  y: 4.4
-  description: ["Right-click eggs into the Hatchery. Stay nearby until they hatch."]
-  tasks: [{ id: "43494E440301000E", type: "item", item: { id: "mariculture:hatchery", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["43494E440001000D"]
-  icon: "mariculture:hatchery"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4B27040000000015", type: "choice", table_data: { loot_size: 1, rewards: [{ id: "4B27040000000016", type: "item", item: { id: "minecraft:cod", count: 1 }, count: 12 }, { id: "4B27040000000017", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 24 }, { id: "4B27040000000018", type: "item", item: { id: "minecraft:raw_copper", count: 1 }, count: 8 }] } }]
-  dep_control_pts: {  }
- }
- {
   id: "4649454C00010027"
   title: "Wooden Basket"
-  x: 8.8
-  y: 2.2
+  x: -2.2
+  y: 4.4
   description: ["Face the opening up to catch loose items."]
   tasks: [{ id: "4649454C03001300", type: "item", item: { id: "farmersdelight:wooden_basket", count: 1 }, count: 1, consume_items: false }, { id: "4B27010000000007", type: "checkmark", title: "Drop an item into the placed basket and collect it from its inventory" }]
   dependencies: ["4649454C00010009"]
@@ -580,584 +176,72 @@
   dep_control_pts: {  }
  }
  {
-  id: "4649454C0001000C"
-  title: "Growing Mushrooms"
+  id: "4342503000010020"
+  title: "Flour Before Iron"
+  x: 2.2
+  y: -2.2
+  description: ["Hold Grind on the Mortar and Pestle. Wheat and barley yield two flour each."]
+  tasks: [{ id: "4342503000030021", type: "checkmark", title: "Grind a batch" }]
+  dependencies: ["4342505200010005"]
+  icon: "polyphase:mortar_and_pestle"
+  shape: "hexagon"
+  size: 1.2
+  optional: true
+  rewards: [{ id: "4342526300000052", type: "item", item: { id: "minecraft:gravel", count: 1 }, count: 6 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342503000010022"
+  title: "A Jar for Each Batch"
   x: 4.4
-  y: 8.8
-  description: ["Plant brown mushrooms on Rich Soil."]
-  tasks: [{ id: "4649454C03001A00", type: "item", item: { id: "minecraft:brown_mushroom", count: 1 }, count: 4, consume_items: false }]
-  dependencies: ["4649454C00010007"]
-  icon: "minecraft:red_mushroom"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342525700000018", type: "item", item: { id: "minecraft:brown_mushroom", count: 1 }, count: 2 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010006"
-  title: "Mycelial Thread"
-  x: -4.4
-  y: 2.2
-  description: ["Use a foraging tool for thread. Shears collect the veil itself."]
-  tasks: [{ id: "4342543103010006", type: "item", item: { id: "spore_and_stem:mycelial_thread", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342526400000001"]
-  icon: "spore_and_stem:mycelial_thread"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000026", type: "item", item: { id: "minecraft:oak_log", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010007"
-  title: "Cultivation Log"
-  x: -6.6
   y: 4.4
-  description: ["Inoculate the placed log with a supported fungus."]
-  tasks: [{ id: "4342543103010007", type: "item", item: { id: "spore_and_stem:cultivation_log", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342543100010006"]
-  icon: "spore_and_stem:cultivation_log"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000027", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010008"
-  title: "Mycoleather"
-  x: -4.4
-  y: 6.6
-  tasks: [{ id: "4342543103010008", type: "item", item: { id: "spore_and_stem:mycoleather", count: 1 }, count: 2, consume_items: false }]
-  dependencies: ["4342543100010006"]
-  icon: "spore_and_stem:mycoleather"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342525800000005", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 6 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4649454C00010102"
-  title: "Breeding Animals"
-  x: -6.6
-  y: 0.0
-  tasks: [{ id: "4649454C03010200", type: "checkmark", title: "Breed a pair of animals" }]
-  dependencies: ["4649454C00010004"]
-  icon: "minecraft:lead"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000028", type: "item", item: { id: "minecraft:wheat", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010001"
-  title: "Wooden Bucket"
-  x: 0.0
-  y: 2.2
-  tasks: [{ id: "4342543103010001", type: "item", item: { id: "meadow:wooden_bucket", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342526400000001"]
-  icon: "meadow:wooden_bucket"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000029", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 6 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4649454C00010104"
-  title: "Chicken Nest"
-  x: -6.6
-  y: 2.2
-  tasks: [{ id: "4B27020000000002", type: "item", item: { id: "farm_and_charm:chicken_nest", count: 1 }, count: 1, consume_items: false }, { id: "4649454C03010400", type: "item", item: { id: "minecraft:egg", count: 1 }, count: 4, consume_items: false }]
-  dependencies: ["4649454C00010004"]
-  icon: "farm_and_charm:chicken_nest"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252630000002B", type: "item", item: { id: "minecraft:wheat", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342494F00010003"
-  title: "Chicken Feed"
-  x: -8.8
-  y: -2.2
-  description: ["Use Farm and Charm's Cutting Board for the feed recipe."]
-  tasks: [{ id: "4342494F03010003", type: "item", item: { id: "farm_and_charm:chicken_feed", count: 1 }, count: 3, consume_items: false }]
-  dependencies: ["4649454C00010004"]
-  icon: "farm_and_charm:chicken_feed"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342525700000019", type: "item", item: { id: "minecraft:wheat_seeds", count: 1 }, count: 6 }]
-  dep_control_pts: {  }
- }
- {
-  id: "47454E4500010018"
-  title: "Feeding Trough"
-  x: 2.2
-  y: 11.0
-  description: ["Stock it with the breeding food for the animals in the pen."]
-  tasks: [{ id: "47454E4503000C00", type: "item", item: { id: "farmingforblockheads:feeding_trough", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4649454C0001002F"]
-  icon: "farmingforblockheads:feeding_trough"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252630000002C", type: "item", item: { id: "minecraft:wheat", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010002"
-  title: "Water Trough"
-  x: -8.8
-  y: 0.0
-  description: ["Keep it filled to shorten breeding cooldowns."]
-  tasks: [{ id: "4342543103010002", type: "item", item: { id: "farm_and_charm:water_trough", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4649454C00010102"]
-  icon: "farm_and_charm:water_trough"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252630000002D", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010003"
-  title: "Animal Care"
-  x: -11.0
-  y: -2.2
-  tasks: [{ id: "4342543103010003", type: "item", item: { id: "animalhusbandry:brush", count: 1 }, count: 1, consume_items: false }, { id: "4342543103010004", type: "item", item: { id: "animalhusbandry:brushing_post", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4649454C00010102"]
-  icon: "animalhusbandry:brush"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252630000002E", type: "item", item: { id: "minecraft:wheat", count: 1 }, count: 6 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010020"
-  title: "Smoker"
-  x: 8.8
-  y: 0.0
-  tasks: [{ id: "4342543103010020", type: "item", item: { id: "minecraft:smoker", count: 1 }, count: 1, consume_items: false }]
+  description: ["Hold the jar on your cursor. Left-click an input tank to pour. Right-click it to take fluid back. Click an output tank to collect."]
+  tasks: [{ id: "4342503000030022", type: "item", item: { id: "polyphase:ceramic_jar", count: 1 }, count: 1, consume_items: false }]
   dependencies: ["4649454C00010023"]
-  icon: "minecraft:smoker"
+  icon: "polyphase:ceramic_jar"
   shape: "square"
   size: 1.0
   optional: true
-  rewards: [{ id: "434252630000002F", type: "item", item: { id: "minecraft:oak_log", count: 1 }, count: 6 }]
+  rewards: [{ id: "4342526300000054", type: "item", item: { id: "minecraft:clay_ball", count: 1 }, count: 4 }]
   dep_control_pts: {  }
  }
  {
-  id: "4649454C0001000D"
-  title: "Cooking Pot"
-  x: 17.6
-  y: 0.0
-  description: ["Set it over heat and load the serving container when the recipe needs one."]
-  tasks: [{ id: "4649454C03001B00", type: "item", item: { id: "farmersdelight:cooking_pot", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["434254310001000F"]
-  icon: "farmersdelight:cooking_pot"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000031", type: "item", item: { id: "minecraft:bowl", count: 1 }, count: 6 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342494F00010001"
-  title: "Mincer"
-  x: 17.6
-  y: -4.4
-  description: ["Load wheat and crank the handle. One wheat gives four flour."]
-  tasks: [{ id: "4342494F03010001", type: "item", item: { id: "farm_and_charm:mincer", count: 1 }, count: 1, consume_items: false }, { id: "4342494F03010002", type: "item", item: { id: "farm_and_charm:flour", count: 1 }, count: 4, consume_items: false }]
-  dependencies: ["434254310001000F"]
-  icon: "farm_and_charm:mincer"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252570000001A", type: "item", item: { id: "minecraft:wheat", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
-  id: "47454E450001001B"
-  title: "Wheat Dough"
-  x: -8.8
-  y: 2.2
-  tasks: [{ id: "47454E4503000F01", type: "item", item: { id: "farmersdelight:wheat_dough", count: 1 }, count: 3, consume_items: false }]
-  dependencies: ["4649454C00010004"]
-  icon: "farmersdelight:wheat_dough"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4B2704000000000D", type: "choice", table_data: { loot_size: 1, rewards: [{ id: "4B2704000000000E", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 6 }, { id: "4B2704000000000F", type: "item", item: { id: "minecraft:cooked_cod", count: 1 }, count: 6 }, { id: "4B27040000000010", type: "item", item: { id: "minecraft:baked_potato", count: 1 }, count: 6 }] } }]
-  dep_control_pts: {  }
- }
- {
-  id: "4649454C0001000E"
-  title: "Mushroom Stew"
-  x: 17.6
-  y: 2.2
-  tasks: [{ id: "4649454C03001C00", type: "item", item: { id: "minecraft:mushroom_stew", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4649454C0001000D"]
-  icon: "minecraft:mushroom_stew"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000034", type: "item", item: { id: "minecraft:bowl", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "434254310001001C"
-  title: "Cooking Frame"
-  x: 22.0
-  y: 0.0
-  description: ["Add water first. Make Alpine Salt from calcite or Meadow limestone."]
-  tasks: [{ id: "434254310301001C", type: "item", item: { id: "meadow:cooking_frame", count: 1 }, count: 1, consume_items: false }, { id: "434254310301001F", type: "item", item: { id: "meadow:alpine_salt", count: 1 }, count: 2, consume_items: false }]
-  dependencies: ["434254310001000F"]
-  icon: "meadow:cooking_frame"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000035", type: "item", item: { id: "minecraft:calcite", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342494F00010005"
-  title: "Cheese"
-  x: 24.2
-  y: -6.6
-  description: ["Bottle rennet from the Cooking Frame. Add it and cow milk to the Cheese Form."]
-  tasks: [{ id: "4342494F03010005", type: "item", item: { id: "meadow:cheese_wheel", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["434254310001001C", "4342543100010014"]
-  icon: "meadow:cheese_wheel"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000037", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 3 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010029"
-  title: "Milk Can"
-  x: 22.0
-  y: -4.4
-  tasks: [{ id: "4342543103010029", type: "item", item: { id: "meadow:milk_can", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["434254310001000F"]
-  icon: "meadow:milk_can"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000038", type: "item", item: { id: "minecraft:egg", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342494F00010006"
-  title: "Silkworms"
+  id: "4342494E00010000"
+  title: "A Fired Clay Bucket"
   x: 2.2
   y: 4.4
-  description: ["Break mulberry leaves by hand for larvae. Place them on living leaves. Right-click mature cocoons to harvest."]
-  tasks: [{ id: "434250300003000A", type: "item", item: { id: "silkworm:mulberry_sapling", count: 1 }, count: 1, consume_items: false }, { id: "4342494F03010006", type: "item", item: { id: "silkworm:silkworm_larva", count: 1 }, count: 1, consume_items: false }, { id: "4342494F03010007", type: "item", item: { id: "silkworm:silkworm_cocoon", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342526400000001"]
-  icon: "silkworm:silkworm_larva"
-  shape: "square"
+  description: ["Emptying lava destroys the bucket."]
+  tasks: [{ type: "item", item: { id: "polyphase:ceramic_bucket" }, count: 1, id: "4342494E00010001" }]
+  dependencies: ["4649454C00010023"]
+  icon: "polyphase:ceramic_bucket"
   size: 1.0
-  optional: true
-  rewards: [{ id: "434252630000003B", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 3 }]
   dep_control_pts: {  }
  }
  {
-  id: "4342494F00010007"
-  title: "Reeling Silk"
-  x: 13.2
-  y: 6.6
-  description: ["Boil a bucket of six cocoons on a campfire. Unpack it and hold use on a cooked cocoon to reel thread."]
-  tasks: [{ id: "4B27010000000003", type: "item", item: { id: "silkworm:silk_tread", count: 1 }, count: 4, consume_items: false }]
-  dependencies: ["4342494F00010006", "434254310001000F"]
-  icon: "silkworm:silk_tread"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4B27010000000004", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010023"
-  title: "Silk Fabric"
-  x: 13.2
-  y: 8.8
-  tasks: [{ id: "4342543103010023", type: "item", item: { id: "silkworm:silk_fabric", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342494F00010007"]
-  icon: "silkworm:silk_fabric"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4B27040000000011", type: "choice", table_data: { loot_size: 1, rewards: [{ id: "4B27040000000012", type: "item", item: { id: "minecraft:raw_iron", count: 1 }, count: 6 }, { id: "4B27040000000013", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 24 }, { id: "4B27040000000014", type: "item", item: { id: "minecraft:oak_log", count: 1 }, count: 16 }] } }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342494F00010009"
-  title: "Silk Fishing Nets"
-  x: 15.4
-  y: 6.6
-  tasks: [{ id: "4342494F03010009", type: "item", item: { id: "mariculture:fishing_net", count: 1 }, count: 6, consume_items: false }]
-  dependencies: ["4342494F00010007"]
-  icon: "mariculture:fishing_net"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252630000003D", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342494F0001000A"
-  title: "Linen"
-  x: 19.8
-  y: 2.2
-  description: ["Hold the Felting Needle in your main hand and light gray wool in your off hand. Hold use."]
-  tasks: [{ id: "4342494F0301000A", type: "item", item: { id: "meadow:linen", count: 1 }, count: 1, consume_items: false }, { id: "434254310301001E", type: "item", item: { id: "meadow:felting_needle", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["434254310001000F"]
-  icon: "meadow:linen"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252630000003E", type: "item", item: { id: "minecraft:light_gray_wool", count: 1 }, count: 3 }]
-  dep_control_pts: {  }
- }
- {
-  id: "434254310001000D"
-  title: "Solitary Bees"
-  x: 6.6
-  y: -6.6
-  description: ["Check JEI for the attractant for your nest."]
-  tasks: [{ id: "434254310301000D", type: "item", item: { id: "productivebees:coarse_dirt_nest", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342526400000001"]
-  icon: "productivebees:coarse_dirt_nest"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252630000003F", type: "item", item: { id: "minecraft:dandelion", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "47454E4500010012"
-  title: "Beehive"
-  x: 22.0
-  y: 4.4
-  description: ["Shear a full nest with a lit campfire below it."]
-  tasks: [{ id: "47454E4503000400", type: "item", item: { id: "minecraft:beehive", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["434254310001000F"]
-  icon: "minecraft:beehive"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000041", type: "item", item: { id: "minecraft:cornflower", count: 1 }, count: 3 }]
-  dep_control_pts: {  }
- }
- {
-  id: "47454E4500010011"
-  title: "Honey Bottles"
-  x: 13.2
-  y: -6.6
-  description: ["Bottle honey from a full hive with a lit campfire below it."]
-  tasks: [{ id: "47454E4503000300", type: "item", item: { id: "minecraft:honey_bottle", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342543100010014"]
-  icon: "minecraft:honey_bottle"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000042", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "47454E4500010013"
-  title: "Bee Cages"
-  x: 11.0
-  y: -6.6
-  tasks: [{ id: "47454E4503000500", type: "item", item: { id: "productivebees:bee_cage", count: 1 }, count: 4, consume_items: false }]
-  dependencies: ["47454E4500010011"]
-  icon: "productivebees:bee_cage"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000043", type: "item", item: { id: "minecraft:dandelion", count: 1 }, count: 3 }]
-  dep_control_pts: {  }
- }
- {
-  id: "43494E4400010002"
-  title: "Manual Centrifuge"
-  x: 13.2
-  y: 4.4
-  tasks: [{ id: "43494E4403010002", type: "item", item: { id: "productivebees:centrifuge", count: 1 }, count: 1, consume_items: false }, { id: "43494E4403010003", type: "item", item: { id: "productivebees:wax", count: 1 }, count: 2, consume_items: false }]
-  dependencies: ["43494E4400010001", "434254310001000F"]
-  icon: "productivebees:centrifuge"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252570000001C", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "434F4E5300010003"
-  title: "Blue Jade Corn"
-  x: -6.6
-  y: -4.4
-  description: ["Grow Yellow Dent Corn near cornflowers and active bees. Keep other pollen donors away."]
-  tasks: [{ id: "47454E4503000700", type: "item", item: { id: "productivefarming:blue_jade_corn", count: 1 }, count: 4, consume_items: false }]
-  dependencies: ["434F4E5300010001"]
-  icon: "productivefarming:blue_jade_corn"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000046", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342543100010024"
-  title: "Nest Locator"
-  x: 15.4
-  y: -8.8
-  tasks: [{ id: "4342543103010024", type: "item", item: { id: "productivebees:nest_locator", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342543100010018", "434254310001000D"]
-  icon: "productivebees:nest_locator"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526300000049", type: "item", item: { id: "minecraft:dandelion", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342526100000007"
-  title: "The Casting Yard"
-  x: 17.6
-  y: 4.4
-  description: ["Set up an ingot caster and a block caster beside the crucible. Collect either output with a hopper."]
-  tasks: [{ id: "4B27010000000005", type: "checkmark", title: "Cast a batch and use the hopper to collect workshop output" }]
-  dependencies: ["4342543100010014", "4342543100010027"]
-  icon: "minecraft:hopper"
-  shape: "hexagon"
-  size: 1.2
-  rewards: [{ id: "4B2704000000001D", type: "choice", table_data: { loot_size: 1, rewards: [{ id: "4B2704000000001E", type: "item", item: { id: "minecraft:raw_iron", count: 1 }, count: 12 }, { id: "4B2704000000001F", type: "item", item: { id: "minecraft:raw_copper", count: 1 }, count: 16 }, { id: "4B27040000000020", type: "item", item: { id: "minecraft:sand", count: 1 }, count: 32 }] } }]
-  dep_control_pts: {  }
- }
- {
-  id: "434252610000000A"
-  title: "Keg"
-  x: 24.2
-  y: 2.2
-  description: ["Match the recipe temperature before loading the keg."]
-  tasks: [{ id: "4342526100010008", type: "item", item: { id: "brewinandchewin:keg", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["434254310001000F"]
-  icon: "brewinandchewin:keg"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526100020009", type: "item", item: { id: "minecraft:dried_kelp", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "434252610000000E"
-  title: "Kippers and Jerky"
-  x: 26.4
-  y: -4.4
-  tasks: [{ id: "434252610001000B", type: "item", item: { id: "brewinandchewin:kippers", count: 1 }, count: 2, consume_items: false }, { id: "434252610001000C", type: "item", item: { id: "brewinandchewin:jerky", count: 1 }, count: 3, consume_items: false }]
-  dependencies: ["434252610000000A"]
-  icon: "brewinandchewin:jerky"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "434252610002000D", type: "item", item: { id: "minecraft:carrot", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342526100000011"
-  title: "Fertilized Soil"
-  x: -2.2
-  y: -6.6
-  description: ["Use a pitchfork for nearby crops or hoe a full block into fertilized farmland."]
-  tasks: [{ id: "434252610001000F", type: "item", item: { id: "farm_and_charm:fertilized_soil", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342526200000005"]
-  icon: "farm_and_charm:fertilized_soil"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4342526100020010", type: "item", item: { id: "minecraft:wheat_seeds", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4342526200000005"
-  title: "Drying Silo"
-  x: -2.2
-  y: -4.4
-  description: ["Open the hatch with an empty hand. Extract dried items from below."]
-  tasks: [{ id: "4342526200000002", type: "item", item: { id: "farm_and_charm:silo_wood", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342526400000001"]
-  icon: "farm_and_charm:silo_wood"
-  shape: "hexagon"
-  size: 1.2
-  optional: true
-  rewards: [{ id: "4342526200000003", type: "item", item: { id: "minecraft:oak_log", count: 1 }, count: 8 }, { id: "4342526200000004", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
-  id: "434252620000000A"
-  title: "Stove"
-  x: 19.8
+  id: "4342494E00020000"
+  title: "Crushing Stone by Hand"
+  x: 4.4
   y: 0.0
-  description: ["Load fuel separately. A hopper can collect finished items."]
-  tasks: [{ id: "4342526200000007", type: "item", item: { id: "farm_and_charm:stove", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["434254310001000F"]
-  icon: "farm_and_charm:stove"
-  shape: "hexagon"
-  size: 1.2
-  optional: true
-  rewards: [{ id: "4342526200000008", type: "item", item: { id: "minecraft:clay_ball", count: 1 }, count: 12 }, { id: "4342526200000009", type: "item", item: { id: "minecraft:oak_log", count: 1 }, count: 8 }]
+  description: ["Hammer cobblestone into gravel, then gravel into sand."]
+  tasks: [{ type: "item", item: { id: "polyphase:stone_hammer" }, count: 1, id: "4342494E00020001" }]
+  dependencies: ["4342505200010005"]
+  icon: "polyphase:stone_hammer"
+  size: 1.0
   dep_control_pts: {  }
  }
  {
-  id: "4B27010000001000"
-  title: "Buckets and Shears"
-  x: 19.8
-  y: -2.2
-  tasks: [{ id: "4342543103010011", type: "item", item: { id: "minecraft:shears", count: 1 }, count: 1, consume_items: false }, { id: "4342543103010012", type: "item", item: { id: "minecraft:bucket", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["434254310001000F"]
-  icon: "minecraft:bucket"
+  id: "4342454300010001"
+  title: "Give the Foundry an Exhaust"
+  x: 8.8
+  y: 2.2
+  description: ["Vent the firebox outdoors. Connect the chimney outside the foundry shell."]
+  tasks: [{ id: "4342454300020010", type: "item", item: { id: "adchimneys:small_brick_chimney", count: 1 }, count: 8, consume_items: false }]
+  dependencies: ["43494E440001001B"]
+  icon: "adchimneys:small_brick_chimney"
   shape: "square"
   size: 1.0
   optional: true
-  rewards: [{ id: "4B27010000000001", type: "item", item: { id: "minecraft:wheat", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4B27020000000004"
-  title: "Leather Recovery"
-  x: 24.2
-  y: -2.2
-  description: ["Use the Meadow Cooking Frame. Six rotten flesh and water give two leather."]
-  tasks: [{ id: "4B27020000000003", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 2, consume_items: false }]
-  dependencies: ["434254310001001C"]
-  icon: "minecraft:leather"
-  shape: "square"
-  size: 1.0
-  optional: true
-  dep_control_pts: {  }
- }
- {
-  id: "4B27020000000006"
-  title: "Tool Belt"
-  x: 19.8
-  y: 4.4
-  description: ["Check Controls for the belt shortcut. Mycoleather also works in the recipe."]
-  tasks: [{ id: "4B27020000000005", type: "item", item: { id: "toolbelt:belt", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["434254310001000F"]
-  icon: "toolbelt:belt"
-  shape: "square"
-  size: 1.0
-  optional: true
+  rewards: []
   dep_control_pts: {  }
  }
  ]

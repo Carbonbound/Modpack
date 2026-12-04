@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:stack_upgrade_tier_3_to_tier_4_conversion"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:storage_blocks/diamond"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "A": {
+      "item": "polyphase:composite_panel"
+    },
+    "C": {
+      "item": "polyphase:reinforced_control_module"
+    },
+    "E": {
+      "item": "polyphase:steel_wrench"
+    }
+  },
+  "pattern": [
+    "DAD",
+    "CPE",
+    "BDB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:stack_upgrade_tier_3_to_tier_4_conversion"
+  }
+}

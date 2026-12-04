@@ -1,0 +1,26 @@
+{
+  "type": "productivetrees:sawmill",
+  "input": {
+    "type": "neoforge:difference",
+    "base": {
+      "tag": "minecraft:acacia_logs"
+    },
+    "subtracted": [
+      {
+        "item": "minecraft:acacia_log"
+      },
+      {
+        "item": "minecraft:acacia_wood"
+      }
+    ]
+  },
+  "output": {
+    "count": 6,
+    "id": "minecraft:acacia_planks"
+  },
+  "secondary": {
+    "count": 2,
+    "id": "productivetrees:sawdust"
+  },
+  "tertiary": {}
+}

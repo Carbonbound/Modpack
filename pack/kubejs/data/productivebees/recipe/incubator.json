@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IDI",
+    "IHI",
+    "IMI"
+  ],
+  "key": {
+    "I": {
+      "item": "polyphase:steel_plate"
+    },
+    "D": {
+      "item": "minecraft:hay_block"
+    },
+    "H": {
+      "item": "minecraft:daylight_detector"
+    },
+    "M": {
+      "item": "polyphase:reinforced_control_module"
+    }
+  },
+  "result": {
+    "id": "productivebees:incubator",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "polyphase:drying",
+  "item_inputs": [
+    {
+      "item": "polyphase:barley_green_malt",
+      "count": 4
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:barley_malt",
+      "count": 4
+    }
+  ],
+  "duration": 200,
+  "energy_per_tick": 12,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "polyphase:reacting",
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:rendered_tallow",
+      "amount": 250
+    },
+    {
+      "tag": "c:caustic_soda_solution",
+      "amount": 125
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:soap",
+      "count": 4
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:glycerol",
+      "amount": 50
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 24,
+  "conditions": {
+    "minimum_voltage": 32,
+    "temperature_kelvin": 340
+  }
+}

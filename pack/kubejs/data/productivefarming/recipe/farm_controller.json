@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "polyphase:iron_plate"
+    },
+    "C": {
+      "item": "polyphase:control_module"
+    },
+    "M": {
+      "item": "polyphase:electric_motor"
+    },
+    "P": {
+      "item": "minecraft:composter"
+    },
+    "V": {
+      "item": "polyphase:valve_assembly"
+    },
+    "D": {
+      "item": "minecraft:daylight_detector"
+    }
+  },
+  "pattern": [
+    "ICI",
+    "MPV",
+    "IDI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "productivefarming:farm_controller"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
+}

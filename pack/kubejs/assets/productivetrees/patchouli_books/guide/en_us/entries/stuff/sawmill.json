@@ -1,0 +1,20 @@
+{
+  "name": "Sawmill",
+  "icon": "productivetrees:sawmill",
+  "category": "productivetrees:stuff",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivetrees:sawmill",
+      "text": "A log normally gives six planks and two sawdust. Some unstripped woods also give Tree Bark. Check JEI for the exact outputs. Keep all output slots clear; the mill can lose byproducts if they fill."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use sawdust for paper, or send it to an Autoclave for cellulose and lignin or to a Pyrolysis Kiln for charcoal, tar and gas. Tree Bark feeds wood culture beds and mycelium production."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use the Stripper for special drops such as cork or cinnamon. Time Upgrades speed up both machines. The Sawmill assembly recipe is in JEI."
+    }
+  ]
+}

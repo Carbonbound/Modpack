@@ -1,0 +1,26 @@
+{
+  "type": "productivetrees:sawmill",
+  "input": {
+    "type": "neoforge:difference",
+    "base": {
+      "tag": "minecraft:birch_logs"
+    },
+    "subtracted": [
+      {
+        "item": "minecraft:birch_log"
+      },
+      {
+        "item": "minecraft:birch_wood"
+      }
+    ]
+  },
+  "output": {
+    "count": 6,
+    "id": "minecraft:birch_planks"
+  },
+  "secondary": {
+    "count": 2,
+    "id": "productivetrees:sawdust"
+  },
+  "tertiary": {}
+}

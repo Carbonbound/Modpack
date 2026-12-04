@@ -1,0 +1,30 @@
+{
+  "type": "polyphase:mixing",
+  "item_inputs": [
+    {
+      "item": "mariculture:fish_meal",
+      "count": 8
+    },
+    {
+      "item": "polyphase:protein_residue",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 125
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "mariculture:fish_food",
+      "amount": 120
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128
+  }
+}

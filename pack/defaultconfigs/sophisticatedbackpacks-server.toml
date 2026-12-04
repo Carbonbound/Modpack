@@ -1,0 +1,14 @@
+# Exact Sophisticated Backpacks 3.26.23.2263 server-spec keys.
+# New worlds inherit these values. Existing worlds keep their own serverconfig.
+[server.entityBackpackAdditions]
+	# Preserve rare backpack-bearing mobs and the early leather/copper/iron loot.
+	leatherWeight = 625
+	copperWeight = 250
+	ironWeight = 125
+	# Manufactured LV/MV tiers must be upgraded in the workshop.
+	goldWeight = 0
+	diamondWeight = 0
+	netheriteWeight = 0
+	# Preserve native difficulty scaling within the remaining nonzero weights.
+	minBackpackTierMidDifficulty = 1
+	minBackpackTierHighDifficulty = 2

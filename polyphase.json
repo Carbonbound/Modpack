@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "repository": "Carbonbound/Polyphase",
+  "commit": "ea2c1fc8a11d4138d2f2aadd2774906647fa244f",
+  "version": "0.1.0-dev.ea2c1fc8a11d",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.265",
+  "filename": "polyphase-0.1.0-dev.ea2c1fc8a11d.jar",
+  "sha256": "75ca4fadca61828cbf2cd88e3ffe337949b2759bb65a4a4a0d8c76d4325a48cd",
+  "artifact": "Java 21 Phase 3 mineral processing CI build",
+  "source_branch": "main"
+}

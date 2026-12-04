@@ -1,0 +1,24 @@
+{
+  "type": "polyphase:filtering",
+  "item_inputs": [
+    {
+      "item": "polyphase:spent_mushroom_substrate",
+      "count": 2
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:fibre_mat",
+      "count": 1
+    },
+    {
+      "id": "polyphase:spent_biomass",
+      "count": 1
+    }
+  ],
+  "duration": 140,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

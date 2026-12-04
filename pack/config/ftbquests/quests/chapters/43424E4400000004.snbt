@@ -1,64 +1,276 @@
 {
  id: "43424E4400000004"
- title: "Mechanical Industry"
- icon: "modularrouters:modular_router"
+ title: "02 - Early Industry"
+ icon: "polyphase:iron_hammer"
  order_index: 1
  default_hide_dependency_lines: false
  quests: [
  {
-  id: "43494E4400010010"
-  title: "Give the Field a Controller"
-  x: -2.2
-  y: 2.2
-  description: ["Build a 7 × 5 stone brick ring, controller facing out. Fill the interior with farmland and put water in the centre.", "Right-click the controller with an empty hand."]
-  tasks: [{ id: "43494E4403010010", type: "item", item: { id: "productivefarming:farm_controller", count: 1 }, count: 1, consume_items: false }, { id: "4B2703000000010B", type: "checkmark", title: "My controller harvested crops from its enclosed plot" }]
-  dependencies: ["4342526100000014"]
-  icon: "productivefarming:farm_controller"
-  shape: "circle"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4B27030000000210", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 12 }]
-  dep_control_pts: {  }
- }
- {
-  id: "43494E4400010012"
-  title: "Modular Router"
-  x: 4.4
+  id: "4342505300010006"
+  title: "Copper"
+  x: 0.0
   y: 0.0
-  description: ["Put the Puller before the Sender. Modules run left to right."]
-  tasks: [{ id: "43494E4403010012", type: "item", item: { id: "modularrouters:modular_router", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342526100000017"]
-  icon: "modularrouters:modular_router"
-  shape: "circle"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4B27030000000207", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 2 }]
+  tasks: [{ id: "4342505303010006", type: "item", item: { id: "polyphase:copper_ingot", count: 1 }, count: 12, consume_items: false }]
+  dependencies: ["43494E440001001B"]
+  icon: "polyphase:copper_ingot"
+  shape: "hexagon"
+  size: 1.2
+  rewards: [{ id: "434252570000000B", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 8 }]
   dep_control_pts: {  }
  }
  {
-  id: "43494E4400010013"
-  title: "Activator Module"
+  id: "4342543100010031"
+  title: "A File and Straight Rods"
+  x: 8.8
+  y: 0.0
+  description: []
+  tasks: [{ type: "item", item: { id: "polyphase:iron_file" }, count: 1, id: "4342543103010031" }, { type: "item", item: { id: "polyphase:iron_rod" }, count: 4, id: "4342494F00000004" }]
+  dependencies: ["4342543100010019"]
+  icon: "polyphase:iron_rod"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4342526300000007", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 12 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "434254310001000F"
+  title: "Iron"
+  x: 0.0
+  y: -2.2
+  description: ["The Ceramic Foundry needs 1811 K for iron."]
+  tasks: [{ id: "434254310301000F", type: "item", item: { id: "polyphase:iron_ingot", count: 1 }, count: 16, consume_items: false }]
+  dependencies: ["4342505300010006"]
+  icon: "polyphase:iron_ingot"
+  shape: "hexagon"
+  size: 1.2
+  rewards: [{ id: "4B27040000000009", type: "choice", table_data: { loot_size: 1, rewards: [{ id: "4B2704000000000A", type: "item", item: { id: "minecraft:raw_iron", count: 1 }, count: 8 }, { id: "4B2704000000000B", type: "item", item: { id: "minecraft:raw_copper", count: 1 }, count: 12 }, { id: "4B2704000000000C", type: "item", item: { id: "minecraft:flint", count: 1 }, count: 12 }] } }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342543100010010"
+  title: "Iron Pickaxe"
+  x: 6.6
+  y: -4.4
+  description: ["Grind rough cinnabar from redstone ore to get redstone dust."]
+  tasks: [{ id: "4342543103010010", type: "item", item: { id: "minecraft:iron_pickaxe", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["434254310001000F"]
+  icon: "minecraft:iron_pickaxe"
+  shape: "hexagon"
+  size: 1.2
+  rewards: [{ id: "434252570000000D", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342543100010019"
+  title: "Hammered Plates"
   x: 4.4
   y: -2.2
-  description: ["Set Right-click Entity and aim at a cow. Pull empty buckets in and send milk buckets out. Filter each module."]
-  tasks: [{ id: "43494E4403010013", type: "item", item: { id: "modularrouters:activator_module", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["43494E4400010012"]
-  icon: "modularrouters:activator_module"
-  shape: "circle"
+  description: ["Use an iron or better hammer for iron plates. Hand forging takes two ingots per plate."]
+  tasks: [{ type: "item", item: { id: "polyphase:iron_plate" }, count: 4, id: "4342543103010019" }, { type: "item", item: { id: "polyphase:copper_plate" }, count: 2, id: "4342494F00000002" }]
+  dependencies: ["4342494E00030000"]
+  icon: "polyphase:copper_plate"
+  shape: "square"
   size: 1.0
   optional: true
-  rewards: [{ id: "4B27030000000214", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 2 }]
+  rewards: [{ id: "434252630000000A", type: "item", item: { id: "minecraft:clay_ball", count: 1 }, count: 8 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342543100010014"
+  title: "Glass Casting"
+  x: -4.4
+  y: 4.4
+  description: ["Heat sand to 1,427 °C. Drain the previous melt and clear the Casting Basin's recipe lock before casting glass."]
+  tasks: [{ id: "4342543103010014", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, consume_items: false }, { id: "4342526100010003", type: "item", item: { id: "polyphase:ceramic_outlet", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342505300010006", "43494E440001001B"]
+  icon: "minecraft:glass"
+  shape: "hexagon"
+  size: 1.2
+  rewards: [{ id: "434252570000000E", type: "item", item: { id: "minecraft:sand", count: 1 }, count: 12 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "43494E4400010001"
+  title: "Copper Tank"
+  x: -4.4
+  y: 2.2
+  tasks: [{ id: "43494E4403010001", type: "item", item: { id: "mariculture:copper_tank", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342543100010014"]
+  icon: "mariculture:copper_tank"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4342525800000003", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342543100010027"
+  title: "Hopper"
+  x: 6.6
+  y: 4.4
+  tasks: [{ id: "4342543103010027", type: "item", item: { id: "minecraft:hopper", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["434254310001000F"]
+  icon: "minecraft:hopper"
+  shape: "hexagon"
+  size: 1.2
+  rewards: [{ id: "434252630000000B", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 2 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "434254310001001A"
+  title: "Activated Carbon"
+  x: -2.2
+  y: -2.2
+  description: ["Put charcoal in the material input with 1,000 mB water. Load fuel separately."]
+  tasks: [{ id: "434254310301001A", type: "item", item: { id: "polyphase:activated_carbon_dust", count: 1 }, count: 2, consume_items: false }]
+  dependencies: ["4342505300010006"]
+  icon: "polyphase:activated_carbon_dust"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "434252630000000C", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 1 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342543100010025"
+  title: "Anvil"
+  x: 2.2
+  y: -4.4
+  tasks: [{ id: "4342543103010025", type: "item", item: { id: "minecraft:anvil", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["434254310001000F"]
+  icon: "minecraft:anvil"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "434252630000000D", type: "item", item: { id: "minecraft:book", count: 1 }, count: 2 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342543100010018"
+  title: "Gold"
+  x: 4.4
+  y: -4.4
+  tasks: [{ id: "4342543103010018", type: "item", item: { id: "polyphase:gold_ingot", count: 1 }, count: 4, consume_items: false }]
+  dependencies: ["4342543100010010"]
+  icon: "polyphase:gold_ingot"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "434252630000000E", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342526100000007"
+  title: "A Casting Yard"
+  x: 13.2
+  y: 4.4
+  description: ["Buffer molten metal in a tank. Put a hopper below the Casting Basin."]
+  tasks: [{ id: "4B27010000000005", type: "checkmark", title: "Cast a batch and use the hopper to collect workshop output" }]
+  dependencies: ["4342494E000A0000", "4342494E000D0000", "4342543100010027"]
+  icon: "minecraft:hopper"
+  shape: "hexagon"
+  size: 1.2
+  rewards: [{ id: "4B2704000000001D", type: "choice", table_data: { loot_size: 1, rewards: [{ id: "4B2704000000001E", type: "item", item: { id: "minecraft:raw_iron", count: 1 }, count: 12 }, { id: "4B2704000000001F", type: "item", item: { id: "minecraft:raw_copper", count: 1 }, count: 16 }, { id: "4B27040000000020", type: "item", item: { id: "minecraft:sand", count: 1 }, count: 32 }] } }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4B27010000001000"
+  title: "Buckets and Shears"
+  x: 2.2
+  y: 2.2
+  tasks: [{ id: "4342543103010011", type: "item", item: { id: "minecraft:shears", count: 1 }, count: 1, consume_items: false }, { id: "4342543103010012", type: "item", item: { id: "minecraft:bucket", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["434254310001000F"]
+  icon: "minecraft:bucket"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27010000000001", type: "item", item: { id: "minecraft:wheat", count: 1 }, count: 8 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4B27020000000006"
+  title: "Tool Belt"
+  x: 2.2
+  y: 4.4
+  description: ["Check Controls for the belt shortcut. Mycoleather also works in the recipe."]
+  tasks: [{ id: "4B27020000000005", type: "item", item: { id: "toolbelt:belt", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["434254310001000F"]
+  icon: "toolbelt:belt"
+  shape: "square"
+  size: 1.0
+  optional: true
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342503000010023"
+  title: "Oil Under Pressure"
+  x: -2.2
+  y: 4.4
+  description: ["Press four pumpkin seeds for 250 mB Crude Plant Oil. Transfer it in a Ceramic Jar."]
+  tasks: [{ id: "4342503000030024", type: "checkmark", title: "Press a batch of oil" }]
+  dependencies: ["4342505300010006", "4342503000010022"]
+  icon: "polyphase:hand_press"
+  shape: "hexagon"
+  size: 1.2
+  optional: true
+  rewards: [{ id: "4342526300000055", type: "item", item: { id: "minecraft:pumpkin_seeds", count: 1 }, count: 8 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342503000010025"
+  title: "A Screen for the Press"
+  x: 8.8
+  y: 8.8
+  description: ["Fit a Cloth Screen. Clear both the oil and Compost Scraps outputs."]
+  tasks: [{ id: "4342503000030026", type: "checkmark", title: "Filter a batch of crude oil" }]
+  dependencies: ["4342494E000B0000"]
+  icon: "polyphase:gravity_filter"
+  shape: "hexagon"
+  size: 1.2
+  optional: true
+  rewards: [{ id: "4342526300000057", type: "item", item: { id: "farmersdelight:canvas", count: 1 }, count: 1 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342526100000029"
+  title: "Oil for the Pan"
+  x: 4.4
+  y: 8.8
+  description: ["Give the bottling recipe 250 mB Clarified Plant Oil per bottle."]
+  tasks: [{ id: "4342526100010027", type: "item", item: { id: "rusticdelight:cooking_oil", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342503000010025", "4342543100010014"]
+  icon: "rusticdelight:cooking_oil"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27040000000019", type: "choice", table_data: { loot_size: 1, rewards: [{ id: "4B2704000000001A", type: "item", item: { id: "minecraft:pumpkin_seeds", count: 1 }, count: 16 }, { id: "4B2704000000001B", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 8 }, { id: "4B2704000000001C", type: "item", item: { id: "minecraft:dirt", count: 1 }, count: 16 }] } }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "434252610000002D"
+  title: "Compost and Spent Substrate"
+  x: 2.2
+  y: 6.6
+  description: ["Compost the spent beds or recover fibre with a Filter Press."]
+  tasks: [{ id: "4B27010000000006", type: "checkmark", title: "Make compost from Compost Scraps" }]
+  dependencies: ["4342503000010023"]
+  icon: "polyphase:spent_biomass"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "434252610002002C", type: "item", item: { id: "minecraft:wheat_seeds", count: 1 }, count: 4 }]
   dep_control_pts: {  }
  }
  {
   id: "43494E4400010014"
-  title: "Hopper Transfer"
-  x: 0.0
-  y: 2.2
-  description: ["Point a hopper into the receiving chest."]
-  tasks: [{ id: "43494E4403010014", type: "item", item: { id: "minecraft:hopper", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342526100000014"]
-  icon: "minecraft:hopper"
+  title: "Item Pipes"
+  x: 8.8
+  y: -4.4
+  description: ["Sneak-use the source pipe to select its extraction face."]
+  tasks: [{ id: "43494E4403010014", type: "item", item: { id: "polyphase:item_pipe", count: 1 }, count: 8, consume_items: false }]
+  dependencies: ["4342543100010019", "4342526100000014"]
+  icon: "polyphase:item_pipe"
   shape: "circle"
   size: 1.0
   optional: true
@@ -67,13 +279,13 @@
  }
  {
   id: "43494E4400010015"
-  title: "Redstone Control"
-  x: 0.0
-  y: 4.4
-  description: ["Power a hopper with a lever to stop it."]
-  tasks: [{ id: "43494E4403010015", type: "item", item: { id: "minecraft:hopper", count: 1 }, count: 1, consume_items: false }, { id: "4B27030000000101", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 1, consume_items: false }, { id: "4B27030000000102", type: "checkmark", title: "Stop a hopper with redstone" }]
+  title: "Close a Pipe Face"
+  x: 11.0
+  y: -4.4
+  description: ["Fit a cover plate to close a pipe face."]
+  tasks: [{ id: "43494E4403010015", type: "item", item: { id: "polyphase:cover_plate", count: 1 }, count: 1, consume_items: false }]
   dependencies: ["43494E4400010014"]
-  icon: "minecraft:hopper"
+  icon: "polyphase:cover_plate"
   shape: "circle"
   size: 1.0
   optional: true
@@ -81,55 +293,10 @@
   dep_control_pts: {  }
  }
  {
-  id: "43494E4400010016"
-  title: "Router Speed Upgrade"
-  x: 2.2
-  y: 4.4
-  description: []
-  tasks: [{ id: "43494E4403010016", type: "item", item: { id: "modularrouters:speed_upgrade", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["43494E4400010015", "4342543100010018"]
-  icon: "modularrouters:speed_upgrade"
-  shape: "circle"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4B27030000000204", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 2 }]
-  dep_control_pts: {  }
- }
- {
-  id: "43494E4400010017"
-  title: "Router Filter"
-  x: 4.4
-  y: 4.4
-  description: ["Whitelist items in a Sender module."]
-  tasks: [{ id: "43494E4403010017", type: "item", item: { id: "modularrouters:sender_module_1", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["43494E4400010016"]
-  icon: "modularrouters:sender_module_1"
-  shape: "circle"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4B27030000000205", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
-  id: "43494E4400010018"
-  title: "Computer"
-  x: 0.0
-  y: -2.2
-  description: ["Put a lamp on the right. Enter lua, then redstone.setOutput(\"right\", true). Use false to switch it off."]
-  tasks: [{ id: "43494E4403010018", type: "item", item: { id: "computercraft:computer_normal", count: 1 }, count: 1, consume_items: false }, { id: "4B2703000000010E", type: "checkmark", title: "I switched a redstone output from the computer" }]
-  dependencies: ["4342526100000014"]
-  icon: "computercraft:computer_normal"
-  shape: "circle"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4B27030000000213", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
   id: "4342526100000014"
   title: "Redstone"
-  x: 0.0
-  y: 0.0
+  x: 6.6
+  y: -2.2
   description: ["Grind rough cinnabar for redstone dust."]
   tasks: [{ id: "4342526100010012", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 16, consume_items: false }]
   dependencies: ["4342543100010010"]
@@ -140,43 +307,14 @@
   dep_control_pts: {  }
  }
  {
-  id: "4342526100000017"
-  title: "Blank Modules"
-  x: 2.2
-  y: 0.0
-  tasks: [{ id: "4342526100010015", type: "item", item: { id: "modularrouters:blank_module", count: 1 }, count: 6, consume_items: false }]
-  dependencies: ["4342543100010018", "4342526100000014"]
-  icon: "modularrouters:blank_module"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4B27030000000206", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
-  id: "434252610000001C"
-  title: "Puller and Sender Modules"
-  x: 6.6
-  y: 0.0
-  description: ["Pull from an adjacent inventory. The Sender reaches eight blocks in a straight, clear line."]
-  tasks: [{ id: "4342526100010019", type: "item", item: { id: "modularrouters:puller_module_1", count: 1 }, count: 1, consume_items: false }, { id: "434252610001001A", type: "item", item: { id: "modularrouters:sender_module_1", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["43494E4400010012", "4B27030000000001"]
-  icon: "modularrouters:puller_module_1"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4B27030000000209", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
   id: "4342526100000021"
-  title: "Move Water"
-  x: 2.2
-  y: -4.4
-  description: ["Use a bucket to move water between tanks."]
-  tasks: [{ id: "434252610001001F", type: "item", item: { id: "minecraft:bucket", count: 1 }, count: 1, consume_items: false }]
-  dependencies: ["4342526100000014"]
-  icon: "minecraft:bucket"
+  title: "Fluid Pipes"
+  x: 8.8
+  y: -6.6
+  description: ["Sneak-use the source pipe to select its extraction face."]
+  tasks: [{ id: "434252610001001F", type: "item", item: { id: "polyphase:fluid_pipe", count: 1 }, count: 8, consume_items: false }]
+  dependencies: ["43494E4400010014"]
+  icon: "polyphase:fluid_pipe"
   shape: "square"
   size: 1.0
   optional: true
@@ -185,13 +323,13 @@
  }
  {
   id: "4342526100000025"
-  title: "Move the First Stack"
-  x: 8.8
-  y: 2.2
-  description: ["Move a stack between chests with a hopper or Modular Router."]
+  title: "Your First Transport Line"
+  x: 11.0
+  y: -6.6
+  description: ["Run a batch and check that the output reaches storage."]
   tasks: [{ id: "4B27030000000108", type: "checkmark", title: "I watched a stack move from source to destination" }]
-  dependencies: ["43494E4400010014", "434252610000001C"]
-  min_required_dependencies: 1
+  dependencies: ["43494E4400010014"]
+  min_required_dependencies: 0
   icon: "modularrouters:modular_router"
   shape: "hexagon"
   size: 1.2
@@ -201,7 +339,7 @@
  {
   id: "4B27030000000001"
   title: "Sticky Pistons"
-  x: 4.4
+  x: 13.2
   y: -4.4
   description: ["Cut an Aquaculture jellyfish with a knife on the Farmer's Delight Cutting Board for slime."]
   tasks: [{ id: "4B27030000000103", type: "item", item: { id: "minecraft:sticky_piston", count: 1 }, count: 1, consume_items: false }]
@@ -214,40 +352,10 @@
   dep_control_pts: {  }
  }
  {
-  id: "4B27030000000002"
-  title: "Stack Upgrades"
-  x: 8.8
-  y: 0.0
-  description: ["One upgrade moves 2 items, three move 8, six move 64 per operation."]
-  tasks: [{ id: "4B27030000000104", type: "item", item: { id: "modularrouters:stack_upgrade", count: 1 }, count: 3, consume_items: false }]
-  dependencies: ["434252610000001C"]
-  icon: "modularrouters:stack_upgrade"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4B2703000000020A", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4B27030000000003"
-  title: "Sorting with Modules"
-  x: 8.8
-  y: -2.2
-  description: ["Give each Sender a different destination and whitelist. Put the Puller first."]
-  tasks: [{ id: "4B27030000000105", type: "item", item: { id: "modularrouters:sender_module_1", count: 1 }, count: 2, consume_items: false }, { id: "4B27030000000106", type: "checkmark", title: "My two senders deliver different materials to the correct chests" }]
-  dependencies: ["434252610000001C"]
-  icon: "modularrouters:sender_module_1"
-  shape: "square"
-  size: 1.0
-  optional: true
-  rewards: [{ id: "4B2703000000020B", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 2 }]
-  dep_control_pts: {  }
- }
- {
   id: "4B27030000000004"
   title: "Silo Loading and Collection"
-  x: 11.0
-  y: 2.2
+  x: 13.2
+  y: -6.6
   description: ["Feed the silo from the side. Extract dried output from the bottom."]
   tasks: [{ id: "4B27030000000109", type: "item", item: { id: "farm_and_charm:fertilizer", count: 1 }, count: 8, consume_items: false }, { id: "4B2703000000010A", type: "checkmark", title: "My silo receives ingredients and collects fertilizer automatically" }]
   dependencies: ["4342526100000025", "4342526200000005"]
@@ -259,40 +367,10 @@
   dep_control_pts: {  }
  }
  {
-  id: "4B27030000000005"
-  title: "Fish Farm"
-  x: -4.4
-  y: 2.2
-  description: ["Build a 7 × 5 pond, four blocks high. Put the controller in the top edge facing out. Form it with an empty hand.", "Add four cod or four salmon."]
-  tasks: [{ id: "4B2703000000010C", type: "checkmark", title: "I formed the fish farm, stocked four matching fish and saw nutrient water" }]
-  dependencies: ["43494E4400010010"]
-  icon: "minecraft:cod_bucket"
-  shape: "hexagon"
-  size: 1.2
-  optional: true
-  rewards: [{ id: "4B27030000000211", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 12 }]
-  dep_control_pts: {  }
- }
- {
-  id: "4B27030000000006"
-  title: "Aquaponics"
-  x: -6.6
-  y: 2.2
-  description: ["Replace the top water layer with farmland. Leave water in the centre above the fish."]
-  tasks: [{ id: "4B2703000000010D", type: "checkmark", title: "My fish farm supplies nutrient water that the crop controller uses" }]
-  dependencies: ["4B27030000000005"]
-  icon: "productivefarming:farm_controller"
-  shape: "hexagon"
-  size: 1.2
-  optional: true
-  rewards: [{ id: "4B27030000000212", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 4 }]
-  dep_control_pts: {  }
- }
- {
   id: "4B27030000000007"
-  title: "Two Batches on Their Own"
-  x: 8.8
-  y: 4.4
+  title: "Buffered Workshop"
+  x: 11.0
+  y: -8.8
   description: ["Run two batches with automatic input and output, then tick the task."]
   tasks: [{ id: "4B2703000000010F", type: "checkmark", title: "My workshop processed two batches with automatic input and output handling" }]
   dependencies: ["4342526100000025"]
@@ -301,6 +379,192 @@
   size: 1.2
   optional: false
   rewards: [{ id: "4B27030000000215", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 4 }, { id: "4B27030000000216", type: "item", item: { id: "minecraft:oak_log", count: 1 }, count: 24 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E00030000"
+  title: "An Iron Forging Hammer"
+  x: 4.4
+  y: 0.0
+  tasks: [{ type: "item", item: { id: "polyphase:iron_hammer" }, count: 1, id: "4342494E00030001" }]
+  dependencies: ["434254310001000F"]
+  icon: "polyphase:iron_hammer"
+  size: 1.0
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E00040000"
+  title: "Cutting the First Wire"
+  x: 15.4
+  y: 0.0
+  tasks: [{ type: "item", item: { id: "polyphase:iron_wire_cutters" }, count: 1, id: "4342494E00040001" }, { type: "item", item: { id: "polyphase:copper_wire" }, count: 4, id: "4342494E00040002" }]
+  dependencies: ["4342543100010031"]
+  icon: "polyphase:iron_wire_cutters"
+  size: 1.0
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E00050000"
+  title: "Assembly and Maintenance"
+  x: 13.2
+  y: -2.2
+  description: ["Wrench to rotate. Sneak-use to dismantle an idle, drained machine.", "Screwdriver to cycle item access. Sneak-use to cycle fluid access."]
+  tasks: [{ type: "item", item: { id: "polyphase:iron_wrench" }, count: 1, id: "4342494E00050001" }, { type: "item", item: { id: "polyphase:iron_screwdriver" }, count: 1, id: "4342494E00050002" }]
+  dependencies: ["4342543100010031"]
+  icon: "polyphase:iron_wrench"
+  size: 1.0
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E00060000"
+  title: "Cutting Stock to Size"
+  x: 11.0
+  y: -2.2
+  tasks: [{ type: "item", item: { id: "polyphase:iron_saw" }, count: 1, id: "4342494E00060001" }, { type: "item", item: { id: "polyphase:iron_bolt" }, count: 4, id: "4342494E00060002" }]
+  dependencies: ["4342543100010031"]
+  icon: "polyphase:iron_saw"
+  size: 1.0
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E00070000"
+  title: "Seal the Coke Oven"
+  x: 6.6
+  y: 2.2
+  description: ["Build a 3 × 3 × 3 shell with a hollow centre. Fit the Ceramic Outlet into the shell."]
+  tasks: [{ type: "item", item: { id: "polyphase:coke_oven" }, count: 1, id: "4342494E00070001" }, { type: "item", item: { id: "polyphase:refractory_casing" }, count: 24, id: "4342494E00070002" }, { type: "checkmark", title: "Leave the centre hollow", id: "4342494E00070003" }, { type: "item", item: { id: "polyphase:ceramic_outlet" }, count: 1, id: "4342494E00070004" }]
+  dependencies: ["4342543100010019"]
+  icon: "polyphase:coke_oven"
+  shape: "hexagon"
+  size: 1.2
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E00080000"
+  title: "Coke and Coal Tar"
+  x: 8.8
+  y: 2.2
+  description: ["Load coal in the retort. Keep the coal tar outlet clear."]
+  tasks: [{ type: "item", item: { id: "polyphase:coke" }, count: 4, id: "4342494E00080001" }]
+  dependencies: ["4342494E00070000"]
+  icon: "polyphase:coke"
+  size: 1.0
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E00090000"
+  title: "The First Steel Heat"
+  x: 11.0
+  y: 2.2
+  description: ["Run four iron ingots and one coke at 1850 K. Put burner fuel in the firebox."]
+  tasks: [{ type: "item", item: { id: "polyphase:steel_ingot" }, count: 8, id: "4342494E00090001" }]
+  dependencies: ["4342494E00080000"]
+  icon: "polyphase:steel_ingot"
+  shape: "hexagon"
+  size: 1.2
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E000A0000"
+  title: "Steel Tools and Plate Stock"
+  x: 13.2
+  y: 2.2
+  description: ["Make the steel hammer from ingots first. Use it to forge your first steel plates."]
+  tasks: [{ type: "item", item: { id: "polyphase:steel_hammer" }, count: 1, id: "4342494E000A0001" }, { type: "item", item: { id: "polyphase:steel_plate" }, count: 8, id: "4342494E000A0002" }]
+  dependencies: ["4342494E00090000"]
+  icon: "polyphase:steel_hammer"
+  size: 1.0
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E000B0000"
+  title: "Press the Weave"
+  x: 11.0
+  y: 6.6
+  tasks: [{ type: "item", item: { id: "polyphase:fibre_mat" }, count: 1, id: "4342494E000B0001" }, { type: "item", item: { id: "polyphase:cloth_filter" }, count: 1, id: "4342494E000B0002" }]
+  dependencies: ["4342503000010023"]
+  icon: "polyphase:fibre_mat"
+  size: 1.0
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E000C0000"
+  title: "Wrap the Copper"
+  x: 17.6
+  y: 2.2
+  description: ["Use the cable tooltip to check limits before routing it through water or near heat."]
+  tasks: [{ type: "item", item: { id: "polyphase:fibre_copper_1x" }, count: 4, id: "4342494E000C0001" }]
+  dependencies: ["4342494E00040000", "4342494E000B0000"]
+  icon: "polyphase:fibre_copper_1x"
+  size: 1.0
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E000D0000"
+  title: "Build the Electrical Parts"
+  x: 15.4
+  y: -4.4
+  tasks: [{ type: "item", item: { id: "polyphase:electric_motor" }, count: 1, id: "4342494E000D0001" }, { type: "item", item: { id: "polyphase:control_board" }, count: 1, id: "4342494E000D0002" }, { type: "item", item: { id: "polyphase:machine_casing" }, count: 1, id: "4342494E000D0003" }]
+  dependencies: ["4342494E00050000", "4342494E000C0000", "4342526100000014", "4342494E00060000"]
+  icon: "polyphase:electric_motor"
+  shape: "hexagon"
+  size: 1.2
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E00110000"
+  title: "Carry the Workshop Supplies"
+  x: 2.2
+  y: -2.2
+  tasks: [{ type: "item", item: { id: "sophisticatedbackpacks:iron_backpack" }, count: 1, id: "4342494E00110001" }]
+  dependencies: ["4342543100010019"]
+  icon: "sophisticatedbackpacks:iron_backpack"
+  size: 1.0
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342454300010002"
+  title: "Filter the Exhaust"
+  x: 6.6
+  y: 0.0
+  description: ["Carbon: leaves or Activated Carbon Dust.", "Sulfur: wool or Quicklime.", "Dust: paper or Pressed Fibre Mats.", "Use separate frames and clear the dye output."]
+  tasks: [{ id: "4342454300020020", type: "item", item: { id: "adpother:iron_filter_frame", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342543100010031", "4342454300010001"]
+  icon: "adpother:iron_filter_frame"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342464F00010004"
+  title: "More Boards from Each Log"
+  x: 8.8
+  y: -2.2
+  description: ["Keep both the plank and sawdust outputs clear. The sawmill needs no power."]
+  tasks: [{ id: "4342464F00020040", type: "item", item: { id: "productivetrees:sawmill", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342494E00060000"]
+  icon: "productivetrees:sawmill"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342464F00010006"
+  title: "Water-Resistant LV Cable"
+  x: 15.4
+  y: -2.2
+  description: ["Rubber-insulated copper handles water up to 360 K."]
+  tasks: [{ id: "4342464F00020060", type: "item", item: { id: "polyphase:natural_rubber_copper_4x", count: 1 }, count: 4, consume_items: false }]
+  dependencies: ["4342494E00040000", "4342464F00010003"]
+  icon: "polyphase:natural_rubber_copper_4x"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: []
   dep_control_pts: {  }
  }
  ]

@@ -1,0 +1,16 @@
+# Native crop genetics remain unchanged while the Growth issue is unresolved.
+[General]
+farmMaxVolume = 1024
+farmMaxCircumference = 200
+farmMaxHeight = 20
+feedingTroughTickRate = 1200
+wateringTroughTickRate = 1200
+fishTrapTickRate = 6000
+childSeparatorTickRate = 600
+clamSpreadChance = 0.1
+flowerPropagationChance = 0.15
+traitIncreaseChance = 0.05
+speedUpgradeModifier = 0.12
+pollenChanceFromSieve = 15
+traitsOnVanillaCrops = true
+spawnFlowersWithBonemeal = false

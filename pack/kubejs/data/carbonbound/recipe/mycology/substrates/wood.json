@@ -1,0 +1,30 @@
+{
+  "type": "polyphase:mixing",
+  "item_inputs": [
+    {
+      "item": "farmersdelight:tree_bark",
+      "count": 3
+    },
+    {
+      "item": "polyphase:fibre_mat",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 375
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:wood_culture_bed",
+      "count": 3
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

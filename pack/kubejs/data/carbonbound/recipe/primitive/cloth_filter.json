@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "polyphase"}
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SFS",
+    " F ",
+    " R "
+  ],
+  "key": {
+    "S": {"tag": "c:strings"},
+    "F": {"tag": "carbonbound:technical_textiles"},
+    "R": {"tag": "c:rods/wooden"}
+  },
+  "result": {"id": "polyphase:cloth_filter", "count": 1}
+}

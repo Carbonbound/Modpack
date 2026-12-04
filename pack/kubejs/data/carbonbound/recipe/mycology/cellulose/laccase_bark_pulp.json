@@ -1,0 +1,39 @@
+{
+  "type": "polyphase:enzymatic_reacting",
+  "item_inputs": [
+    {
+      "item": "farmersdelight:tree_bark",
+      "count": 4
+    },
+    {
+      "item": "polyphase:laccase_preparation",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:purified_water",
+      "amount": 350
+    },
+    {
+      "fluid": "polyphase:oxygen",
+      "amount": 100
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:cellulose_pulp",
+      "count": 3
+    },
+    {
+      "id": "polyphase:lignin_dust",
+      "count": 1
+    }
+  ],
+  "duration": 180,
+  "energy_per_tick": 256,
+  "conditions": {
+    "minimum_voltage": 512,
+    "temperature_kelvin": 315
+  }
+}

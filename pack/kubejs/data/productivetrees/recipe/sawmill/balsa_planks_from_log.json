@@ -1,0 +1,26 @@
+{
+  "type": "productivetrees:sawmill",
+  "input": {
+    "type": "neoforge:difference",
+    "base": {
+      "tag": "productivetrees:balsa_logs"
+    },
+    "subtracted": [
+      {
+        "item": "productivetrees:balsa_log"
+      },
+      {
+        "item": "productivetrees:balsa_wood"
+      }
+    ]
+  },
+  "output": {
+    "count": 6,
+    "id": "productivetrees:balsa_planks"
+  },
+  "secondary": {
+    "count": 2,
+    "id": "productivetrees:sawdust"
+  },
+  "tertiary": {}
+}

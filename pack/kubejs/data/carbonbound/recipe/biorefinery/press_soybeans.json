@@ -1,0 +1,27 @@
+{
+  "type": "polyphase:screw_pressing",
+  "item_inputs": [
+    {
+      "tag": "carbonbound:soybeans",
+      "count": 8
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:protein_residue",
+      "count": 2
+    }
+  ],
+  "fluid_inputs": [],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:crude_soybean_oil",
+      "amount": 1000
+    }
+  ],
+  "duration": 100,
+  "energy_per_tick": 24,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

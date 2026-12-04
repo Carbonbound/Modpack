@@ -1,0 +1,355 @@
+{
+ id: "4342494E00000003"
+ title: "03 - LV Workshop"
+ icon: "polyphase:metal_press"
+ order_index: 2
+ default_hide_dependency_lines: false
+ quests: [
+ {
+  id: "504F4C5900010001"
+  title: "Your First LV Machines"
+  x: 0.0
+  y: 0.0
+  description: ["Connect the Coal Generator to the Metal Press with LV copper cable. The press uses one ingot per plate."]
+  tasks: [{ id: "504F4C5900030010", type: "item", item: { id: "polyphase:coal_generator", count: 1 }, count: 1, consume_items: false }, { id: "504F4C5900030011", type: "item", item: { id: "polyphase:metal_press", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342526100000007"]
+  icon: "polyphase:coal_generator"
+  shape: "hexagon"
+  size: 1.2
+  optional: false
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "504F4C5900010002"
+  title: "LV Wire Drawer"
+  x: 2.2
+  y: 0.0
+  description: ["Feed in copper ingots. Skip hammering plates."]
+  tasks: [{ id: "504F4C5900030020", type: "item", item: { id: "polyphase:wire_drawer", count: 1 }, count: 1, consume_items: false }, { id: "504F4C5900030021", type: "item", item: { id: "polyphase:copper_wire", count: 1 }, count: 8, consume_items: false }, { id: "504F4C5900030022", type: "item", item: { id: "polyphase:electric_motor", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["504F4C5900010001"]
+  icon: "polyphase:wire_drawer"
+  shape: "hexagon"
+  size: 1.2
+  optional: false
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "504F4C5900010003"
+  title: "Double Your Ore Yield"
+  x: 2.2
+  y: -2.2
+  description: ["Crush raw iron or copper into two dust. Each dust casts into one ingot."]
+  tasks: [{ id: "504F4C5900030030", type: "item", item: { id: "polyphase:crusher", count: 1 }, count: 1, consume_items: false }, { id: "504F4C5900030031", type: "item", item: { id: "polyphase:iron_dust", count: 1 }, count: 4, consume_items: false }]
+  dependencies: ["504F4C5900010002"]
+  icon: "polyphase:crusher"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "504F4C5900010004"
+  title: "Read the Cable Ratings"
+  x: 4.4
+  y: 2.2
+  description: ["More strands carry more amps. Check voltage and heat limits separately."]
+  tasks: [{ id: "504F4C5900030040", type: "item", item: { id: "polyphase:ceramic_copper_4x", count: 1 }, count: 4, consume_items: false }]
+  dependencies: ["504F4C5900010002"]
+  icon: "polyphase:ceramic_copper_4x"
+  shape: "hexagon"
+  size: 1.2
+  optional: false
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "504F4C5900010006"
+  title: "The Distiller's Wash"
+  x: 0.0
+  y: -2.2
+  description: ["Distil the wash for more ethanol. Leave room for CO₂ at the Fermenter."]
+  tasks: [{ id: "504F4C5900030060", type: "item", item: { id: "polyphase:fermenter", count: 1 }, count: 1, consume_items: false }, { id: "504F4C5900030061", type: "item", item: { id: "polyphase:distillery", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["504F4C5900010002"]
+  icon: "polyphase:fermenter"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "504F4C5900010008"
+  title: "Salt Cells"
+  x: 0.0
+  y: 2.2
+  description: ["Iron-Brine Cells start charged, output 8 EU/t and cannot recharge."]
+  tasks: [{ id: "504F4C5900030080", type: "item", item: { id: "polyphase:iron_brine_cell", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["504F4C5900010002"]
+  icon: "polyphase:iron_brine_cell"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "504F4C5900010009"
+  title: "LV Battery Buffer"
+  x: 2.2
+  y: 2.2
+  description: ["Charge the empty Carbon Storage Cells. The buffer outputs through its front."]
+  tasks: [{ id: "504F4C5900030090", type: "item", item: { id: "polyphase:lv_battery_buffer", count: 1 }, count: 1, consume_items: false }, { id: "504F4C5900030091", type: "item", item: { id: "polyphase:carbon_storage_cell", count: 1 }, count: 2, consume_items: false }]
+  dependencies: ["504F4C5900010002"]
+  icon: "polyphase:lv_battery_buffer"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "504F4C590001000B"
+  title: "A Carbon Bed for Water"
+  x: 4.4
+  y: -2.2
+  description: ["Fit an Activated Carbon Filter to the Filter Press. Leave room for return water."]
+  tasks: [{ id: "504F4C59000300B0", type: "item", item: { id: "polyphase:filter_press", count: 1 }, count: 1, consume_items: false }, { id: "504F4C59000300B1", type: "item", item: { id: "polyphase:activated_carbon_filter", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["504F4C5900010003"]
+  icon: "polyphase:activated_carbon_filter"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ {
+  id: "43494E4400010010"
+  title: "Farm Controller"
+  x: 8.8
+  y: -2.2
+  description: ["Keep the harvest inventory clear. Check the controller menu for inputs."]
+  tasks: [{ id: "43494E4403010010", type: "item", item: { id: "productivefarming:farm_controller", count: 1 }, count: 1, consume_items: false }, { id: "4B2703000000010B", type: "checkmark", title: "My controller harvested crops from its enclosed plot" }]
+  dependencies: ["4342494E000F0000"]
+  icon: "productivefarming:farm_controller"
+  shape: "circle"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000210", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 12 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "43494E4400010012"
+  title: "Modular Router"
+  x: 11.0
+  y: 0.0
+  description: ["Put the Puller before the Sender. Modules run left to right."]
+  tasks: [{ id: "43494E4403010012", type: "item", item: { id: "modularrouters:modular_router", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342526100000017"]
+  icon: "modularrouters:modular_router"
+  shape: "circle"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000207", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 2 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "43494E4400010013"
+  title: "Activator Module"
+  x: 13.2
+  y: 0.0
+  description: ["Set Right-click Entity and aim at a cow. Pull empty buckets in and send milk buckets out. Filter each module."]
+  tasks: [{ id: "43494E4403010013", type: "item", item: { id: "modularrouters:activator_module", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["43494E4400010012"]
+  icon: "modularrouters:activator_module"
+  shape: "circle"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000214", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 2 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "43494E4400010016"
+  title: "Pump Cover"
+  x: 6.6
+  y: 2.2
+  description: ["Fit a Pump and set Import to pull from the tank."]
+  tasks: [{ id: "43494E4403010016", type: "item", item: { id: "polyphase:pump", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["4342494E000F0000", "43494E4400010015"]
+  icon: "polyphase:pump"
+  shape: "circle"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000204", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 2 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "43494E4400010018"
+  title: "Computer"
+  x: 6.6
+  y: -2.2
+  description: ["Put a lamp on the right. Enter lua, then redstone.setOutput(\"right\", true). Use false to switch it off."]
+  tasks: [{ id: "43494E4403010018", type: "item", item: { id: "computercraft:computer_normal", count: 1 }, count: 1, consume_items: false }, { id: "4B2703000000010E", type: "checkmark", title: "I switched a redstone output from the computer" }]
+  dependencies: ["4342494E000F0000"]
+  icon: "computercraft:computer_normal"
+  shape: "circle"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000213", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 8 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342526100000017"
+  title: "Blank Modules"
+  x: 8.8
+  y: 0.0
+  tasks: [{ id: "4342526100010015", type: "item", item: { id: "modularrouters:blank_module", count: 1 }, count: 6, consume_items: false }]
+  dependencies: ["4342494E000F0000", "4342543100010018"]
+  icon: "modularrouters:blank_module"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000206", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "434252610000001C"
+  title: "Puller and Sender Modules"
+  x: 11.0
+  y: 2.2
+  description: ["Pull from an adjacent inventory. The Sender reaches eight blocks in a straight, clear line."]
+  tasks: [{ id: "4342526100010019", type: "item", item: { id: "modularrouters:puller_module_1", count: 1 }, count: 1, consume_items: false }, { id: "434252610001001A", type: "item", item: { id: "modularrouters:sender_module_1", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["43494E4400010012", "4B27030000000001"]
+  icon: "modularrouters:puller_module_1"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B27030000000209", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4B27030000000002"
+  title: "Stack Upgrades"
+  x: 13.2
+  y: 2.2
+  description: ["One upgrade moves 2 items, three move 8, six move 64 per operation."]
+  tasks: [{ id: "4B27030000000104", type: "item", item: { id: "modularrouters:stack_upgrade", count: 1 }, count: 3, consume_items: false }]
+  dependencies: ["434252610000001C"]
+  icon: "modularrouters:stack_upgrade"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B2703000000020A", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4B27030000000003"
+  title: "Sorting with Modules"
+  x: 11.0
+  y: 4.4
+  description: ["Give each Sender a different destination and whitelist. Put the Puller first."]
+  tasks: [{ id: "4B27030000000105", type: "item", item: { id: "modularrouters:sender_module_1", count: 1 }, count: 2, consume_items: false }, { id: "4B27030000000106", type: "checkmark", title: "My two senders deliver different materials to the correct chests" }]
+  dependencies: ["434252610000001C"]
+  icon: "modularrouters:sender_module_1"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: [{ id: "4B2703000000020B", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 2 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4B27030000000005"
+  title: "Fish Farm"
+  x: 11.0
+  y: -2.2
+  description: ["Build a 7 × 5 pond, four blocks high. Put the controller in the top edge facing out. Form it with an empty hand.", "Add four cod or four salmon."]
+  tasks: [{ id: "4B2703000000010C", type: "checkmark", title: "I formed the fish farm, stocked four matching fish and saw nutrient water" }]
+  dependencies: ["43494E4400010010"]
+  icon: "minecraft:cod_bucket"
+  shape: "hexagon"
+  size: 1.2
+  optional: true
+  rewards: [{ id: "4B27030000000211", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 12 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4B27030000000006"
+  title: "Aquaponics"
+  x: 13.2
+  y: -2.2
+  description: ["Pipe nutrient water from the fish controller to the crop controller. Or grow crops above the fish."]
+  tasks: [{ id: "4B2703000000010D", type: "checkmark", title: "My fish farm supplies nutrient water that the crop controller uses" }]
+  dependencies: ["4B27030000000005"]
+  icon: "productivefarming:farm_controller"
+  shape: "hexagon"
+  size: 1.2
+  optional: true
+  rewards: [{ id: "4B27030000000212", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 4 }]
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E000E0000"
+  title: "Control the Work"
+  x: -2.2
+  y: 0.0
+  description: ["Use a Soft Mallet to toggle machine work."]
+  tasks: [{ type: "item", item: { id: "polyphase:wooden_soft_mallet" }, count: 1, id: "4342494E000E0001" }]
+  dependencies: ["504F4C5900010001"]
+  icon: "polyphase:wooden_soft_mallet"
+  size: 1.0
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E000F0000"
+  title: "Control Modules and Drive Assemblies"
+  x: 6.6
+  y: 0.0
+  tasks: [{ type: "item", item: { id: "polyphase:assembler" }, count: 1, id: "4342494E000F0001" }, { type: "item", item: { id: "polyphase:control_module" }, count: 1, id: "4342494E000F0002" }, { type: "item", item: { id: "polyphase:drive_assembly" }, count: 1, id: "4342494E000F0003" }]
+  dependencies: ["504F4C5900010002"]
+  icon: "polyphase:assembler"
+  shape: "hexagon"
+  size: 1.2
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E00100000"
+  title: "Pitch and Pyrolysis Gas"
+  x: 8.8
+  y: 2.2
+  description: ["Leave room for both pitch and gas at the LV Distillery."]
+  tasks: [{ type: "item", item: { id: "polyphase:distillery" }, count: 1, id: "4342494E00100001" }, { type: "item", item: { id: "polyphase:coal_tar_pitch" }, count: 1, id: "4342494E00100002" }]
+  dependencies: ["4342494E000F0000", "4342494E00080000"]
+  icon: "polyphase:distillery"
+  size: 1.0
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342494E00120000"
+  title: "More Room for Production"
+  x: 4.4
+  y: -4.4
+  tasks: [{ type: "item", item: { id: "sophisticatedbackpacks:gold_backpack" }, count: 1, id: "4342494E00120001" }]
+  dependencies: ["4342494E000F0000"]
+  icon: "sophisticatedbackpacks:gold_backpack"
+  size: 1.0
+  dep_control_pts: {  }
+ }
+ {
+  id: "4342454300010003"
+  title: "Read the Air"
+  x: -2.2
+  y: -2.2
+  description: ["Check the workshop and exhaust outlet with the Aerometer while the machines run."]
+  tasks: [{ id: "4342454300020030", type: "item", item: { id: "adpother:aerometer", count: 1 }, count: 1, consume_items: false }]
+  dependencies: ["504F4C5900010001", "4342454300010002"]
+  icon: "adpother:aerometer"
+  shape: "square"
+  size: 1.0
+  optional: true
+  rewards: []
+  dep_control_pts: {  }
+ }
+ ]
+}

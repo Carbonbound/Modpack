@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:diamond_chest"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ],
+  "type": "sophisticatedstorage:double_chest_tier_upgrade",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:storage_blocks/diamond"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "S": {
+      "item": "sophisticatedstorage:gold_chest"
+    },
+    "A": {
+      "item": "polyphase:reinforced_control_module"
+    },
+    "C": {
+      "item": "polyphase:polyethylene_sheet"
+    },
+    "E": {
+      "item": "polyphase:polyethylene_sheet"
+    }
+  },
+  "pattern": [
+    "DAD",
+    "CSE",
+    "DBD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:diamond_chest"
+  }
+}

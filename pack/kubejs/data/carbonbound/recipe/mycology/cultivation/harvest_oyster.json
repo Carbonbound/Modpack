@@ -1,0 +1,24 @@
+{
+  "type": "polyphase:mechanical_separating",
+  "item_inputs": [
+    {
+      "item": "polyphase:oyster_biomass",
+      "count": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "productivefarming:oyster_mushroom",
+      "count": 3
+    },
+    {
+      "id": "polyphase:spent_mushroom_substrate",
+      "count": 1
+    }
+  ],
+  "duration": 100,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128
+  }
+}

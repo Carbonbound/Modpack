@@ -2,19 +2,25 @@
   "type": "minecraft:crafting_shaped",
   "pattern": [
     " F ",
-    "FDF",
+    "FSF",
     " F "
   ],
   "key": {
     "F": {
       "item": "farm_and_charm:fertilizer"
     },
-    "D": {
-      "item": "minecraft:dirt"
+    "S": {
+      "item": "farmersdelight:rich_soil"
     }
   },
   "result": {
     "id": "farm_and_charm:fertilized_soil",
     "count": 1
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ]
 }

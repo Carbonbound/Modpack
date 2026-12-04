@@ -1,0 +1,26 @@
+{
+  "type": "polyphase:mixing",
+  "item_inputs": [
+    {
+      "tag": "carbonbound:malting_barley",
+      "count": 4
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:barley_steeped_grain",
+      "count": 4
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 500
+    }
+  ],
+  "duration": 200,
+  "energy_per_tick": 16,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

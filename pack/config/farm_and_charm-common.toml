@@ -1,0 +1,8 @@
+# Exact Farm & Charm 1.1.30 NeoForge common-spec keys.
+# Ordinary crop growth and the native rain bonus keep their defaults.
+[Farming]
+	# Pitchfork application covers a 5x5 area (radius 2), not 11x11.
+	fertilizedSoilRange = 2
+	# Scarecrows remain passive help; soil and fertilizer carry the faster route.
+	scarecrowGrowthInterval = 60
+	scarecrowRange = 4

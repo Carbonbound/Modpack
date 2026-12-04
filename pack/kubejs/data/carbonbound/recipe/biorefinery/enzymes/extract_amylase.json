@@ -1,0 +1,26 @@
+{
+  "type": "polyphase:solvent_extracting",
+  "duration": 160,
+  "energy_per_tick": 64,
+  "conditions": {
+    "minimum_voltage": 128
+  },
+  "item_inputs": [
+    {
+      "item": "polyphase:barley_malt",
+      "count": 2
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:purified_water",
+      "amount": 500
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:crude_amylase_extract",
+      "amount": 500
+    }
+  ]
+}

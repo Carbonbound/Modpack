@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " BG",
+    " ZB",
+    "M  "
+  ],
+  "key": {
+    "B": {
+      "tag": "c:dyes/black"
+    },
+    "G": {
+      "tag": "c:nuggets/gold"
+    },
+    "Z": {
+      "tag": "c:storage_blocks/copper"
+    },
+    "M": {
+      "item": "polyphase:copper_plate"
+    }
+  },
+  "result": {
+    "id": "modularbees:electrode_copper",
+    "count": 1
+  }
+}

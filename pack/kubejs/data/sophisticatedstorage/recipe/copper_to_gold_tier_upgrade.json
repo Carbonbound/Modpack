@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:copper_to_gold_tier_upgrade"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "polyphase"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "polyphase:gold_plate"
+    },
+    "T": {
+      "item": "sophisticatedstorage:copper_to_iron_tier_upgrade"
+    },
+    "A": {
+      "item": "polyphase:control_module"
+    },
+    "B": {
+      "item": "polyphase:steel_plate"
+    },
+    "C": {
+      "item": "polyphase:steel_plate"
+    }
+  },
+  "pattern": [
+    "GAG",
+    "BTC",
+    "GGG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:copper_to_gold_tier_upgrade"
+  }
+}

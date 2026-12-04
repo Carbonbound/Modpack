@@ -1,0 +1,27 @@
+{
+  "type": "polyphase:crystallizing",
+  "item_inputs": [],
+  "item_outputs": [
+    {
+      "id": "minecraft:sugar",
+      "count": 4
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 64,
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:cane_juice",
+      "amount": 750
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "minecraft:water",
+      "amount": 500
+    }
+  ],
+  "conditions": {
+    "minimum_voltage": 128
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "productivefarming:white_bell_pepper"
+    },
+    {
+      "item": "productivefarming:white_bell_pepper"
+    }
+  ],
+  "result": {
+    "id": "minecraft:white_dye",
+    "count": 2
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "polyphase:screw_pressing",
+  "item_inputs": [
+    {
+      "item": "productivefarming:sugar_beet",
+      "count": 3
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:spent_biomass",
+      "count": 1
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 500
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:sugar_beet_extract",
+      "amount": 750
+    }
+  ],
+  "duration": 140,
+  "energy_per_tick": 24,
+  "conditions": {
+    "minimum_voltage": 32
+  }
+}

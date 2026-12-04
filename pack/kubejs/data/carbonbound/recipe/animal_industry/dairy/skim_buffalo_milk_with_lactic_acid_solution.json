@@ -1,0 +1,31 @@
+{
+  "type": "polyphase:reacting",
+  "fluid_inputs": [
+    {
+      "fluid": "polyphase:skim_buffalo_milk",
+      "amount": 800
+    },
+    {
+      "fluid": "polyphase:lactic_acid_solution",
+      "amount": 100
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:casein",
+      "count": 3
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:whey",
+      "amount": 700
+    }
+  ],
+  "duration": 120,
+  "energy_per_tick": 24,
+  "conditions": {
+    "minimum_voltage": 32,
+    "temperature_kelvin": 320
+  }
+}

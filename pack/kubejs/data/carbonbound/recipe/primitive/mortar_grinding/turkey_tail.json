@@ -1,0 +1,16 @@
+{
+  "type": "polyphase:mortar_grinding",
+  "work_ticks": 70,
+  "item_inputs": [
+    {
+      "item": "mushroomquest:turkey_tail",
+      "count": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "minecraft:brown_dye",
+      "count": 1
+    }
+  ]
+}

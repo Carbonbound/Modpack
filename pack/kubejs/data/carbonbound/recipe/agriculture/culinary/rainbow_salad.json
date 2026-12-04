@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "productivefarming:rainbow_corn"
+    },
+    {
+      "item": "productivefarming:purple_bell_pepper"
+    },
+    {
+      "item": "productivefarming:blue_beauty_tomato"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "id": "farmersdelight:mixed_salad",
+    "count": 1
+  }
+}

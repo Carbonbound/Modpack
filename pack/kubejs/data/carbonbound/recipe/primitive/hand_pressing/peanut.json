@@ -1,0 +1,22 @@
+{
+  "type": "polyphase:hand_pressing",
+  "work_ticks": 180,
+  "item_inputs": [
+    {
+      "item": "croptopia:peanut",
+      "count": 4
+    }
+  ],
+  "item_outputs": [
+    {
+      "id": "polyphase:spent_biomass",
+      "count": 1
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "id": "polyphase:raw_plant_oil",
+      "amount": 250
+    }
+  ]
+}
