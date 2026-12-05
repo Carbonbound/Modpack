@@ -16,7 +16,15 @@ if (Platform.isLoaded('polyphase') && Platform.isLoaded('mariculture')) {
 
 // Keep native fluid IDs for existing melts and Vats; only cast outputs are canonicalized.
 if (Platform.isLoaded('polyphase') && Platform.isLoaded('mariculture')) {
-  let nativeChanges = []
+  let nativeChanges = [
+    {type: 'vat_remove', output_item: 'minecraft:clay'},
+    {
+      type: 'vat_add', id: 'clay',
+      fluid1: {fluid: 'minecraft:water', amount: 800},
+      item: '#minecraft:sand', count: 1,
+      output_item: {item: 'minecraft:clay', count: 1}, time: 10
+    }
+  ]
   ;['iron', 'copper', 'gold', 'steel'].forEach(metal => {
     ;['mariculture', 'polyphase'].forEach(namespace => {
       ;[['ingot',144], ['nugget',16]].forEach(form => nativeChanges.push({

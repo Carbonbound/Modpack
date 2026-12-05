@@ -1,0 +1,29 @@
+{
+  "type": "botanypots:block_derived_crop",
+  "block": "croptopia:walnut_sapling",
+  "input": {
+    "item": "croptopia:walnut_sapling"
+  },
+  "soil": {
+    "tag": "botanypots:soil/dirt"
+  },
+  "grow_time": 3000,
+  "drops": {
+    "type": "botanypots:items",
+    "items": [
+      {
+        "result": {
+          "id": "croptopia:walnut",
+          "count": 2
+        }
+      },
+      {
+        "chance": 0.1,
+        "result": {
+          "id": "croptopia:walnut_sapling",
+          "count": 1
+        }
+      }
+    ]
+  }
+}

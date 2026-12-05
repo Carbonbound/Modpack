@@ -1,0 +1,29 @@
+{
+  "type": "botanypots:block_derived_crop",
+  "block": "croptopia:pear_sapling",
+  "input": {
+    "item": "croptopia:pear_sapling"
+  },
+  "soil": {
+    "tag": "botanypots:soil/dirt"
+  },
+  "grow_time": 3000,
+  "drops": {
+    "type": "botanypots:items",
+    "items": [
+      {
+        "result": {
+          "id": "croptopia:pear",
+          "count": 2
+        }
+      },
+      {
+        "chance": 0.1,
+        "result": {
+          "id": "croptopia:pear_sapling",
+          "count": 1
+        }
+      }
+    ]
+  }
+}

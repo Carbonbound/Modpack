@@ -1,0 +1,29 @@
+{
+  "type": "botanypots:block_derived_crop",
+  "block": "croptopia:starfruit_sapling",
+  "input": {
+    "item": "croptopia:starfruit_sapling"
+  },
+  "soil": {
+    "tag": "botanypots:soil/dirt"
+  },
+  "grow_time": 3000,
+  "drops": {
+    "type": "botanypots:items",
+    "items": [
+      {
+        "result": {
+          "id": "croptopia:starfruit",
+          "count": 2
+        }
+      },
+      {
+        "chance": 0.1,
+        "result": {
+          "id": "croptopia:starfruit_sapling",
+          "count": 1
+        }
+      }
+    ]
+  }
+}

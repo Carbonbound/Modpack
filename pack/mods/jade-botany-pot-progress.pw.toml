@@ -1,0 +1,13 @@
+name = "Jade: Botany Pot Progress"
+filename = "jade-botany-pot-progress-1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "230b6a317af141b0a9689cfe6342eedd996abb72"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9599152
+project-id = 1803025

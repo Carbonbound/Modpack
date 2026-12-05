@@ -1,0 +1,29 @@
+{
+  "type": "botanypots:block_derived_crop",
+  "block": "croptopia:kumquat_sapling",
+  "input": {
+    "item": "croptopia:kumquat_sapling"
+  },
+  "soil": {
+    "tag": "botanypots:soil/dirt"
+  },
+  "grow_time": 3000,
+  "drops": {
+    "type": "botanypots:items",
+    "items": [
+      {
+        "result": {
+          "id": "croptopia:kumquat",
+          "count": 2
+        }
+      },
+      {
+        "chance": 0.1,
+        "result": {
+          "id": "croptopia:kumquat_sapling",
+          "count": 1
+        }
+      }
+    ]
+  }
+}

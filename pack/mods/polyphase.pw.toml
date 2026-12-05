@@ -1,12 +1,12 @@
 name = "Polyphase"
-filename = "polyphase-build5.jar"
+filename = "polyphase-build6.jar"
 side = "both"
 
 [download]
 mode = "metadata:curseforge"
 hash-format = "sha1"
-hash = "b4d8b8c7f50ef47953a38d4cc7a0d2ce99e8ae8b"
+hash = "3e2ae5e88e6188fc2c7b15a21db23b77421738f2"
 
 [update.curseforge]
 project-id = 1844078
-file-id = 10054208
+file-id = 10066037

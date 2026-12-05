@@ -1,0 +1,29 @@
+{
+  "type": "botanypots:block_derived_crop",
+  "block": "croptopia:cinnamon_sapling",
+  "input": {
+    "item": "croptopia:cinnamon_sapling"
+  },
+  "soil": {
+    "tag": "botanypots:soil/dirt"
+  },
+  "grow_time": 3000,
+  "drops": {
+    "type": "botanypots:items",
+    "items": [
+      {
+        "result": {
+          "id": "croptopia:cinnamon_log",
+          "count": 2
+        }
+      },
+      {
+        "chance": 0.1,
+        "result": {
+          "id": "croptopia:cinnamon_sapling",
+          "count": 1
+        }
+      }
+    ]
+  }
+}

@@ -14,13 +14,19 @@
 - Replaced Configured with MezzConfigGUI 0.7.1 to fix the JEI settings crash
 - Updated JEI and its configuration integration
 - Updated fish oil processing recipes for Mariculture Reborn 0.8.2
+- The Mariculture Vat now uses regular water to turn sand into clay.
 - Expanded 39 mod configuration files while retaining custom Carbonbound settings
 
 **Modpack Changes**
 
-- Updated Polyphase to Build 5
+- Expanded Botany Pots to grow vanilla and modded trees, orchard fruit and nuts, more crops and flowers, and selected aquatic plants and mushrooms.
+- Pots can grow already discovered cultivars. New varieties and genetic traits still come from breeding, and sap and latex still require tapping.
+- Updated Polyphase to Build 6, which fixes the startup failure in Build 5.
+- Updated NeoForge to 21.1.266.
+- Added Jade Botany Pot Progress to show crop growth and time until harvest.
 - Polyphase is now distributed through CurseForge
 - CC: Tweaked is now downloaded from Modrinth
+- Added FTB Ultimine with Ultimine Addition for progression-based bulk mining and harvesting. CoolCatLib supplies the required library.
 - Discontinued Native Preview. Carbonbound now maintains a single modpack edition
 
 **Updated Mods (27)**
