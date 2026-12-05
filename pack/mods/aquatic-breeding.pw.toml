@@ -1,0 +1,12 @@
+name = "Aquatic Breeding"
+filename = "fisheggs-1.0.2+neoforge.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "a15918a949017fa94ba1a8ce4ca6394480e4df6d"
+
+[update.curseforge]
+project-id = 1335339
+file-id = 7330264

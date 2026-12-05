@@ -2,7 +2,7 @@
 
 // Empty smelting/blasting recipe sets also retire found or previously placed furnaces.
 ServerEvents.recipes(event => {
-  // The complete profile subsequently replaces this caster with the Polyphase Casting Basin.
+  // The later foundry pass replaces this caster with the Polyphase Casting Basin.
   event.replaceInput({id: 'minecraft:workbench/glassblower'}, 'minecraft:blast_furnace', 'mariculture:block_caster')
 
   // Removing ingredient uses also catches furnace-based vehicles and upgrades.

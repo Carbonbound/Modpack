@@ -1,6 +1,6 @@
 // priority: 900
 
-// The nursery chain calls this function; the complete profile replaces only this policy.
+// The nursery chain calls this fertilizer policy.
 global.carbonbound.recipes.nurseryFertilizers = event => {
   // Keep the generated fertilizer recipes; remove only market sales.
   ;['red', 'green', 'yellow'].forEach(color => {

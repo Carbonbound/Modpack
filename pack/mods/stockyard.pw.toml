@@ -1,0 +1,12 @@
+name = "Stockyard"
+filename = "stockyard-1.21.1-0.13.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "222775754251a24a19128e09dbfb3b838e0e35bf"
+
+[update.curseforge]
+project-id = 1726554
+file-id = 9380908

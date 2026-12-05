@@ -1,0 +1,12 @@
+name = "Mushroom Quest"
+filename = "MushroomQuest-NeoForge-1.21.1-v4.3.2.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "b408d588f3b2addb0571e295662043171aa55e07"
+
+[update.curseforge]
+project-id = 351473
+file-id = 8281685

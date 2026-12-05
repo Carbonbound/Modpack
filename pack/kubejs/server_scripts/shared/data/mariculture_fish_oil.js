@@ -1,8 +1,9 @@
 // priority: 900
 
-// Mariculture 0.8.0 yields; oil is measured in mB.
+// Mariculture 0.8.2 yields; oil is measured in mB.
 global.carbonbound.data.maricultureFishOil = [
   {"id": "acid_lamprey", "item": "mariculture:raw_acid_lamprey", "oil": 900, "byproduct": "minecraft:slime_ball", "chanceDivisor": 8},
+  {"id": "acid_pufferfish", "item": "mariculture:raw_acid_pufferfish", "oil": 700, "byproduct": "minecraft:spider_eye", "chanceDivisor": 10},
   {"id": "amberfin", "item": "mariculture:raw_amberfin", "oil": 1200, "byproduct": "minecraft:honeycomb", "chanceDivisor": 10},
   {"id": "angelfish", "item": "mariculture:raw_angelfish", "oil": 1600, "byproduct": "minecraft:bone", "chanceDivisor": 10},
   {"id": "anglerfish", "item": "mariculture:raw_anglerfish", "oil": 4555, "byproduct": "minecraft:bone", "chanceDivisor": 10},
@@ -19,6 +20,7 @@ global.carbonbound.data.maricultureFishOil = [
   {"id": "chub", "item": "mariculture:raw_chub", "oil": 1300, "byproduct": "minecraft:bone", "chanceDivisor": 10},
   {"id": "clownfish", "item": "minecraft:tropical_fish", "oil": 1800, "byproduct": "minecraft:orange_dye", "chanceDivisor": 3},
   {"id": "cod", "item": "minecraft:cod", "oil": 2500, "byproduct": "minecraft:leather", "chanceDivisor": 6},
+  {"id": "cotton_candy_angelfish", "item": "mariculture:raw_cotton_candy_angelfish", "oil": 500, "byproduct": "minecraft:sugar", "chanceDivisor": 5},
   {"id": "damselfish", "item": "mariculture:raw_damselfish", "oil": 900, "byproduct": "minecraft:bone", "chanceDivisor": 10},
   {"id": "dragonfish", "item": "mariculture:raw_dragonfish", "oil": 7500, "byproduct": "minecraft:bone", "chanceDivisor": 10},
   {"id": "eldritch_gulper", "item": "mariculture:raw_eldritch_gulper", "oil": 800, "byproduct": "minecraft:ender_pearl", "chanceDivisor": 10},

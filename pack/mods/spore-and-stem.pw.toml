@@ -1,0 +1,12 @@
+name = "Spore & Stem"
+filename = "spore_and_stem-neoforge-1.21.1-2.0.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "cc231740fafc7add5d01e4501819916346563d7b"
+
+[update.curseforge]
+project-id = 1390363
+file-id = 9474560

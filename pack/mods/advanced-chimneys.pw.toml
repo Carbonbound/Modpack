@@ -1,0 +1,12 @@
+name = "Advanced Chimneys"
+filename = "AdChimneys-1.21.1-11.1.15.0-NeoForge-build.1399.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "bead954a0af5d095e11d5340af87a6040cb671ec"
+
+[update.curseforge]
+project-id = 244830
+file-id = 9738456

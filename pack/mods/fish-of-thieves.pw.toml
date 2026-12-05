@@ -1,0 +1,12 @@
+name = "Fish of Thieves"
+filename = "fish_of_thieves-mc1.21.1-v21.1.3.1-neoforge.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "531796c877ebceebe0c1d02683af6a02d8985c0b"
+
+[update.curseforge]
+project-id = 568372
+file-id = 9846069

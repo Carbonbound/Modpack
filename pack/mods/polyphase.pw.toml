@@ -1,0 +1,12 @@
+name = "Polyphase"
+filename = "polyphase-build5.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "b4d8b8c7f50ef47953a38d4cc7a0d2ce99e8ae8b"
+
+[update.curseforge]
+project-id = 1844078
+file-id = 10054208

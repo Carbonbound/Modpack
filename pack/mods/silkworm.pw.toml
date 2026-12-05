@@ -1,0 +1,12 @@
+name = "Silkworm"
+filename = "silkworm-1.21.1-neoforge-0.3.5.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "472f2bfa3ecca0502e827d2a897f98dabea22ffb"
+
+[update.curseforge]
+project-id = 1377366
+file-id = 7179653

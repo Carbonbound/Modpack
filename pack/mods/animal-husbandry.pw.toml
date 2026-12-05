@@ -1,0 +1,12 @@
+name = "Animal Husbandry"
+filename = "AnimalHusbandry-neoforge-0.7.0.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "13282974165caf333a2c2910c5fa1efeb72adebd"
+
+[update.curseforge]
+project-id = 1550564
+file-id = 9680754

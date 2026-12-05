@@ -1,0 +1,12 @@
+name = "Mariculture Reborn"
+filename = "mariculture-1.21.1-0.8.2.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "b9b4d6bac729e7ce7dec8ae4a6ffb226a3426712"
+
+[update.curseforge]
+project-id = 1793503
+file-id = 9866676

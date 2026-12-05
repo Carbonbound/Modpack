@@ -1,0 +1,12 @@
+name = "Fundamentum"
+filename = "fundamentum-1.21.1-2.3.0.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "2ba850d6d0f90f8c3ea9fd260071a1b5b8df18fd"
+
+[update.curseforge]
+project-id = 1765941
+file-id = 9972081

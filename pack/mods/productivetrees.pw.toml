@@ -1,0 +1,12 @@
+name = "Productive Trees"
+filename = "productivetrees-1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "33b7f304e4e13297fdbbef4822f8b178d73868cc"
+
+[update.curseforge]
+project-id = 867074
+file-id = 8841208
