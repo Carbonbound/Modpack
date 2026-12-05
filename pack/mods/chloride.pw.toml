@@ -1,0 +1,13 @@
+name = "Chloride"
+filename = "chloride-NEOFORGE-mc1.21.1-v2.0.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "d06db58430a0560955214cbb54a7e1d7323676fa"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10043262
+project-id = 931925

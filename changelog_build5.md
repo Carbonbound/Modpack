@@ -7,6 +7,7 @@
 - Added Better Chunk Loading 5.4 and Cupboard 4.2
 - Removed Downhill Rivers
 - Adjusted Tectonic's temperature and vegetation scales for larger climate regions in newly generated terrain
+- Added Chloride 2.0.1 for additional client-side graphics and performance settings.
 
 **Fixes & Compatibility**
 

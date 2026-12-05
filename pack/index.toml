@@ -2643,6 +2643,11 @@ hash = "6266716a1098ed2a27b392ebcd45a5cc163733045ed86308b8eecb5978093674"
 metafile = true
 
 [[files]]
+file = "mods/chloride.pw.toml"
+hash = "242f31e08caf0d9b69b6c5c7a989cc75681f029b755279d73f75fce1e06c0e8f"
+metafile = true
+
+[[files]]
 file = "mods/cleancut.pw.toml"
 hash = "a074c6d301670e9c354d760e2a1ec4984dc1ce390fe0bdd75fe57f1709530d48"
 metafile = true
